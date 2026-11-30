@@ -14,6 +14,7 @@ public class GameManagerNetwork : NetworkBehaviour
     public UIManager uiManager;
     public SceneManager sceneManager;
     public SabotageManager sabotageManager;
+    public SoundManager soundManager;
 
     #endregion
 

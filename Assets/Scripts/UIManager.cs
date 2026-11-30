@@ -613,9 +613,16 @@ public class UIManager : MonoBehaviour
     
     #endregion
 
-    public void OnSabotageClicked()
+    public void OnSabotageClicked(int targetPlayer)
     {
-        _gameManagerNetwork.myLocalPlayer.TryToSendASabotage(1);
+        if (targetPlayer >= _gameManagerNetwork.myLocalPlayer.playerData.playerNumber)
+        {
+            _gameManagerNetwork.myLocalPlayer.TryToSendASabotage(targetPlayer+1);
+        }
+        else
+        {
+            _gameManagerNetwork.myLocalPlayer.TryToSendASabotage(targetPlayer);
+        }
     }
     
     #region LaunchGame
