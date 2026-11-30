@@ -54,10 +54,14 @@ public class CrushCreationManager : NetworkBehaviour
 	}
 
 	
-	[ServerRpc(RequireOwnership = false)]
-    public void StartCrush(int Player)
+	
+    public void StartCrush()
 	{
+        _gameManagerNetwork.uiManager.OpenCrushCreationPC();
+        Invoke("StartList", 5f);
 
+
+        /*
         PlayerCount = PlayerCount + Player;
         Debug.Log("PlayerCount : " + PlayerCount);
         if (PlayerCount == 4)
@@ -65,7 +69,7 @@ public class CrushCreationManager : NetworkBehaviour
             _gameManagerNetwork.uiManager.OpenCrushCreationPC();
             Invoke("StartList", 5f);
         }
-        
+        */
     }
 
 	public void StartList()
@@ -270,9 +274,18 @@ public class CrushCreationManager : NetworkBehaviour
 
 			_gameManagerNetwork.uiManager.OpenCabinePoupee();
 			_gameManagerNetwork.uiManager.CloseCrushCreationPC();
-			_gameManagerNetwork.PlayGame();
+
+			Invoke("MiniGameLunch", 5f);
             
+
         }
 	}
+
+    public void MiniGameLunch()
+    {
+        _gameManagerNetwork.miniGameManager.ChooseMiniGames(3);
+        _gameManagerNetwork.miniGameManager.StartMiniGame();
+    }
+
 }
 

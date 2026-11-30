@@ -585,8 +585,36 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 7458007684566258098}
     - target: {fileID: 2104520951060285866, guid: 0a62e403c283b9e4496de567836aadc7, type: 3}
+      propertyPath: indexParts.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2104520951060285866, guid: 0a62e403c283b9e4496de567836aadc7, type: 3}
+      propertyPath: _crushParts.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2104520951060285866, guid: 0a62e403c283b9e4496de567836aadc7, type: 3}
       propertyPath: BullePlayers.Array.size
       value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2104520951060285866, guid: 0a62e403c283b9e4496de567836aadc7, type: 3}
+      propertyPath: crushSprites.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2104520951060285866, guid: 0a62e403c283b9e4496de567836aadc7, type: 3}
+      propertyPath: 'indexParts.Array.data[0]'
+      value: Faces
+      objectReference: {fileID: 0}
+    - target: {fileID: 2104520951060285866, guid: 0a62e403c283b9e4496de567836aadc7, type: 3}
+      propertyPath: 'indexParts.Array.data[1]'
+      value: Hair
+      objectReference: {fileID: 0}
+    - target: {fileID: 2104520951060285866, guid: 0a62e403c283b9e4496de567836aadc7, type: 3}
+      propertyPath: 'indexParts.Array.data[2]'
+      value: Accessories
+      objectReference: {fileID: 0}
+    - target: {fileID: 2104520951060285866, guid: 0a62e403c283b9e4496de567836aadc7, type: 3}
+      propertyPath: 'indexParts.Array.data[3]'
+      value: Clothes
       objectReference: {fileID: 0}
     - target: {fileID: 2104520951060285866, guid: 0a62e403c283b9e4496de567836aadc7, type: 3}
       propertyPath: 'BullePlayers.Array.data[0]'
@@ -1666,13 +1694,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 322531223601765239, guid: 245783ee634d5c845943190ee833f530, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1667889988561227030, guid: 245783ee634d5c845943190ee833f530, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1672918670242504930, guid: 245783ee634d5c845943190ee833f530, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 45833640}
     - target: {fileID: 3241800864623850412, guid: 245783ee634d5c845943190ee833f530, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4499609297136512194, guid: 245783ee634d5c845943190ee833f530, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5189518151740060040, guid: 245783ee634d5c845943190ee833f530, type: 3}
       propertyPath: m_Pivot.x

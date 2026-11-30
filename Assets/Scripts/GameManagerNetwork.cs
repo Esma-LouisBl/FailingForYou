@@ -35,7 +35,7 @@ public class GameManagerNetwork : NetworkBehaviour
     private int _voteAnswerNumber;
 
     public bool playerIsWaiting;
-    private int entree = 0;
+    
 
     private Dictionary<int, int> _instanceIdRepertory = new Dictionary<int, int>();
     private Dictionary<int, string> _playerNames = new Dictionary<int, string>();
@@ -65,19 +65,17 @@ public class GameManagerNetwork : NetworkBehaviour
     
     public void PlayGame()
     {
-        
-        entree++;
+
         uiManager.HideConnectionUI();
-        crushCreationManager.StartCrush(4);
-        if (entree == 2)
-        {
-            miniGameManager.ChooseMiniGames(3);
-            miniGameManager.StartMiniGame();
-        }
-        
+        HideClientConnection();
+        crushCreationManager.StartCrush();
+
     }
-
-
+    [ObserversRpc]
+    public void HideClientConnection()
+    {
+        uiManager.HideConnectionUI();
+    }
     
     
     public void AddPlayer(PlayerNetwork playerToAdd, int instanceIdReceived)
