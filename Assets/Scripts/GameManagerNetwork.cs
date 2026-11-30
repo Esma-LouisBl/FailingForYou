@@ -14,6 +14,7 @@ public class GameManagerNetwork : NetworkBehaviour
     public UIManager uiManager;
     public SceneManager sceneManager;
     public SabotageManager sabotageManager;
+    public SoundManager soundManager;
 
     #endregion
 
@@ -78,6 +79,11 @@ public class GameManagerNetwork : NetworkBehaviour
         // }
         
         playerToAdd.AssignMyPlayerNumber(_incrementalValue);//_instanceIdRepertory[instanceIdReceived]
+    }
+
+    public string GetPlayerName(int playerNumberToGet)
+    {
+        return _playerNames[playerNumberToGet];
     }
     
     public void UpdateGamePhaseOnServer(Enums.GamePhase phase)
@@ -186,22 +192,22 @@ public class GameManagerNetwork : NetworkBehaviour
         //check if the answer has already been entered by someone else
         if (miniGameManager.collectedTieAnswers.Contains(answer))
         {
-            CannotReceiveAnswer(playerNumber);
+            miniGameManager.CollectTieAnswer(answer, playerNumber, true);
         }
         else
         {
-            miniGameManager.CollectTieAnswer(answer, playerNumber);
+            miniGameManager.CollectTieAnswer(answer, playerNumber, false);
         }
     }
 
-    [ObserversRpc]
-    private void CannotReceiveAnswer(int playerNumber)
-    {
-        if (myLocalPlayer.playerData.playerNumber == playerNumber)
-        {
-            uiManager.ShowTieOnClientAfterBadAnswer();
-        }
-    }
+    // [ObserversRpc]
+    // private void CannotReceiveAnswer(int playerNumber)
+    // {
+    //     if (myLocalPlayer.playerData.playerNumber == playerNumber)
+    //     {
+    //         uiManager.ShowTieOnClientAfterBadAnswer();
+    //     }
+    // }
     public void ReceivePlayerTextVote(string votedAnswer, int playerNumber)
     {
         miniGameManager.CollectTextVotes(votedAnswer, playerNumber);

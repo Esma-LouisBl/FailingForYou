@@ -111,7 +111,7 @@ public class MiniGameManager : NetworkBehaviour
     private IEnumerator Timer()
     {
         time = 40;
-        for (int i = 0; i < 40; i++)
+        for (int i = 0; i < 41; i++)
         {
             if (time == 0)
             {
@@ -134,6 +134,11 @@ public class MiniGameManager : NetworkBehaviour
             {
                 time--;
                 _uiManager.UpdateTimer(time);
+
+                if (time < 11)
+                {
+                    _gameManagerNetwork.soundManager.PlaySound(Enums.Sound.bip);
+                }
             }
         }
 
@@ -375,9 +380,20 @@ public class MiniGameManager : NetworkBehaviour
         }
         SendGamePhaseToGameManagerNetwork(Enums.GamePhase.tie);
         currentTieQuestion = tieQuestions[Random.Range(0, tieQuestions.Count)];
-        _uiManager.ShowTieOnHost(playersInTie, currentTieQuestion.question);
 
         StartTieOnClient(playersInTie, currentTieQuestion.question);
+        List<string> playersNames = new List<string>(); //to get players in tie names
+        playersNames.Clear();
+        for (int i = 0; i < playersInTie.Count; i++)
+        {
+            playersNames.Add(_gameManagerNetwork.GetPlayerName(i+1));
+        }
+
+        foreach (var player in playersNames)
+        {
+            Debug.Log(player);
+        }
+        _uiManager.ShowTieOnHost(playersInTie, playersNames, currentTieQuestion.question);
     }
 
     [ObserversRpc]
@@ -390,10 +406,17 @@ public class MiniGameManager : NetworkBehaviour
         }
     }
 
-    public void CollectTieAnswer(float answer, int playerNumber)
+    public void CollectTieAnswer(float answer, int playerNumber, bool alreadyPicked)
     {
         collectedAnswers++;
-        collectedTieAnswers[playerNumber] = answer;
+        if (alreadyPicked)
+        {
+            collectedTieAnswers[playerNumber] = -67.67f;    //Special value to identify easily an answer already entered
+        }
+        else
+        {
+            collectedTieAnswers[playerNumber] = answer;
+        }
 
         if (collectedAnswers == 1)
         {
@@ -406,6 +429,7 @@ public class MiniGameManager : NetworkBehaviour
             TieWinnerElection();
             _timerIsOn = false;
             time = 40;
+            _uiManager.UpdateTimer(time);
         }
     }
 
@@ -415,10 +439,13 @@ public class MiniGameManager : NetworkBehaviour
         float closerAnswer = collectedTieAnswers[playersInTie[0]];
         for (int i = 1; i < collectedTieAnswers.Count; i++)
         {
-            if (Math.Abs(currentTieQuestion.answer - collectedTieAnswers[i]) < Math.Abs(currentTieQuestion.answer - closerAnswer) && playersInTie[i] > 0)
+            if (collectedTieAnswers[i] != -67.67f) //Detect if the answer has already been entered by someone faster
             {
-                winner = i;
-                closerAnswer = collectedTieAnswers[i];
+                if (Math.Abs(currentTieQuestion.answer - collectedTieAnswers[i]) < Math.Abs(currentTieQuestion.answer - closerAnswer) && playersInTie[i-1] > 0)
+                {
+                    winner = i;
+                    closerAnswer = collectedTieAnswers[i];
+                }
             }
         }
         

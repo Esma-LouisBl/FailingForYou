@@ -13,31 +13,11 @@ public class UIManager : MonoBehaviour
     
     [SerializeField] private GameObject _hostUI, _clientMainUI, _hostMainUI;
     [SerializeField] private GameObject _hostConnectionUI, _clientConnectionUI;
-    [SerializeField] private GameObject _hostConnectionUIWelcome, _hostConnectionUIMenu, _hostConnectionUIOptions, _hostConnectionUICredits, _hostConnectionUIConnecting;
-    [Space(20)]
-    [SerializeField] private TextMeshProUGUI _timerText;
-    [SerializeField] private GameObject _hostQuestionUI;
-    [SerializeField] private GameObject _hostTextAnswersRevelationUI, _answerOnHost1, _answerOnHost2, _answerOnHost3, _answerOnHost4;
-    [SerializeField] private GameObject _clientQuestionUI, _clientQuestionTextualUI, _clientConfirmationFooter, _clientWaitingScreen, _clientConnectionUICode, _clientConnectionUIQRCode, _clientConnectionUICharacterSelection, _clientConnectionUINameSelection, _clientConnectionWelcome;
-    [SerializeField] private GameObject _clientVotingArea, _clientAnswerInCaseThereAreFourPlayers;
-
-    [Header("Tie (host)")]
-    [SerializeField] private GameObject _tieHostUI;
-    [Tooltip("Use this to deform the band")]
-    [SerializeField] private RectTransform _bandTransform;
-    [SerializeField] private TextMeshProUGUI _tieAppearText;
-    [SerializeField] private TextMeshProUGUI _tieQuestionText;
-    [SerializeField] private List<GameObject> _playersInTieGO;
-    [SerializeField] private List<TextMeshProUGUI> _playersNames;
-    [SerializeField] private List<Image> _playersImages;
-    [SerializeField] private List<TextMeshProUGUI> _playersAnswers;
-    [SerializeField] private GameObject _answerContainer;
-    [SerializeField] private TextMeshProUGUI _tieAnswer, _winnerName;
     
-    [Header("Tie (client)")]
-    [SerializeField] private GameObject _tieClientUI;
-    [SerializeField] private TextMeshProUGUI _tieQuestionClient;
-    [SerializeField] private GameObject _errorAnswerAlreadyBeenEntered;
+
+    [SerializeField]
+    private GameObject _clientWaitingScreen;
+
     [Space(20)]
 
 
@@ -45,23 +25,9 @@ public class UIManager : MonoBehaviour
 
     #region OtherSerializeFields
 
-    [SerializeField] private List<GameObject> _players = new List<GameObject>();
-    [SerializeField] private List<TextMeshProUGUI> _playerNames = new List<TextMeshProUGUI>();
-    [SerializeField] private GameObject _playerCharacter1, _playerCharacter2, _playerCharacter3, _playerCharacter4;
-    [SerializeField] private TextMeshProUGUI _player1Name, _player2Name, _player3Name, _player4Name;
     
-    [SerializeField] private TextMeshProUGUI _hostQuestionTMP, _hostQuestionTypeTMP, _hostQuestionGenreTMP;
-    [SerializeField] private TextMeshProUGUI _clientQuestionTMP, _clientQuestionTypeTMP, _clientQuestionGenreTMP, _hookSentence;
     [SerializeField]  private GameManagerNetwork _gameManagerNetwork;
     
-    [SerializeField] private TextMeshProUGUI _answer1, _answer2, _answer3; //for clients
-    [SerializeField] private TextMeshProUGUI _answer1Host, _answer2Host, _answer3Host, _answer4Host;
-    
-    //All the tokens that represent a vote for an answer on host screen
-    [SerializeField] private List<GameObject> _answer1VoteTokens = new List<GameObject>();
-    [SerializeField] private List<GameObject> _answer2VoteTokens = new List<GameObject>();
-    [SerializeField] private List<GameObject> _answer3VoteTokens = new List<GameObject>();
-    [SerializeField] private List<GameObject> _answer4VoteTokens = new List<GameObject>();
 
 
     [SerializeField] private InputActionReference _return;
@@ -71,8 +37,14 @@ public class UIManager : MonoBehaviour
 
     [SerializeField] private Button _deselectionButton;
     [SerializeField] private TMP_InputField _nameEntered;
+    
+    #endregion
 
-    [SerializeField] private GameObject _background;
+    #region Managers
+    
+    [SerializeField] private HostConnectionUIManager  _hostConnectionUIManager;
+    [SerializeField] private ClientConnectionUIManager _clientConnectionUIManager;
+    public MiniGameUIManager miniGameUIManager;
     
     #endregion
     
@@ -80,24 +52,7 @@ public class UIManager : MonoBehaviour
     private string _selectedCharacterName;
     private bool _canSelectName = true; //false when player selected its name (local)
 
-    private List<int> _randomOrderOfAnswersOnScreen = new List<int>();
 
-    private void Start()
-    {
-        // setting lists of players and their names
-        _players.Add(_playerCharacter1);
-        _players.Add(_playerCharacter2);
-        _players.Add(_playerCharacter3);
-        _players.Add(_playerCharacter4);
-        
-        _playerNames.Add(_player1Name);
-        _playerNames.Add(_player2Name);
-        _playerNames.Add(_player3Name);
-        _playerNames.Add(_player4Name);
-        
-        // Hide some UI we don't want to see
-        _hostTextAnswersRevelationUI.SetActive(false);
-    }
 
     #region inputSystem
     
@@ -122,8 +77,8 @@ public class UIManager : MonoBehaviour
         switch (selectedUI)
         {
             case Enums.SelectedUI.hostConnectionUIWelcome :
-                HideHostConnectionUIWelcome();
-                ShowHostConnectionUIMenu();
+                _hostConnectionUIManager.HideHostConnectionUIWelcome();
+                _hostConnectionUIManager.ShowHostConnectionUIMenu();
                 break;
             case Enums.SelectedUI.clientConnectionUIWelcome :
                 SwitchOnCodeUI();
@@ -149,16 +104,16 @@ public class UIManager : MonoBehaviour
                 //not implemented
                 break;
             case Enums.SelectedUI.hostConnectionUICredits :
-                HideHostConnectionUICredits();
-                ShowHostConnectionUIMenu();
+                _hostConnectionUIManager.HideHostConnectionUICredits();
+                _hostConnectionUIManager.ShowHostConnectionUIMenu();
                 break;
             case Enums.SelectedUI.hostConnectionUIMenu :
-                HideHostConnectionUIMenu();
-                ShowHostConnectionUIWelcome();
+                _hostConnectionUIManager.HideHostConnectionUIMenu();
+                _hostConnectionUIManager.ShowHostConnectionUIWelcome();
                 break;
             case Enums.SelectedUI.hostConnectionUIOptions :
-                HideHostConnectionUIOptions();
-                ShowHostConnectionUIMenu();
+                _hostConnectionUIManager.HideHostConnectionUIOptions();
+                _hostConnectionUIManager.ShowHostConnectionUIMenu();
                 break;
             case Enums.SelectedUI.hostConnectionUIWelcome :
                 break;
@@ -169,52 +124,14 @@ public class UIManager : MonoBehaviour
     {
         FindFirstObjectByType<DebugManager>().ShowHideDebugUI();
     }
-
-    #region returnSystem
-
-    private void HideHostConnectionUICredits()
-    {
-        _hostConnectionUICredits.SetActive(false);
-    }
-    
-    private void HideHostConnectionUIWelcome()
-    {
-        _hostConnectionUIWelcome.SetActive(false);
-    }
-
-    private void HideHostConnectionUIMenu()
-    {
-        _hostConnectionUIMenu.SetActive(false);
-        _background.SetActive(true);
-    }
-
-    private void HideHostConnectionUIOptions()
-    {
-        _hostConnectionUIOptions.SetActive(false);
-    }
-    
-    private void ShowHostConnectionUIMenu()
-    {
-        selectedUI = Enums.SelectedUI.hostConnectionUIMenu;
-        _hostConnectionUIMenu.SetActive(true);
-        _background.SetActive(false);
-    }
-    
-    private void ShowHostConnectionUIWelcome()
-    {
-        selectedUI = Enums.SelectedUI.hostConnectionUIWelcome;
-        _hostConnectionUIWelcome.SetActive(true);
-    }
-
-    #endregion
     
     #endregion
 
     public void SwitchOnCharacterSelectionUI()
     {
-        _clientConnectionUIQRCode.SetActive(false);
-        _clientConnectionUICode.SetActive(false);
-        _clientConnectionUICharacterSelection.SetActive(true);
+        _clientConnectionUIManager.HideClientConnectionUIQRCode();
+        _clientConnectionUIManager.HideClientConnectionUICode();
+        _clientConnectionUIManager.ShowClientConnectionUICharacterSelection();
     }
     
     public void SwitchOnHostConnectingUI()
@@ -222,36 +139,41 @@ public class UIManager : MonoBehaviour
         _gameManagerNetwork.sceneManager.UpdateScene(Enums.MiniGamePlace.tv, Enums.MiniGameGenre.none, Enums.MiniGameType.none);
         _gameManagerNetwork.sceneManager.ShowConnectingAssets();
         _gameManagerNetwork.sceneManager.SwitchOnCamera(2);
-        
-        _hostConnectionUIMenu.SetActive(false);
-        _hostConnectionUIConnecting.SetActive(true);
-        selectedUI = Enums.SelectedUI.hostConnectionUIConnecting;
+
+        _hostConnectionUIManager.HideHostConnectionUIMenu();
+        _hostConnectionUIManager.ShowHostConnectionUIConnecting();
     }
     
-    public void SwitchOnHostOptionsUI()
+    public void SwitchOnHostOptionsUIFromMenu()
     {
-        _hostConnectionUIMenu.SetActive(false);
-        _hostConnectionUIOptions.SetActive(true);
+        _hostConnectionUIManager.HideHostConnectionUIMenu();
+        _hostConnectionUIManager.ShowHostConnectionUIOptions();
         selectedUI = Enums.SelectedUI.hostConnectionUIOptions;
     }
 
     public void SwitchOnCreditsUI()
     {
-        _hostConnectionUIMenu.SetActive(false);
-        _hostConnectionUICredits.SetActive(true);
+        _hostConnectionUIManager.HideHostConnectionUIMenu();
+        _hostConnectionUIManager.ShowHostConnectionUICredits();
         selectedUI =  Enums.SelectedUI.hostConnectionUICredits;
     }
 
     private void SwitchOnCodeUI()
     {
-        _clientConnectionWelcome.SetActive(false);
-        _clientConnectionUICode.SetActive(true);
+        _clientConnectionUIManager.HideClientConnectionUIWelcome();
+        _clientConnectionUIManager.ShowClientConnectionUICode();
     }
     
     public void SwitchOnNameSelectionUI()
     {
-        _clientConnectionUICharacterSelection.SetActive(false);
-        _clientConnectionUINameSelection.SetActive(true);
+        _clientConnectionUIManager.HideClientConnectionUICharacterSelection();
+        _clientConnectionUIManager.ShowClientConnectionUINameSelection();  
+    }
+
+    public void SwitchOnClientConnectingUI()
+    {
+        _clientConnectionUIManager.HideClientConnectionUINameSelection();
+        _clientConnectionUIManager.ShowClientConnectionUIConnecting();
     }
     
     public void ShowConnectionUI()
@@ -269,27 +191,6 @@ public class UIManager : MonoBehaviour
     public void LeaveGame()
     {
         Application.Quit();
-    }
-    
-    public void UpdateServerConnectionUI() //Update every player profile according to its playerdata
-    {
-        for (int i = 0; i < _gameManagerNetwork.players.Count; i++)
-        {
-            if (_gameManagerNetwork.players[i] != null)
-            {
-                _players[i].SetActive(false); // ?
-                if (_gameManagerNetwork.players[i].playerData.playerName != "")
-                {
-                    _playerNames[i].text = _gameManagerNetwork.players[i].playerData.playerName;
-                }
-                if (_gameManagerNetwork.players[i].playerData.character != Enums.CharacterName.None)
-                {
-                    _gameManagerNetwork.characterManager.UpdatePlayerSprite(_gameManagerNetwork.players[i].playerData.character, i);
-                }
-            }
-        }
-
-        
     }
     
     public void ShowHostUI()
@@ -310,264 +211,63 @@ public class UIManager : MonoBehaviour
 
     public void UpdateTimer(int time)
     {
-        _timerText.text = time.ToString();
+        miniGameUIManager.UpdateTimer(time);
     }
     public void UpdateMiniGameUIHost(MiniGameData miniGame)
     {
-        _hostQuestionTMP.text = miniGame.question;
-        _hostQuestionTypeTMP.text = miniGame.type.ToString();
-        _hostQuestionGenreTMP.text = miniGame.genre.ToString();
+        miniGameUIManager.UpdateMiniGameUIHost(miniGame);
         _hostMainUI.SetActive(true);
-        _hostQuestionUI.SetActive(true);
-        _hostTextAnswersRevelationUI.SetActive(false);
-        _tieHostUI.SetActive(false);
     }
     public void UpdateMiniGameUIClient(MiniGameData miniGame)
     {
         HideConnectionUI();
         ShowClientMainUI();
+        miniGameUIManager.UpdateMiniGameUIClient(miniGame);
         _clientWaitingScreen.SetActive(false);
-        //assign the common parts
-        _clientQuestionTypeTMP.text = miniGame.type.ToString();
-        _clientQuestionGenreTMP.text = miniGame.genre.ToString();
-        _clientQuestionTMP.text = miniGame.question;
-        _hookSentence.text = "À vos plumes !";
-        
-        //assign parts depending on the mini game type
-        switch (miniGame.type)  //TEXTUAL
-        {
-            case Enums.MiniGameType.textual:
-                _clientQuestionTextualUI.SetActive(true);
-                break;
-        }
-        
-        _clientVotingArea.SetActive(false);
-        _clientQuestionUI.SetActive(true);
     }
 
     public void ShowHostVotingPhase(bool fourPlayers, string ans1, string ans2, string ans3, string ans4)
     {
         _hostMainUI.SetActive(false);
-        _answerOnHost1.SetActive(false);
-        _answerOnHost2.SetActive(false);
-        _answerOnHost3.SetActive(false);
-        _answerOnHost4.SetActive(false);
-        
-        //Part to randomize the order of answers
-        List<string> answers = new List<string>(); //List of the answers ordered by player
-        answers.Add("");
-        answers.Add(ans1);
-        answers.Add(ans2);
-        answers.Add(ans3);
-        if (fourPlayers)
-        {
-            answers.Add(ans4);
-        }
-        else
-        {
-            answers.Add("");
-        }
-
-        for (int i = 0; i < 4; i++)
-        {
-            _randomOrderOfAnswersOnScreen.Add(0);   //List to see at which player belongs the answers in the order they are displayed on host screen
-        }
-
-        if (fourPlayers)
-        {
-            _randomOrderOfAnswersOnScreen.Add(0);
-        }
-
-        List<int> answerToAssign = new List<int>(); //Temporary list that repertories the answers which hasn't yet been assigned randomly
-        answerToAssign.Add(1);
-        answerToAssign.Add(2);
-        answerToAssign.Add(3);
-        if (fourPlayers)
-        {
-            answerToAssign.Add(4);
-        }
-        for (int i = 1; i < _randomOrderOfAnswersOnScreen.Count; i++)
-        {
-            int r = Random.Range(0, answerToAssign.Count);
-            _randomOrderOfAnswersOnScreen[i] = answerToAssign[r];
-            answerToAssign.RemoveAt(r);
-        }
-
-        _answer1Host.text = answers[_randomOrderOfAnswersOnScreen[1]];
-        _answer2Host.text = answers[_randomOrderOfAnswersOnScreen[2]];
-        _answer3Host.text = answers[_randomOrderOfAnswersOnScreen[3]];
-        if (fourPlayers)
-        {
-            _answer4Host.text = answers[_randomOrderOfAnswersOnScreen[4]];
-        }
-        
-        _hostTextAnswersRevelationUI.SetActive(true);
-        StartCoroutine(LetAnswersAppear(fourPlayers));
+        miniGameUIManager.ShowHostVotingPhase(fourPlayers, ans1, ans2, ans3, ans4);
     }
 
-    private IEnumerator LetAnswersAppear(bool fourPlayers)
-    {
-        yield return new WaitForSeconds(1f);
-        _answerOnHost1.SetActive(true);
-        yield return new WaitForSeconds(2f);
-        _answerOnHost2.SetActive(true);
-        yield return new WaitForSeconds(2f);
-        _answerOnHost3.SetActive(true);
-        if (!fourPlayers) yield break;
-        yield return new WaitForSeconds(2f);
-        _answerOnHost4.SetActive(true);
-    }
     public void ShowClientVotingArea(string answer1, string answer2, string answer3)
     {
-        //Part to randomize the order of answers
-        List<string> answers = new List<string>();
-        answers.Add(answer1);
-        answers.Add(answer2);
-        if (answer3 != "")  //check if there is a third answer => 4 players
-        {answers.Add(answer3);}
-        
-        int r = Random.Range(0, answers.Count);
-        _answer1.text = answers[r];
-        answers.Remove(answers[r]);
-        r = Random.Range(0, answers.Count);
-        _answer2.text = answers[r];
-        answers.Remove(answers[r]);
-        if (answer3 != "")
-        {_answer3.text = answers[0];}
-        else
-        {
-            _clientAnswerInCaseThereAreFourPlayers.SetActive(false);
-        }
-        
-        //What to show on screen
+        miniGameUIManager.ShowClientVotingArea(answer1, answer2, answer3);
         _clientWaitingScreen.SetActive(false);
-        _clientVotingArea.SetActive(true);
-        _clientQuestionTextualUI.SetActive(false);
-        _clientQuestionUI.SetActive(true);
     }
     public void ShowHostMainUIWhilePlayersAreVoting()
     {
-        _hookSentence.text = "Votez pour la meilleure réponse !";
+        miniGameUIManager.ShowHostMainUIWhilePlayersAreVoting();
         _hostMainUI.SetActive(true);
-        _hostTextAnswersRevelationUI.SetActive(false);
+        // _hostTextAnswersRevelationUI.SetActive(false);
     }
 
     public void ShowMiniGameWinner(int answer1Votes, int answer2Votes, int answer3Votes, int answer4Votes)
     {
-        _hostTextAnswersRevelationUI.SetActive(true);
+        miniGameUIManager.ShowMiniGameWinner(answer1Votes, answer2Votes, answer3Votes, answer4Votes);
         _hostMainUI.SetActive(false);
-    
-        StartCoroutine(ShowTokens(answer1Votes, answer2Votes, answer3Votes, answer4Votes));
-    }
-
-    private IEnumerator ShowTokens(int answer1Votes, int answer2Votes, int answer3Votes, int answer4Votes)
-    {
-        List<int> votes = new List<int>();
-        votes.Add(0);
-        votes.Add(answer1Votes);
-        votes.Add(answer2Votes);
-        votes.Add(answer3Votes);
-        votes.Add(answer4Votes);
-        
-        if (votes[_randomOrderOfAnswersOnScreen[1]] > 0)    //check if the answer on top left on screen has votes
-        {
-            for (int i = 0; i < votes[_randomOrderOfAnswersOnScreen[1]]; i++)
-            {
-                _answer1VoteTokens[i].SetActive(true);
-                yield return new WaitForSeconds(1f);
-            }
-        }
-        if (votes[_randomOrderOfAnswersOnScreen[2]] > 0)    //check if the answer on top right on screen has votes
-        {
-            for (int i = 0; i < votes[_randomOrderOfAnswersOnScreen[2]]; i++)
-            {
-                _answer2VoteTokens[i].SetActive(true);
-                yield return new WaitForSeconds(1f);
-            }
-        }
-        if (votes[_randomOrderOfAnswersOnScreen[3]] > 0)    //check if the answer on bottom left on screen has votes
-        {
-            for (int i = 0; i < votes[_randomOrderOfAnswersOnScreen[3]]; i++)
-            {
-                _answer3VoteTokens[i].SetActive(true);
-                yield return new WaitForSeconds(1f);
-            }
-        }
-        if (_randomOrderOfAnswersOnScreen.Count > 4)
-        {
-            if (votes[_randomOrderOfAnswersOnScreen[4]] > 0)    //check if the answer on bottom right on screen has votes
-            {
-                for (int i = 0; i < votes[_randomOrderOfAnswersOnScreen[4]]; i++)
-                {
-                    _answer4VoteTokens[i].SetActive(true);
-                    yield return new WaitForSeconds(1f);
-                }
-            }
-        }
     }
 
     #region Tie
 
-    public void ShowTieOnHost(List<int> playersInTie, string question)
+    public void ShowTieOnHost(List<int> playersInTie, List<string> playersInTieNames, string question)
     {
-        _answerContainer.SetActive(false);
-        _winnerName.gameObject.SetActive(false);
-        _tieHostUI.SetActive(true);
-        StartCoroutine(TieStartAnimation(playersInTie, question));
+        miniGameUIManager.ShowTieOnHost(playersInTie, playersInTieNames, question);
+        _hostMainUI.SetActive(true);
     }
-
-    private IEnumerator TieStartAnimation(List<int> playersInTie, string question)
-    {
-        _tieAppearText.gameObject.SetActive(true);  //little animation when tie is appearing
-        for (int i = 0; i < 260; i++)
-        {
-            _bandTransform.sizeDelta = new Vector2(_bandTransform.sizeDelta.x, _bandTransform.sizeDelta.y+1);
-            yield return new WaitForSeconds(0.01f);
-        }
-        _tieAppearText.gameObject.SetActive(false);
-
-        for (int i = 0; i < playersInTie.Count; i++)    //how many players should appear
-        {
-            _playersInTieGO[i].gameObject.SetActive(true);
-            // _playersNames[i].text = playersInTie[i].playerName;
-        }
-
-        _tieQuestionText.text = question;
-    }
-
     public void ShowTieOnClient(string tieQuestion)
     {
-        _tieClientUI.SetActive(true);
+        miniGameUIManager.ShowTieOnClient(tieQuestion);
         _clientWaitingScreen.SetActive(false);
-        _tieQuestionClient.text = tieQuestion;
     }
 
     public void ShowTieWinner(int winnerNumber)
     {
-        for (int i = 0; i < _gameManagerNetwork.miniGameManager.playersInTie.Count; i++)
-        {
-            _playersAnswers[i].text = _gameManagerNetwork.miniGameManager.collectedTieAnswers[_gameManagerNetwork.miniGameManager.playersInTie[i]].ToString();
-        }
-
-        _winnerName.gameObject.SetActive(true);
-        _winnerName.text = $"Le gagnant est le joueur {winnerNumber} !";
-        _tieAnswer.text = $"La réponse attendue était : {_gameManagerNetwork.miniGameManager.currentTieQuestion.answer}";
-        _answerContainer.SetActive(true);
+        miniGameUIManager.ShowTieWinner(winnerNumber, _gameManagerNetwork.miniGameManager.playersInTie,
+            _gameManagerNetwork.miniGameManager.collectedTieAnswers, _gameManagerNetwork.miniGameManager.currentTieQuestion.answer);
     }
-    public void ShowTieOnClientAfterBadAnswer()
-    {
-        _tieClientUI.SetActive(true);
-        _clientWaitingScreen.SetActive(false);
-        StartCoroutine(BadAnswerAnimation());
-    }
-
-    private IEnumerator BadAnswerAnimation()
-    {
-        _errorAnswerAlreadyBeenEntered.SetActive(true);
-        yield return new WaitForSeconds(2f);
-        _errorAnswerAlreadyBeenEntered.SetActive(false);
-    }
-
     #endregion
     
 
@@ -576,9 +276,7 @@ public class UIManager : MonoBehaviour
     public void ShowWaitingScreenAndShutDownEverythingElse()
     {
         _clientWaitingScreen.SetActive(true);
-        _clientQuestionUI.SetActive(false);
-        _clientVotingArea.SetActive(false);
-        _tieClientUI.SetActive(false);
+        miniGameUIManager.ShowWaitingScreenAndShutDownEverythingElse();
     }
 
     #region CharacterSelection
@@ -630,9 +328,16 @@ public class UIManager : MonoBehaviour
     
     #endregion
 
-    public void OnSabotageClicked()
+    public void OnSabotageClicked(int targetPlayer)
     {
-        _gameManagerNetwork.myLocalPlayer.TryToSendASabotage(1);
+        if (targetPlayer >= _gameManagerNetwork.myLocalPlayer.playerData.playerNumber)
+        {
+            _gameManagerNetwork.myLocalPlayer.TryToSendASabotage(targetPlayer+1);
+        }
+        else
+        {
+            _gameManagerNetwork.myLocalPlayer.TryToSendASabotage(targetPlayer);
+        }
     }
     
     #region LaunchGame
