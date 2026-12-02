@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Text.RegularExpressions;
 using FishNet.Object;
+using System.Collections;
 using JetBrains.Annotations;
 using TMPro;
 using UnityEngine;
@@ -231,8 +232,18 @@ public class GameManagerNetwork : NetworkBehaviour
         }
     }
 
+    public void RandomPartSelection(string part, List<Sprite> sprites)
+    {
+        int randomIndex = UnityEngine.Random.Range(0, 2);
+        if (players.Count == 3)
+        {
+            uiManager.SpriteCrush(sprites[randomIndex], part);
+            
+        }
+    }
+
     #region CharacterSelection
-    
+
     public void CheckIfCharacterIsSelected(Enums.CharacterName characterName, int playerNumber) //Check if character called is already selected by a player
     {
         if (!_selectedCharacters.Contains(characterName))

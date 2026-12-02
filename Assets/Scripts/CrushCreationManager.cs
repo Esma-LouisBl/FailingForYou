@@ -88,6 +88,22 @@ public class CrushCreationManager : NetworkBehaviour
 			indexParts.RemoveAt(randomIndex);
 		}
         initializationCrushCreation(_crushParts);
+
+        switch (_crushParts[3])
+        {
+            case "Faces":
+                _gameManagerNetwork.RandomPartSelection(_crushParts[3], facesSprites);
+                break;
+            case "Hair":
+                _gameManagerNetwork.RandomPartSelection(_crushParts[3], hairSprites);
+                break;
+            case "Accessories":
+                _gameManagerNetwork.RandomPartSelection(_crushParts[3], accessoriesSprites);
+                break;
+            case "Clothes":
+                _gameManagerNetwork.RandomPartSelection(_crushParts[3], clothesSprites);
+                break;
+        }
     }
 
 	[ObserversRpc]
@@ -136,7 +152,9 @@ public class CrushCreationManager : NetworkBehaviour
                 Debug.Log("Part: " + partEnvoie);
                 break;
         }
-	}
+
+		
+    }
 
     public void IndicationDressCrush(string part)
 	{
@@ -191,13 +209,15 @@ public class CrushCreationManager : NetworkBehaviour
 	public void Confirm()
 	{
 		Debug.Log("Part: " + partEnvoie);
-		//_uiManager.CrushPC();
+		Debug.Log("PlayerNumber: " + _gameManagerNetwork.myLocalPlayer.playerData.playerNumber);
+        
+        //_uiManager.CrushPC();
         if (partEnvoie == "Hair")
 		{
             EndReflectionPlayer(_gameManagerNetwork.myLocalPlayer.playerData.playerNumber - 1, partEnvoie, index);
             NumberOfAnswer(1);
             _gameManagerNetwork.uiManager.CloseCrushCreation();
-            int valeurSprite = index + 1;
+            //int valeurSprite = index + 1;
 			//Debug.Log("Number: " + valeurSprite);
         }
 		else if (partEnvoie == "Accessories")
@@ -206,7 +226,7 @@ public class CrushCreationManager : NetworkBehaviour
             EndReflectionPlayer(_gameManagerNetwork.myLocalPlayer.playerData.playerNumber - 1, partEnvoie, index);
             NumberOfAnswer(1);
             _gameManagerNetwork.uiManager.CloseCrushCreation();
-            int valeurSprite = index + 7;
+            //int valeurSprite = index + 7;
 			//Debug.Log("Number: " + valeurSprite);
             
         }
@@ -216,7 +236,7 @@ public class CrushCreationManager : NetworkBehaviour
             EndReflectionPlayer(_gameManagerNetwork.myLocalPlayer.playerData.playerNumber - 1, partEnvoie, index);
             NumberOfAnswer(1);
             _gameManagerNetwork.uiManager.CloseCrushCreation();
-            int valeurSprite = index + 13;
+            //int valeurSprite = index + 13;
 			//Debug.Log("Number: " + valeurSprite);
             
         }
@@ -226,13 +246,16 @@ public class CrushCreationManager : NetworkBehaviour
             EndReflectionPlayer(_gameManagerNetwork.myLocalPlayer.playerData.playerNumber - 1, partEnvoie, index);
 			NumberOfAnswer(1);
 			_gameManagerNetwork.uiManager.CloseCrushCreation();
-			int valeurSprite = index + 19;
+			//int valeurSprite = index + 19;
 			//Debug.Log("Number: " + valeurSprite);
 			
         }
 
+       
+
     }
-    [ServerRpc(RequireOwnership = false)]
+	
+	[ServerRpc(RequireOwnership = false)]
     public void EndReflectionPlayer(int playerNumber, string partPlayer, int index)
     {
         //Debug.Log("Player: " + playerNumber);
@@ -269,7 +292,8 @@ public class CrushCreationManager : NetworkBehaviour
 	{
 		Answer = Answer + countAnswer;
 		Debug.Log("Answer : " + Answer);
-		if (Answer == 4 ) 
+		Debug.Log("PlayerCount : " + _gameManagerNetwork.players.Count);
+        if (Answer == _gameManagerNetwork.players.Count ) 
 		{
 
 			_gameManagerNetwork.uiManager.OpenCabinePoupee();
@@ -285,6 +309,7 @@ public class CrushCreationManager : NetworkBehaviour
     {
         _gameManagerNetwork.miniGameManager.ChooseMiniGames(3);
         _gameManagerNetwork.miniGameManager.StartMiniGame();
+        _gameManagerNetwork.uiManager.CloseCrushCreation();
     }
 
 }

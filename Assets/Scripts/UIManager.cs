@@ -486,7 +486,11 @@ public class UIManager : MonoBehaviour
         Invoke("ChangeCrushScreen", 5f);
     }
      
+    public void WaitForCrushCreation()
+    {
+        
 
+    }
     public void OpenCrushCreation()
     {
         crushCreationUI.SetActive(true);
