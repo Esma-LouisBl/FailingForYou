@@ -13,7 +13,7 @@ public class DebugManager : MonoBehaviour
     
     void Start()
     {
-        // _debugUI.SetActive(false);
+        _debugUI.SetActive(false);
     }
     
     public void ShowHideDebugUI()

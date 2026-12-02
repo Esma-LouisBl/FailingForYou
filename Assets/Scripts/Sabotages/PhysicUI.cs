@@ -18,40 +18,26 @@ public class PhysicUI : Sabotage
     
     private List<Vector3> _originalPositions = new List<Vector3>();
     private List<Quaternion> _originalRotations = new List<Quaternion>();
+
+    private bool _sabotageActive = false;
     
     //TEST
     [SerializeField] private TextMeshProUGUI _x, _y, _z;
 
     private void Start()
     {
-        InputSystem.EnableDevice(Gyroscope.current);
-        InputSystem.EnableDevice(Accelerometer.current);
-        InputSystem.EnableDevice(AttitudeSensor.current);
-        InputSystem.EnableDevice(GravitySensor.current);
-        // if (UnityEngine.InputSystem.Gyroscope.current != null)
-        // {
-        //     InputSystem.EnableDevice(UnityEngine.InputSystem.Gyroscope.current);
-        // }
-        // if (AttitudeSensor.current != null)
-        // {
-        //     InputSystem.EnableDevice(AttitudeSensor.current);
-        // }
+        if (SystemInfo.deviceType == DeviceType.Handheld)
+        {
+            InputSystem.EnableDevice(GravitySensor.current);
+        }
     }
 
     private void Update()
     {
-        Physics2D.gravity = new Vector2(GravitySensor.current.gravity.ReadValue().x*4, GravitySensor.current.gravity.ReadValue().y*4);
-        // Vector3 angularVelocity = Gyroscope.current.angularVelocity.ReadValue();
-        // Vector3 acceleration = Accelerometer.current.acceleration.ReadValue();
-        // Vector3 attitude = AttitudeSensor.current.attitude.ReadValue().eulerAngles; // ReadValue() returns a Quaternion
-        // Vector3 gravity = GravitySensor.current.gravity.ReadValue();
-        //
-        // _x.text = $"Angular Velocity\nX={angularVelocity.x:#0.00} Y={angularVelocity.y:#0.00} Z={angularVelocity.z:#0.00}\n\n" +
-        //             $"Acceleration\nX={acceleration.x:#0.00} Y={acceleration.y:#0.00} Z={acceleration.z:#0.00}\n\n" +
-        //             $"Attitude\nX={attitude.x:#0.00} Y={attitude.y:#0.00} Z={attitude.z:#0.00}\n\n" +
-        //             $"Gravity\nX={gravity.x:#0.00} Y={gravity.y:#0.00} Z={gravity.z:#0.00}";
-        //gravity y negatif : tel vers moi donc positif tel en stoppie
-        //gravity x negatif : tel vers la gauche
+        if (_sabotageActive)
+        {
+            Physics2D.gravity = new Vector2(GravitySensor.current.gravity.ReadValue().x*4, GravitySensor.current.gravity.ReadValue().y*4);
+        }
     }
 
     public override void ApplySabotage()
@@ -62,6 +48,7 @@ public class PhysicUI : Sabotage
 
     private void Initialize()
     {
+        _sabotageActive = true;
         foreach (var trfrm in _rectTransforms)
         {
             _originalPositions.Add(trfrm.localPosition);
@@ -93,6 +80,7 @@ public class PhysicUI : Sabotage
 
     private void EndSabotage()
     {
+        _sabotageActive = false;
         foreach (var rb in _rigidbodies)
         {
             rb.simulated = false;
