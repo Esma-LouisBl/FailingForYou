@@ -876,6 +876,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7605652779460963319}
     m_Modifications:
+    - target: {fileID: 237970610490193801, guid: 52bbe9d80f49287418aff7b20b809cef, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.029
+      objectReference: {fileID: 0}
     - target: {fileID: 7211619910961899080, guid: 52bbe9d80f49287418aff7b20b809cef, type: 3}
       propertyPath: m_Name
       value: P_BH_FAN
@@ -1074,7 +1078,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 6229347460810193342, guid: b76bf9629d4683141b2b4d40c1196f7e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.339
+      value: 0.158
       objectReference: {fileID: 0}
     - target: {fileID: 6229347460810193342, guid: b76bf9629d4683141b2b4d40c1196f7e, type: 3}
       propertyPath: m_LocalPosition.y
