@@ -1607,6 +1607,37 @@ MonoBehaviour:
   m_labelHash: 2.275433e-19
   m_SpriteKey: 0
   m_SpriteHash: 288244067
+--- !u!1 &2975103535855854267
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8600459182584797316}
+  m_Layer: 0
+  m_Name: bone_feet_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8600459182584797316
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2975103535855854267}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2082724870183077023}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &3212944413524134159
 GameObject:
   m_ObjectHideFlags: 0
@@ -3177,7 +3208,7 @@ GameObject:
   m_Component:
   - component: {fileID: 45939011764485214}
   m_Layer: 0
-  m_Name: bone_2
+  m_Name: bone_feet_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3498,8 +3529,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1288906788275474599}
-  - component: {fileID: 9031005785348802238}
   - component: {fileID: 5887229907446561809}
+  - component: {fileID: 9031005785348802238}
   - component: {fileID: 7636550458388320985}
   m_Layer: 0
   m_Name: Feet_L
@@ -3524,22 +3555,6 @@ Transform:
   - {fileID: 45939011764485214}
   m_Father: {fileID: 5532071556588082547}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &9031005785348802238
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6072763182117211568}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ed8b1ae4e4e52b34ea557c1c11e076fc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteResolver
-  m_CategoryHash: 4.6887886e-17
-  m_labelHash: 2.275433e-19
-  m_SpriteKey: 0
-  m_SpriteHash: 182219749
 --- !u!212 &5887229907446561809
 SpriteRenderer:
   serializedVersion: 2
@@ -3599,6 +3614,22 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &9031005785348802238
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6072763182117211568}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed8b1ae4e4e52b34ea557c1c11e076fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteResolver
+  m_CategoryHash: 4.6887886e-17
+  m_labelHash: 2.275433e-19
+  m_SpriteKey: 0
+  m_SpriteHash: 182219749
 --- !u!114 &7636550458388320985
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3629,8 +3660,8 @@ GameObject:
   m_Component:
   - component: {fileID: 2082724870183077023}
   - component: {fileID: 6888134140509765347}
-  - component: {fileID: 2597419365176135044}
   - component: {fileID: 4752383775555211558}
+  - component: {fileID: 2597419365176135044}
   m_Layer: 0
   m_Name: Feet_R
   m_TagString: Untagged
@@ -3650,7 +3681,8 @@ Transform:
   m_LocalPosition: {x: 0.0737, y: 0.0008, z: 0.001}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 8600459182584797316}
   m_Father: {fileID: 4431346295021693414}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 8.718}
 --- !u!212 &6888134140509765347
@@ -3712,26 +3744,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &2597419365176135044
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6229518093479105837}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
-  m_RootBone: {fileID: 2082724870183077023}
-  m_BoneTransforms:
-  - {fileID: 2082724870183077023}
-  m_Bounds:
-    m_Center: {x: -0.35702136, y: 0.1445173, z: -0.092}
-    m_Extent: {x: 0.06583735, y: 0.052184016, z: 0}
-  m_AlwaysUpdate: 1
-  m_AutoRebind: 0
 --- !u!114 &4752383775555211558
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3748,6 +3760,26 @@ MonoBehaviour:
   m_labelHash: 2.275433e-19
   m_SpriteKey: 0
   m_SpriteHash: 855642126
+--- !u!114 &2597419365176135044
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6229518093479105837}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
+  m_RootBone: {fileID: 2082724870183077023}
+  m_BoneTransforms:
+  - {fileID: 8600459182584797316}
+  m_Bounds:
+    m_Center: {x: -0.35702136, y: 0.1445173, z: -0.092}
+    m_Extent: {x: 0.06583735, y: 0.052184016, z: 0}
+  m_AlwaysUpdate: 1
+  m_AutoRebind: 0
 --- !u!1 &6476223701204139417
 GameObject:
   m_ObjectHideFlags: 0
