@@ -129,8 +129,6 @@ public class ServerManager : MonoBehaviour
     //Try to connect as a client
     public void CreateClient()
     {
-        _isCamAvailable = false; //false to stop qr code scanning
-        
         // Put the line below not in comment if you want to test in SIMULATOR
         // _uiManager.GetComponent<PlayerInput>().defaultControlScheme = "Mobile";
         
