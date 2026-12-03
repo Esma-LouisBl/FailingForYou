@@ -43,7 +43,6 @@ public class PhysicUI : Sabotage
     public override void ApplySabotage()
     {
         Initialize();
-        // StartCoroutine(JustToSeeIfItWorks());
     }
 
     private void Initialize()
@@ -63,19 +62,6 @@ public class PhysicUI : Sabotage
         {
             col.enabled = true;
         }
-    }
-
-    private IEnumerator JustToSeeIfItWorks()
-    {
-        yield return new WaitForSeconds(5f);
-        Physics2D.gravity = Vector2.up;
-        yield return new WaitForSeconds(5f);
-        Physics2D.gravity = Vector2.down;
-        yield return new WaitForSeconds(5f);
-        Physics2D.gravity = Vector2.left;
-        yield return new WaitForSeconds(5f);
-        Physics2D.gravity = Vector2.right;
-        EndSabotage();
     }
 
     private void EndSabotage()
