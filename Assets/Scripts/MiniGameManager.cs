@@ -191,12 +191,13 @@ public class MiniGameManager : NetworkBehaviour
     {
         if (_gameManagerNetwork.players.Count < 4)
         {
-            yield return new WaitForSeconds(8f);
+            Debug.Log(textAnswers[1].Length/25f + textAnswers[2].Length/25f + textAnswers[3].Length/25f);
+            yield return new WaitForSeconds(textAnswers[1].Length/20f + textAnswers[2].Length/20f + textAnswers[3].Length/20f +3f);
             StartVotePhaseToClient(textAnswers[1], textAnswers[2], textAnswers[3], textAnswers[4]);
         }
         else
         {
-            yield return new WaitForSeconds(10f);
+            yield return new WaitForSeconds(textAnswers[1].Length/20f + textAnswers[2].Length/20f + textAnswers[3].Length/20f + textAnswers[4].Length/20f +4f);
             StartVotePhaseToClient(textAnswers[1], textAnswers[2], textAnswers[3], textAnswers[4]);
         }
 

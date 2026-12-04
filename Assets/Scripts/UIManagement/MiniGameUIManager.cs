@@ -167,12 +167,12 @@ public class MiniGameUIManager : MonoBehaviour
     {
         yield return new WaitForSeconds(1f);
         _answerOnHost1.SetActive(true);
-        yield return new WaitForSeconds(2f);
+        yield return new WaitForSeconds(_answer1Host.text.Length / 20f + 1f); //I try this because we can read approximately 25 chr/sec
         _answerOnHost2.SetActive(true);
-        yield return new WaitForSeconds(2f);
+        yield return new WaitForSeconds(_answer2Host.text.Length / 20f + 1f);
         _answerOnHost3.SetActive(true);
         if (!fourPlayers) yield break;
-        yield return new WaitForSeconds(2f);
+        yield return new WaitForSeconds(_answer3Host.text.Length / 20f + 1f);
         _answerOnHost4.SetActive(true);
     }
     

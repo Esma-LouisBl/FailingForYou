@@ -55,11 +55,24 @@ MonoBehaviour:
   - {fileID: 11400000, guid: bff368d264df85447b478d6616f52c8f, type: 2}
   - {fileID: 11400000, guid: 9db95e93ba993134ba556444b3a34958, type: 2}
   - {fileID: 11400000, guid: 0cfd6fa2a2befd746ad06515d2687fd8, type: 2}
+  - {fileID: 11400000, guid: 2a9d52ddb77d9494a824f44a53f1385d, type: 2}
+  - {fileID: 11400000, guid: 240da9487f8134144b2a845915cc8490, type: 2}
+  - {fileID: 11400000, guid: a6763193f2c87694b8eb33f565c39344, type: 2}
+  - {fileID: 11400000, guid: 3258dd7c3afefa3418da295186e87272, type: 2}
+  - {fileID: 11400000, guid: 7cfaf4dc0dd94864788406b4452decfa, type: 2}
+  - {fileID: 11400000, guid: cb6a1ea309e32f9428ffe8fd7ef46ceb, type: 2}
+  - {fileID: 11400000, guid: 224e3d1d4bb66ea4989ff04377976b1b, type: 2}
+  - {fileID: 11400000, guid: 314901964e3393e49abcbec34d880142, type: 2}
+  - {fileID: 11400000, guid: 0e83d96f0c7370e4cb5d82f2cffbdf85, type: 2}
   tieQuestions:
   - {fileID: 11400000, guid: 4deb0a12e8af9e548a1b4513cc670057, type: 2}
+  - {fileID: 11400000, guid: 24293c520dcc10a418d32bf26e146d17, type: 2}
+  - {fileID: 11400000, guid: 8171364ea49131c4d94de1e660ac7a0c, type: 2}
+  - {fileID: 11400000, guid: 9a2c526e5657fb54883cb1c04c591319, type: 2}
+  - {fileID: 11400000, guid: 223890c487dd04843ae5022a66d99208, type: 2}
   currentTieQuestion: {fileID: 0}
   amountOfMiniGames: 3
-  time: 40
+  time: 60
   textAnswers:
     NetworkManager: {fileID: 0}
     NetworkBehaviour: {fileID: 0}
@@ -127,7 +140,7 @@ MonoBehaviour:
   _initializeOrder: 0
   _preventDespawnOnDisconnect: 0
   _defaultDespawnType: 0
-  _initializedTimestamp: -8584079911089555241
+  _initializedTimestamp: -8584052294943631678
 --- !u!114 &1690207244831805854
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -183,22 +196,53 @@ MonoBehaviour:
   _answerOnHost2: {fileID: 0}
   _answerOnHost3: {fileID: 0}
   _answerOnHost4: {fileID: 0}
-  _answer1VoteTokens: []
-  _answer2VoteTokens: []
-  _answer3VoteTokens: []
-  _answer4VoteTokens: []
+  _answer1VoteTokens:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  _answer2VoteTokens:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  _answer3VoteTokens:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  _answer4VoteTokens:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   _tieHostUI: {fileID: 0}
   _bandTransform: {fileID: 0}
   _tieAppearText: {fileID: 0}
   _tieQuestionText: {fileID: 0}
-  _playersInTieGO: []
-  _playersNames: []
-  _playersImages: []
-  _playersAnswers: []
+  _playersInTieGO:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  _playersNames:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  _playersImages:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  _playersAnswers:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   _answerContainer: {fileID: 0}
   _tieAnswer: {fileID: 0}
   _winnerName: {fileID: 0}
-  _fastestPlayer: []
+  _fastestPlayer:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   _tieClientUI: {fileID: 0}
   _tieQuestionClient: {fileID: 0}
-  _errorAnswerAlreadyBeenEntered: {fileID: 0}
