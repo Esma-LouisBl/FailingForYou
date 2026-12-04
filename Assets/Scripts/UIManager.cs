@@ -27,6 +27,7 @@ public class UIManager : MonoBehaviour
     [SerializeField] private GameObject _partHair, _partFace, _partAccessorie, _partClothe;
     [SerializeField] private GameObject _cabinePoupee;
     public GameObject crushCreationUI, crushCreationPC, intropresenter, codeBackgroundImage;
+    [SerializeField] private GameObject _WaitPlayerPart;
     public TextMeshProUGUI codeTextBackground;
     public GameObject choseCrushPart;
     
@@ -488,8 +489,7 @@ public class UIManager : MonoBehaviour
      
     public void WaitForCrushCreation()
     {
-        
-
+        _WaitPlayerPart.SetActive(true);
     }
     public void OpenCrushCreation()
     {
@@ -501,6 +501,10 @@ public class UIManager : MonoBehaviour
         crushCreationUI.SetActive(false);
     }
 
+    public void WaitForPlayerToCreateCrush()
+    {
+        
+    }
 
     public void OpenCabinePoupee()
     {

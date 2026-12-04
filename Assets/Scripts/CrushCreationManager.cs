@@ -216,39 +216,39 @@ public class CrushCreationManager : NetworkBehaviour
 		{
             EndReflectionPlayer(_gameManagerNetwork.myLocalPlayer.playerData.playerNumber - 1, partEnvoie, index);
             NumberOfAnswer(1);
-            _gameManagerNetwork.uiManager.CloseCrushCreation();
+            _gameManagerNetwork.uiManager.WaitForCrushCreation();
             //int valeurSprite = index + 1;
-			//Debug.Log("Number: " + valeurSprite);
+            //Debug.Log("Number: " + valeurSprite);
         }
 		else if (partEnvoie == "Accessories")
 		{
 
             EndReflectionPlayer(_gameManagerNetwork.myLocalPlayer.playerData.playerNumber - 1, partEnvoie, index);
             NumberOfAnswer(1);
-            _gameManagerNetwork.uiManager.CloseCrushCreation();
+            _gameManagerNetwork.uiManager.WaitForCrushCreation();
             //int valeurSprite = index + 7;
-			//Debug.Log("Number: " + valeurSprite);
-            
+            //Debug.Log("Number: " + valeurSprite);
+
         }
 		else if (partEnvoie == "Faces")
 		{
 
             EndReflectionPlayer(_gameManagerNetwork.myLocalPlayer.playerData.playerNumber - 1, partEnvoie, index);
             NumberOfAnswer(1);
-            _gameManagerNetwork.uiManager.CloseCrushCreation();
+            _gameManagerNetwork.uiManager.WaitForCrushCreation();
             //int valeurSprite = index + 13;
-			//Debug.Log("Number: " + valeurSprite);
-            
+            //Debug.Log("Number: " + valeurSprite);
+
         }
 		else if (partEnvoie == "Clothes")
 		{
 
             EndReflectionPlayer(_gameManagerNetwork.myLocalPlayer.playerData.playerNumber - 1, partEnvoie, index);
 			NumberOfAnswer(1);
-			_gameManagerNetwork.uiManager.CloseCrushCreation();
-			//int valeurSprite = index + 19;
-			//Debug.Log("Number: " + valeurSprite);
-			
+            _gameManagerNetwork.uiManager.WaitForCrushCreation();
+            //int valeurSprite = index + 19;
+            //Debug.Log("Number: " + valeurSprite);
+
         }
 
        
@@ -297,19 +297,27 @@ public class CrushCreationManager : NetworkBehaviour
 		{
 
 			_gameManagerNetwork.uiManager.OpenCabinePoupee();
-			_gameManagerNetwork.uiManager.CloseCrushCreationPC();
+            
 
-			Invoke("MiniGameLunch", 5f);
+            Invoke("MiniGameLunch", 5f);
             
 
         }
 	}
+    [ObserversRpc]
+    public void CloseCrushCreation()
+    {
+        _gameManagerNetwork.uiManager.CloseCrushCreation();
+    }
+
 
     public void MiniGameLunch()
     {
+        _gameManagerNetwork.uiManager.CloseCrushCreationPC();
+        CloseCrushCreation();
         _gameManagerNetwork.miniGameManager.ChooseMiniGames(3);
         _gameManagerNetwork.miniGameManager.StartMiniGame();
-        _gameManagerNetwork.uiManager.CloseCrushCreation();
+        
     }
 
 }
