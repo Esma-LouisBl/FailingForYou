@@ -130,7 +130,7 @@ public class ServerManager : MonoBehaviour
     public void CreateClient()
     {
         _isCamAvailable = false; //to ensure qr code doesnt scan
-        _cameraTexture.Stop();
+        if (SystemInfo.deviceType == DeviceType.Handheld){_cameraTexture.Stop();} //Stop the camera
         
         // Put the line below not in comment if you want to test in SIMULATOR
         // _uiManager.GetComponent<PlayerInput>().defaultControlScheme = "Mobile";

@@ -20,9 +20,6 @@ public class PhysicUI : Sabotage
     private List<Quaternion> _originalRotations = new List<Quaternion>();
 
     private bool _sabotageActive = false;
-    
-    //TEST
-    [SerializeField] private TextMeshProUGUI _x, _y, _z;
 
     private void Start()
     {

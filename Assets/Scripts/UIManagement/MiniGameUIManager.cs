@@ -63,6 +63,23 @@ public class MiniGameUIManager : MonoBehaviour
         _hostQuestionUI.SetActive(true);
         _hostTextAnswersRevelationUI.SetActive(false);
         _tieHostUI.SetActive(false);
+
+        foreach (var token in _answer1VoteTokens)
+        {
+            token.gameObject.SetActive(false);
+        }
+        foreach (var token in _answer2VoteTokens)
+        {
+            token.gameObject.SetActive(false);
+        }
+        foreach (var token in _answer3VoteTokens)
+        {
+            token.gameObject.SetActive(false);
+        }
+        foreach (var token in _answer4VoteTokens)
+        {
+            token.gameObject.SetActive(false);
+        }
     }
     
     public void UpdateMiniGameUIClient(MiniGameData miniGame)
