@@ -134,6 +134,11 @@ public class MiniGameManager : NetworkBehaviour
             {
                 time--;
                 _uiManager.UpdateTimer(time);
+
+                if (time < 11)
+                {
+                    _gameManagerNetwork.soundManager.PlaySound(Enums.Sound.bip);
+                }
             }
         }
 

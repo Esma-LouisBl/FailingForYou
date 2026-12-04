@@ -68,4 +68,9 @@ public class Enums : MonoBehaviour
         sound,
         photographic
     }
+
+    public enum Sound
+    {
+        bip
+    }
 }
