@@ -85,7 +85,7 @@ public class ServerManager : MonoBehaviour
     
     void Update()
     {
-        if (SystemInfo.deviceType == DeviceType.Handheld) //Handheld or Desktop in our case
+        if (SystemInfo.deviceType == DeviceType.Handheld && _isCamAvailable) //Handheld or Desktop in our case
         {
             UpdateCameraRender();
             Scan();
@@ -129,6 +129,9 @@ public class ServerManager : MonoBehaviour
     //Try to connect as a client
     public void CreateClient()
     {
+        _isCamAvailable = false; //to ensure qr code doesnt scan
+        _cameraTexture.Stop();
+        
         // Put the line below not in comment if you want to test in SIMULATOR
         // _uiManager.GetComponent<PlayerInput>().defaultControlScheme = "Mobile";
         
