@@ -21,7 +21,7 @@ public class MiniGameManager : NetworkBehaviour
     
     public int amountOfMiniGames = 3;
 
-    public int time = 40;
+    public int time = 60;
     private bool _timerIsOn;
     
     // This list stocks text answers ordered like the players (textAnswers[2] -> player2's answer)
@@ -99,7 +99,7 @@ public class MiniGameManager : NetworkBehaviour
         _uiManager.HideConnectionUI();
         _uiManager.UpdateMiniGameUIHost(miniGame);
 
-        time = 40;
+        time = 60;
         _timerIsOn = true;
         StartCoroutine(Timer());
 
@@ -110,7 +110,7 @@ public class MiniGameManager : NetworkBehaviour
 
     private IEnumerator Timer()
     {
-        time = 40;
+        time = 60;
         for (int i = 0; i < 41; i++)
         {
             if (time == 0)
@@ -173,7 +173,7 @@ public class MiniGameManager : NetworkBehaviour
     public void StartVotePhase()
     {
         _timerIsOn = false;
-        time = 40;
+        time = 60;
         _uiManager.UpdateTimer(time);
         collectedVotes = 0; //variable reset
         votes.Clear();
@@ -252,7 +252,7 @@ public class MiniGameManager : NetworkBehaviour
     public void MiniGameWinnerElection()
     {
         _timerIsOn = false;
-        time = 40;
+        time = 60;
         _uiManager.UpdateTimer(time);
         
         Dictionary<int, int> ranking = new Dictionary<int, int>();  //acts like a podium : the first int is the PLAYER, the second int is the RANK associated
@@ -429,7 +429,7 @@ public class MiniGameManager : NetworkBehaviour
         {
             TieWinnerElection();
             _timerIsOn = false;
-            time = 40;
+            time = 60;
             _uiManager.UpdateTimer(time);
         }
     }
