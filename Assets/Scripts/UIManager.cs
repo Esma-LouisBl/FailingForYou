@@ -26,7 +26,7 @@ public class UIManager : MonoBehaviour
     #region OtherSerializeFields
 
     
-    [SerializeField]  private GameManagerNetwork _gameManagerNetwork;
+    public GameManagerNetwork _gameManagerNetwork;
     
 
 
@@ -52,6 +52,7 @@ public class UIManager : MonoBehaviour
     private string _selectedCharacterName;
     private bool _canSelectName = true; //false when player selected its name (local)
 
+    private int _sabotageTargetPlayer = 0;
 
 
     #region inputSystem
@@ -311,11 +312,6 @@ public class UIManager : MonoBehaviour
         }
     }
 
-    public void ResetButtonCharacterSelection() //Deselect every buttons by selecting another
-    {
-        _deselectionButton.Select();
-    }
-
     public void SelectName()
     {
         if (_nameEntered.text != "" && _canSelectName)
@@ -328,16 +324,25 @@ public class UIManager : MonoBehaviour
     
     #endregion
 
-    public void OnSabotageClicked(int targetPlayer)
+    public void OnSabotageClicked()
     {
-        if (targetPlayer >= _gameManagerNetwork.myLocalPlayer.playerData.playerNumber)
+        if (_sabotageTargetPlayer != 0)
         {
-            _gameManagerNetwork.myLocalPlayer.TryToSendASabotage(targetPlayer+1);
+            if (_sabotageTargetPlayer >= _gameManagerNetwork.myLocalPlayer.playerData.playerNumber)
+            {
+                _gameManagerNetwork.myLocalPlayer.TryToSendASabotage(_sabotageTargetPlayer+1);
+            }
+            else
+            {
+                _gameManagerNetwork.myLocalPlayer.TryToSendASabotage(_sabotageTargetPlayer);
+            }
+            DeselectOnClient();
         }
-        else
-        {
-            _gameManagerNetwork.myLocalPlayer.TryToSendASabotage(targetPlayer);
-        }
+    }
+    
+    public void OnPlayerToSabotageClicked(int targetPlayer)
+    {
+        _sabotageTargetPlayer = targetPlayer;
     }
     
     #region LaunchGame
@@ -348,4 +353,9 @@ public class UIManager : MonoBehaviour
     }
     
     #endregion
+
+    public void DeselectOnClient()//Deselect every buttons by selecting another hidden one
+    {
+        _deselectionButton.Select();
+    }
 }

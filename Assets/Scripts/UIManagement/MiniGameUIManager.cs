@@ -6,6 +6,8 @@ using UnityEngine.UI;
 
 public class MiniGameUIManager : MonoBehaviour
 {
+    [SerializeField] private UIManager _uiManager;
+    
     [SerializeField] private TextMeshProUGUI _timerText;
     [SerializeField] private TextMeshProUGUI _hostQuestionTMP, _hostQuestionTypeTMP, _hostQuestionGenreTMP;
     [SerializeField] private GameObject _hostQuestionUI;
@@ -45,6 +47,10 @@ public class MiniGameUIManager : MonoBehaviour
     [Header("Tie (client)")]
     [SerializeField] private GameObject _tieClientUI;
     [SerializeField] private TextMeshProUGUI _tieQuestionClient;
+    
+    [Header("Sabotage")]
+    [SerializeField] private TextMeshProUGUI _sabotagePlayer1Name, _sabotagePlayer2Name, _sabotagePlayer3Name;
+    
     private void Start()
     {
         // Hide some UI we don't want to see
@@ -330,5 +336,29 @@ public class MiniGameUIManager : MonoBehaviour
         _clientQuestionUI.SetActive(false);
         _clientVotingArea.SetActive(false);
         _tieClientUI.SetActive(false);
+    }
+
+    public void SetSabotageUI(int playersCount)
+    {
+        int j = 0;
+        for (int i = 0; i < playersCount; i++)
+        {
+            if (i+1 != _uiManager._gameManagerNetwork.myLocalPlayer.playerData.playerNumber)
+            {
+                j++;
+                switch (j)
+                {
+                    case 1:
+                        _sabotagePlayer1Name.text = _uiManager._gameManagerNetwork.GetPlayerName(i+1);
+                        break;
+                    case 2:
+                        _sabotagePlayer2Name.text = _uiManager._gameManagerNetwork.GetPlayerName(i+1);
+                        break;
+                    case 3:
+                        _sabotagePlayer3Name.text = _uiManager._gameManagerNetwork.GetPlayerName(i+1);
+                        break;
+                }
+            }
+        }
     }
 }

@@ -62,6 +62,7 @@ public class GameManagerNetwork : NetworkBehaviour
     
     public void PlayGame()
     {
+        SetPlayerNamesOnClient(_playerNames);
         miniGameManager.ChooseMiniGames(3);
         miniGameManager.StartMiniGame();
     }
@@ -80,10 +81,23 @@ public class GameManagerNetwork : NetworkBehaviour
         
         playerToAdd.AssignMyPlayerNumber(_incrementalValue);//_instanceIdRepertory[instanceIdReceived]
     }
-
+    
     public string GetPlayerName(int playerNumberToGet)
     {
         return _playerNames[playerNumberToGet];
+    }
+    
+    /*
+    public void SetPlayerNames()
+    {
+        SetPlayerNamesOnClient(_playerNames);
+    }
+    */
+
+    [ObserversRpc]
+    public void SetPlayerNamesOnClient(Dictionary<int, string> playerNames)
+    {
+        _playerNames = playerNames;
     }
     
     public void UpdateGamePhaseOnServer(Enums.GamePhase phase)
@@ -244,7 +258,7 @@ public class GameManagerNetwork : NetworkBehaviour
         {
             if (selectedCharacter == Enums.CharacterName.None)
             {
-                uiManager.ResetButtonCharacterSelection();
+                uiManager.DeselectOnClient();
             }
             else
             {
