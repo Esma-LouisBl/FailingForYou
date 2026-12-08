@@ -298,7 +298,7 @@ public class MiniGameManager : NetworkBehaviour
         }
 
         //check if there are ties
-        for (int i = 1; i < 4; i++)     //we check for all the 4 possible ranks
+        for (int i = 1; i <= 4; i++)     //we check for all the 4 possible ranks
         {
             playersInTie.Clear();
             foreach (var values in ranking)
@@ -322,13 +322,15 @@ public class MiniGameManager : NetworkBehaviour
         {
             if (playersInTie.Count < 2)
             {
-                SendPlayerReward(player.Key, player.Value);
+                if (_gameManagerNetwork.players.Count == 4){SendPlayerReward(true, player.Key, player.Value);}
+                else{SendPlayerReward(false, player.Key, player.Value);}
             }
             else
             {
                 if (!playersInTie.Contains(player.Key))
                 {
-                    SendPlayerReward(player.Key, player.Value);
+                    if (_gameManagerNetwork.players.Count == 4){SendPlayerReward(true, player.Key, player.Value);}
+                    else{SendPlayerReward(false, player.Key, player.Value);}
                 }
             }
         }
@@ -343,7 +345,7 @@ public class MiniGameManager : NetworkBehaviour
     }
 
     [ObserversRpc]
-    private void SendPlayerReward(int playerNumber, int reward)
+    private void SendPlayerReward(bool fourPlayers, int playerNumber, int reward)
     {
         if (_gameManagerNetwork.myLocalPlayer.playerData.playerNumber == playerNumber)
         {
@@ -358,13 +360,15 @@ public class MiniGameManager : NetworkBehaviour
                     break;
                 case 3:
                     _gameManagerNetwork.myLocalPlayer.playerData.playerMoney += 2;
-                    //ADD HERE A SABOTAGE WHEN THREE PLAYERS IN GAME
+                    if (!fourPlayers){_gameManagerNetwork.myLocalPlayer.playerData.playerSabotages++;} //earn a sabotage
                     break;
                 case 4:
                     _gameManagerNetwork.myLocalPlayer.playerData.playerMoney += 1;
                     _gameManagerNetwork.myLocalPlayer.playerData.playerSabotages++;
                     break;
             }
+            
+            _uiManager.UpdateMoney();
         }
     }
 
@@ -454,11 +458,23 @@ public class MiniGameManager : NetworkBehaviour
         
         _uiManager.ShowTieWinner(winner);
         
-        SendPlayerReward(winner, 1);    //send rewards to those who cannot receive it yet
+        //send rewards to those who cannot receive it yet
+        if (_gameManagerNetwork.players.Count == 4) { SendPlayerReward(true, winner, 1);}
+        else {SendPlayerReward(false, winner, 1);}
         playersInTie.Remove(winner);
-        foreach (var player in playersInTie)
+        if (_gameManagerNetwork.players.Count == 4)
         {
-            SendPlayerReward(player, 2);
+            foreach (var player in playersInTie)
+            {
+                SendPlayerReward(true, player, 2);
+            }
+        }
+        else
+        {
+            foreach (var player in playersInTie)
+            {
+                SendPlayerReward(false, player, 2);
+            }
         }
         Invoke(nameof(FinishMiniGame), 4f);
     }
