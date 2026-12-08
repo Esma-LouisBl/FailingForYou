@@ -37,6 +37,9 @@ public class UIManager : MonoBehaviour
 
     [SerializeField] private Button _deselectionButton;
     [SerializeField] private TMP_InputField _nameEntered;
+
+    [SerializeField] [Tooltip("Where you see the player's money on mobile")]
+    private TextMeshProUGUI _moneyTMP;
     
     #endregion
 
@@ -338,6 +341,12 @@ public class UIManager : MonoBehaviour
         {
             _gameManagerNetwork.myLocalPlayer.TryToSendASabotage(targetPlayer);
         }
+    }
+
+    //Launched on clients after they earn money (and after they spend it)
+    public void UpdateMoney()
+    {
+        _moneyTMP.text = _gameManagerNetwork.myLocalPlayer.playerData.playerMoney +" $";
     }
     
     #region LaunchGame
