@@ -296,7 +296,7 @@ public class MiniGameManager : NetworkBehaviour
         }
 
         //check if there are ties
-        for (int i = 1; i < 4; i++)     //we check for all the 4 possible ranks
+        for (int i = 1; i <= 4; i++)     //we check for all the 4 possible ranks
         {
             playersInTie.Clear();
             foreach (var values in ranking)
