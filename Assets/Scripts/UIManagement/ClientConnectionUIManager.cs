@@ -1,8 +1,11 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class ClientConnectionUIManager : MonoBehaviour
 {
     [SerializeField] private GameObject _clientConnectionUICode, _clientConnectionUIQRCode, _clientConnectionUICharacterSelection, _clientConnectionUINameSelection, _clientConnectionUIWelcome, _clientConnectionUIConnecting;
+
+    [SerializeField] private GameObject _launchGameButton, _player1ConnectedSlot, _player2ConnectedSlot, _player3ConnectedSlot, _player4ConnectedSlot;
     [SerializeField] UIManager _uiManager;
     
     public void HideClientConnectionUIQRCode()
@@ -49,5 +52,29 @@ public class ClientConnectionUIManager : MonoBehaviour
     public void ShowClientConnectionUIConnecting()
     {
         _clientConnectionUIConnecting.SetActive(true);
+    }
+
+    public void UpdateClientConnectingUI(int playersConnected)
+    {
+        if (playersConnected >= 1)
+        {
+            _player1ConnectedSlot.GetComponent<RawImage>().color = Color.darkBlue;
+            if (playersConnected >= 2)
+            {
+                _player2ConnectedSlot.GetComponent<RawImage>().color = Color.darkBlue;
+                if (playersConnected >= 3)
+                {
+                    if (_uiManager.gameManagerNetwork.myLocalPlayer.playerData.playerNumber == 1)
+                    {
+                        _launchGameButton.SetActive(true);
+                    }
+                    _player3ConnectedSlot.GetComponent<RawImage>().color = Color.darkBlue;
+                    if (playersConnected >= 4)
+                    {
+                        _player4ConnectedSlot.GetComponent<RawImage>().color = Color.darkBlue;
+                    }
+                }
+            }
+        }
     }
 }

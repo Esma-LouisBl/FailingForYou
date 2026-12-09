@@ -343,19 +343,19 @@ public class MiniGameUIManager : MonoBehaviour
         int j = 0;
         for (int i = 0; i < playersCount; i++)
         {
-            if (i+1 != _uiManager._gameManagerNetwork.myLocalPlayer.playerData.playerNumber)
+            if (i+1 != _uiManager.gameManagerNetwork.myLocalPlayer.playerData.playerNumber)
             {
                 j++;
                 switch (j)
                 {
                     case 1:
-                        _sabotagePlayer1Name.text = _uiManager._gameManagerNetwork.GetPlayerName(i+1);
+                        _sabotagePlayer1Name.text = _uiManager.gameManagerNetwork.GetPlayerName(i+1);
                         break;
                     case 2:
-                        _sabotagePlayer2Name.text = _uiManager._gameManagerNetwork.GetPlayerName(i+1);
+                        _sabotagePlayer2Name.text = _uiManager.gameManagerNetwork.GetPlayerName(i+1);
                         break;
                     case 3:
-                        _sabotagePlayer3Name.text = _uiManager._gameManagerNetwork.GetPlayerName(i+1);
+                        _sabotagePlayer3Name.text = _uiManager.gameManagerNetwork.GetPlayerName(i+1);
                         break;
                 }
             }

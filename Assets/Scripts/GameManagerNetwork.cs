@@ -80,6 +80,8 @@ public class GameManagerNetwork : NetworkBehaviour
         // }
         
         playerToAdd.AssignMyPlayerNumber(_incrementalValue);//_instanceIdRepertory[instanceIdReceived]
+        
+        UpdateConnectingUIOnClient(players.Count);
     }
     
     public string GetPlayerName(int playerNumberToGet)
@@ -329,4 +331,10 @@ public class GameManagerNetwork : NetworkBehaviour
     }
 
     #endregion
+
+    [ObserversRpc]
+    public void UpdateConnectingUIOnClient(int playersConnected)
+    {
+        uiManager.clientConnectionUIManager.UpdateClientConnectingUI(playersConnected);
+    }
 }
