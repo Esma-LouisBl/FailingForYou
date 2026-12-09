@@ -27,13 +27,16 @@ public class MiniGameManager : NetworkBehaviour
     // This list stocks text answers ordered like the players (textAnswers[2] -> player2's answer)
     [AllowMutableSyncType]
     public SyncList<string> textAnswers = new();
-    // private List<int> _votes = new List<int>(); 
     public Dictionary<string, int> votes = new Dictionary<string, int>();
 
     public int collectedAnswers, collectedVotes;
     
     public List<int> playersInTie = new List<int>();
     public List<float> collectedTieAnswers = new List<float>(); //list of answers ordered like players
+    
+    //ABOUT HINTS
+    [SerializeField] private List<Hints> _allHints;
+    private List<Enums.ItemCategory> _crushTastes;
 
     #endregion
     
@@ -106,6 +109,19 @@ public class MiniGameManager : NetworkBehaviour
         SendGamePhaseToGameManagerNetwork(Enums.GamePhase.answeringQuestion);
         
         LaunchMiniGameToClient(miniGame);
+    }
+
+    public void SetCrushTastes()
+    {
+        int r = Random.Range(0, 2);
+        if (r == 0) {_crushTastes.Add(Enums.ItemCategory.sweet);}
+        else {_crushTastes.Add(Enums.ItemCategory.salted);}
+        r = Random.Range(0, 2);
+        if (r == 0) {_crushTastes.Add(Enums.ItemCategory.hot);}
+        else {_crushTastes.Add(Enums.ItemCategory.cold);}
+        r = Random.Range(0, 2);
+        if (r == 0) {_crushTastes.Add(Enums.ItemCategory.fat);}
+        else {_crushTastes.Add(Enums.ItemCategory.healthy);}
     }
 
     private IEnumerator Timer()
@@ -191,7 +207,6 @@ public class MiniGameManager : NetworkBehaviour
     {
         if (_gameManagerNetwork.players.Count < 4)
         {
-            Debug.Log(textAnswers[1].Length/25f + textAnswers[2].Length/25f + textAnswers[3].Length/25f);
             yield return new WaitForSeconds(textAnswers[1].Length/20f + textAnswers[2].Length/20f + textAnswers[3].Length/20f +3f);
             StartVotePhaseToClient(textAnswers[1], textAnswers[2], textAnswers[3], textAnswers[4]);
         }
@@ -351,7 +366,7 @@ public class MiniGameManager : NetworkBehaviour
             {
                 case 1:
                     _gameManagerNetwork.myLocalPlayer.playerData.playerMoney += 3;
-                    //Add also a hint when they will be implemented--------------------------------
+                    AskForHint(playerNumber);
                     break;
                 case 2:
                     _gameManagerNetwork.myLocalPlayer.playerData.playerMoney += 3;
@@ -367,6 +382,35 @@ public class MiniGameManager : NetworkBehaviour
             }
             
             _uiManager.UpdateMoney();
+        }
+    }
+    [ServerRpc(RequireOwnership = false)]
+    public void AskForHint(int playerNumber)
+    {
+        Debug.Log("ask for hint");
+        Hints hintToSend = ScriptableObject.CreateInstance<Hints>();
+        foreach (var hint in _allHints)
+        {
+            Debug.Log("un tour de boucle");
+            if (_crushTastes.Contains(hint.category))
+            {
+                Debug.Log("un indice qui est bon pour la crush");
+                hintToSend = hint;
+                _allHints.Remove(hint);
+                break;
+            }
+        }
+        EarnHint(playerNumber, hintToSend);
+    }
+
+    [ObserversRpc]
+    public void EarnHint(int playerNumber, Hints hint)
+    {
+        if (_gameManagerNetwork.myLocalPlayer.playerData.playerNumber == playerNumber)
+        {
+            Debug.Log("j'ai earn un hint : " + hint.sentence);
+            _gameManagerNetwork.myLocalPlayer.playerData.hints.Add(hint);
+            _uiManager.AddHint(hint, _gameManagerNetwork.myLocalPlayer.playerData.hints.Count); //to update it on UI
         }
     }
 
@@ -392,11 +436,6 @@ public class MiniGameManager : NetworkBehaviour
         for (int i = 0; i < playersInTie.Count; i++)
         {
             playersNames.Add(_gameManagerNetwork.GetPlayerName(i+1));
-        }
-
-        foreach (var player in playersNames)
-        {
-            Debug.Log(player);
         }
         _uiManager.ShowTieOnHost(playersInTie, playersNames, currentTieQuestion.question);
     }

@@ -38,8 +38,16 @@ public class UIManager : MonoBehaviour
     [SerializeField] private Button _deselectionButton;
     [SerializeField] private TMP_InputField _nameEntered;
 
+    [Header("Player informations")]
     [SerializeField] [Tooltip("Where you see the player's money on mobile")]
     private TextMeshProUGUI _moneyTMP;
+
+    [SerializeField]
+    private GameObject _hintsUI;
+    [SerializeField]
+    private List<GameObject> _hints = new List<GameObject>();
+    [SerializeField]
+    private List<TextMeshProUGUI> _hintTexts = new List<TextMeshProUGUI>();
     
     #endregion
 
@@ -204,10 +212,30 @@ public class UIManager : MonoBehaviour
 
     public void ShowClientMainUI()
     {
+        _hintsUI.SetActive(false);
+        foreach (var hint in _hints)
+        {
+            hint.SetActive(false);
+        }
         _clientMainUI.SetActive(true);
         _hostUI.SetActive(false);
         
         _clientConnectionUI.SetActive(false);
+    }
+
+    public void AddHint(Hints hintToAdd, int numberOfHints)
+    {
+        _hintTexts[numberOfHints - 1].text = hintToAdd.sentence;
+        string word;
+        string text = _hintTexts[numberOfHints - 1].text;
+        // for (int i = 0; i < text.Length; i++)
+        // {
+        //     if (text[i].ToString() == " ")
+        //     {
+        //         
+        //     }
+        // }
+        _hints[numberOfHints - 1].SetActive(true);
     }
 
     #region MiniGame

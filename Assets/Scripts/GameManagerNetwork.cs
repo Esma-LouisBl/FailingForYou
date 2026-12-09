@@ -64,6 +64,7 @@ public class GameManagerNetwork : NetworkBehaviour
     {
         miniGameManager.ChooseMiniGames(3);
         miniGameManager.StartMiniGame();
+        miniGameManager.SetCrushTastes();
     }
     
     public void AddPlayer(PlayerNetwork playerToAdd, int instanceIdReceived)
