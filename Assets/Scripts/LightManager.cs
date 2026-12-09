@@ -147,7 +147,7 @@ public class LightManager : MonoBehaviour
     public Color keyMorningFantastic;
 
     public float atticMorningFantasticIntensity;
-    public float keyMorningFantasticintensity;
+    public float keyMorningFantasticIntensity;
 
     public float spotFanMorningIntensity;
     public Color spotFanMorningColor;
@@ -365,8 +365,8 @@ public class LightManager : MonoBehaviour
         atticDirectionalLight.color = atticMorningFantastic;
         keyDirectionalLight.color = keyMorningFantastic;
 
-        atticDirectionalLight.intensity = atticMorningDramaticIntensity;
-        keyDirectionalLight.intensity = keyMorningDramaticIntensity;
+        atticDirectionalLight.intensity = atticMorningFantasticIntensity;
+        keyDirectionalLight.intensity = keyMorningFantasticIntensity;
 
         atticDirectionalLight.transform.eulerAngles = directionDirectionalMorning;
 
@@ -401,16 +401,41 @@ public class LightManager : MonoBehaviour
     }
     public void MorningHisSet()
     {
+        atticDirectionalLight.color = atticMorningHistoric;
+        keyDirectionalLight.color = keyMorningHistoric;
 
+        atticDirectionalLight.intensity = atticMorningHistoricIntensity;
+        keyDirectionalLight.intensity = keyMorningHistoricIntensity;
 
         atticDirectionalLight.transform.eulerAngles = directionDirectionalMorning;
+
+        materialShader.SetColor("_ColorSpot", spotHisMorningColor);
+        materialShader.SetFloat("_Alpha", spotHisMorningIntensity);
     }
     public void AfternoonHisSet()
     {
+        atticDirectionalLight.color = atticAfternoonHistoric;
+        keyDirectionalLight.color = keyAfternoonHistoric;
+
+        atticDirectionalLight.intensity = atticAfternoonHistoricIntensity;
+        keyDirectionalLight.intensity = keyAfternoonHistoricIntensity;
+
         atticDirectionalLight.transform.eulerAngles = directionDirectionalAfternoon;
+
+        materialShader.SetColor("_ColorSpot", spotHisAfternoonColor);
+        materialShader.SetFloat("_Alpha", spotHisAfternoonIntensity);
     }
-    public void NihgtHisSet()
+    public void NightHisSet()
     {
+        atticDirectionalLight.color = atticNightHistoric;
+        keyDirectionalLight.color = keyNightHistoric;
+
+        atticDirectionalLight.intensity = atticNightHistoricIntensity;
+        keyDirectionalLight.intensity = keyNightHistoricIntensity;
+
         atticDirectionalLight.transform.eulerAngles = directionDirectionalNight;
+
+        materialShader.SetColor("_ColorSpot", spotHisNightColor);
+        materialShader.SetFloat("_Alpha", spotHisNightIntensity);
     }
 }

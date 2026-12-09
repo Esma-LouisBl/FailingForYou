@@ -48,6 +48,12 @@ public class AmbianceManager : MonoBehaviour
             yield return new WaitForSeconds(changeTps);
             ambiance.NightFanSet();
             yield return new WaitForSeconds(changeTps);
+            ambiance.MorningHisSet();
+            yield return new WaitForSeconds(changeTps);
+            ambiance.AfternoonHisSet();
+            yield return new WaitForSeconds(changeTps);
+            ambiance.NightHisSet();
+            yield return new WaitForSeconds(changeTps);
         }
         
     }
