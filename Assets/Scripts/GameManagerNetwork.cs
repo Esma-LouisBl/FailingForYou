@@ -81,6 +81,13 @@ public class GameManagerNetwork : NetworkBehaviour
         
         playerToAdd.AssignMyPlayerNumber(_incrementalValue);//_instanceIdRepertory[instanceIdReceived]
         
+        if (_selectedCharacters.Count > 0)
+        {
+            for (int i = 0; i < _selectedCharacters.Count; i++)
+            {
+                UpdateCharacterChosenOnClient(_selectedCharacters[i]);
+            }
+        }
         UpdateConnectingUIOnClient(players.Count);
     }
     
@@ -269,6 +276,10 @@ public class GameManagerNetwork : NetworkBehaviour
                 uiManager.SwitchOnNameSelectionUI();
             }
         }
+        else
+        {
+            uiManager.clientConnectionUIManager.UpdateCharacterChosen(selectedCharacter);
+        }
     }
 
     public void RegisterNameOnServer(string playerName, int sentPlayerNumber)
@@ -336,5 +347,11 @@ public class GameManagerNetwork : NetworkBehaviour
     public void UpdateConnectingUIOnClient(int playersConnected)
     {
         uiManager.clientConnectionUIManager.UpdateClientConnectingUI(playersConnected);
+    }
+
+    [ObserversRpc]
+    public void UpdateCharacterChosenOnClient(Enums.CharacterName characterName)
+    {
+        uiManager.clientConnectionUIManager.UpdateCharacterChosen(characterName);
     }
 }

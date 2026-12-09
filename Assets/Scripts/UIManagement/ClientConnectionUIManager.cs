@@ -4,8 +4,8 @@ using UnityEngine.UI;
 public class ClientConnectionUIManager : MonoBehaviour
 {
     [SerializeField] private GameObject _clientConnectionUICode, _clientConnectionUIQRCode, _clientConnectionUICharacterSelection, _clientConnectionUINameSelection, _clientConnectionUIWelcome, _clientConnectionUIConnecting;
-
     [SerializeField] private GameObject _launchGameButton, _player1ConnectedSlot, _player2ConnectedSlot, _player3ConnectedSlot, _player4ConnectedSlot;
+    [SerializeField] private Button _BoubouButton, _BogButton, _KoucButton, _PaccButton, _PitoButton, _KameButton;
     [SerializeField] UIManager _uiManager;
     
     public void HideClientConnectionUIQRCode()
@@ -75,6 +75,31 @@ public class ClientConnectionUIManager : MonoBehaviour
                     }
                 }
             }
+        }
+    }
+    
+    public void UpdateCharacterChosen(Enums.CharacterName selectedCharacter)
+    {
+        switch (selectedCharacter)
+        {
+            case Enums.CharacterName.Boubou :
+                _BoubouButton.enabled = false;
+                break;
+            case Enums.CharacterName.Bog :
+                _BogButton.enabled = false;
+                break;
+            case Enums.CharacterName.Kouc :
+                _KoucButton.enabled = false;
+                break;
+            case Enums.CharacterName.Pacc :
+                _PaccButton.enabled = false;
+                break;
+            case Enums.CharacterName.Pito :
+                _PitoButton.enabled = false;
+                break;
+            case Enums.CharacterName.Kame :
+                _KameButton.enabled = false;
+                break;
         }
     }
 }
