@@ -226,15 +226,36 @@ public class UIManager : MonoBehaviour
     public void AddHint(Hints hintToAdd, int numberOfHints)
     {
         _hintTexts[numberOfHints - 1].text = hintToAdd.sentence;
-        string word;
+        string word = hintToAdd.wordEmphased;
         string text = _hintTexts[numberOfHints - 1].text;
-        // for (int i = 0; i < text.Length; i++)
-        // {
-        //     if (text[i].ToString() == " ")
-        //     {
-        //         
-        //     }
-        // }
+        for (int i = 0; i < text.Length; i++)
+        {
+            bool notHere = false;
+            if (text[i] == word[0])
+            {
+                var firstId = i;
+                for (int j = 0; j < word.Length; j++) //check all the word
+                {
+                    if (text[i] != word[j])
+                    {
+                        notHere = true;
+                    }
+
+                    i++;
+                }
+
+                if (!notHere)
+                {
+                    i = firstId;
+                    var secondId = i+word.Length;
+                    _hintTexts[numberOfHints - 1].text = _hintTexts[numberOfHints - 1].text.Insert(secondId, "</b>");
+                    _hintTexts[numberOfHints - 1].text = _hintTexts[numberOfHints - 1].text.Insert(firstId, "<b>");
+                    break;
+                }
+
+                i = firstId;
+            }
+        }
         _hints[numberOfHints - 1].SetActive(true);
     }
 

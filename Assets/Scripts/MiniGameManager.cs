@@ -36,7 +36,7 @@ public class MiniGameManager : NetworkBehaviour
     
     //ABOUT HINTS
     [SerializeField] private List<Hints> _allHints;
-    private List<Enums.ItemCategory> _crushTastes;
+    private List<Enums.ItemCategory> _crushTastes = new List<Enums.ItemCategory>();
 
     #endregion
     
@@ -387,14 +387,11 @@ public class MiniGameManager : NetworkBehaviour
     [ServerRpc(RequireOwnership = false)]
     public void AskForHint(int playerNumber)
     {
-        Debug.Log("ask for hint");
         Hints hintToSend = ScriptableObject.CreateInstance<Hints>();
         foreach (var hint in _allHints)
         {
-            Debug.Log("un tour de boucle");
             if (_crushTastes.Contains(hint.category))
             {
-                Debug.Log("un indice qui est bon pour la crush");
                 hintToSend = hint;
                 _allHints.Remove(hint);
                 break;
