@@ -68,7 +68,6 @@ public class ServerManager : MonoBehaviour
             
             _uiManager.GetComponent<PlayerInput>().defaultControlScheme = "Mobile";
             SetUpCamera();
-            CreateClient();
         }
         else if (SystemInfo.deviceType == DeviceType.Desktop)
         {
@@ -129,9 +128,9 @@ public class ServerManager : MonoBehaviour
     //Try to connect as a client
     public void CreateClient()
     {
-        _isCamAvailable = false; //to ensure qr code doesnt scan
         if (SystemInfo.deviceType == DeviceType.Handheld) //Stop the camera
         {
+            _isCamAvailable = false; //to ensure qr code doesnt scan
             _cameraTexture.Stop();
         }
         
