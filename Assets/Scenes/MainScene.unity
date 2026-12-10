@@ -2252,6 +2252,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!1 &1255991464 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 516723157024221675, guid: 46775b4032e3f2d41852b8eecee04be2, type: 3}
+  m_PrefabInstance: {fileID: 1615421982}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1268509704 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8826604565368359510, guid: 46775b4032e3f2d41852b8eecee04be2, type: 3}
@@ -5043,25 +5048,9 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 929195913}
     - target: {fileID: 4068950115548127242, guid: bfebdaba465508e419020f721c77e3fc, type: 3}
-      propertyPath: _batPrefab
+      propertyPath: _sendButton
       value: 
-      objectReference: {fileID: 2573394142344180623, guid: b0e1654bec3eac344b09cea44a347496, type: 3}
-    - target: {fileID: 4068950115548127242, guid: bfebdaba465508e419020f721c77e3fc, type: 3}
-      propertyPath: _player1Name
-      value: 
-      objectReference: {fileID: 1296223419}
-    - target: {fileID: 4068950115548127242, guid: bfebdaba465508e419020f721c77e3fc, type: 3}
-      propertyPath: _player2Name
-      value: 
-      objectReference: {fileID: 1296223418}
-    - target: {fileID: 4068950115548127242, guid: bfebdaba465508e419020f721c77e3fc, type: 3}
-      propertyPath: _player3Name
-      value: 
-      objectReference: {fileID: 1296223417}
-    - target: {fileID: 4068950115548127242, guid: bfebdaba465508e419020f721c77e3fc, type: 3}
-      propertyPath: _player4Name
-      value: 
-      objectReference: {fileID: 1296223416}
+      objectReference: {fileID: 1255991464}
     - target: {fileID: 4068950115548127242, guid: bfebdaba465508e419020f721c77e3fc, type: 3}
       propertyPath: sceneManager
       value: 
@@ -5106,10 +5095,6 @@ PrefabInstance:
       propertyPath: _playerTextAnswer
       value: 
       objectReference: {fileID: 964564291}
-    - target: {fileID: 4068950115548127242, guid: bfebdaba465508e419020f721c77e3fc, type: 3}
-      propertyPath: _playerTransforms.Array.size
-      value: 4
-      objectReference: {fileID: 0}
     - target: {fileID: 4068950115548127242, guid: bfebdaba465508e419020f721c77e3fc, type: 3}
       propertyPath: '_playerTransforms.Array.data[0]'
       value: 
