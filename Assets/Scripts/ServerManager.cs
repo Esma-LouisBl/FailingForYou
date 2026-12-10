@@ -130,7 +130,10 @@ public class ServerManager : MonoBehaviour
     public void CreateClient()
     {
         _isCamAvailable = false; //to ensure qr code doesnt scan
-        if (SystemInfo.deviceType == DeviceType.Handheld){_cameraTexture.Stop();} //Stop the camera
+        if (SystemInfo.deviceType == DeviceType.Handheld) //Stop the camera
+        {
+            _cameraTexture.Stop();
+        }
         
         // Put the line below not in comment if you want to test in SIMULATOR
         // _uiManager.GetComponent<PlayerInput>().defaultControlScheme = "Mobile";
@@ -253,7 +256,12 @@ public class ServerManager : MonoBehaviour
         yield return new WaitForSeconds(0.5f);
         SetUpCamera();
     }
-    
+
+    private void OnApplicationQuit()
+    {
+        _isCamAvailable = true;
+        _cameraTexture.Play();
+    }
 }
 
 // Transport Path : Assets/Plugins/FishNet/Runtime/Transporting/Transports/Tugboat/MyTransport.cs
