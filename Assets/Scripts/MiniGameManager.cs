@@ -405,7 +405,6 @@ public class MiniGameManager : NetworkBehaviour
     {
         if (_gameManagerNetwork.myLocalPlayer.playerData.playerNumber == playerNumber)
         {
-            Debug.Log("j'ai earn un hint : " + hint.sentence);
             _gameManagerNetwork.myLocalPlayer.playerData.hints.Add(hint);
             _uiManager.AddHint(hint, _gameManagerNetwork.myLocalPlayer.playerData.hints.Count); //to update it on UI
         }

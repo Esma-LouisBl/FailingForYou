@@ -48,6 +48,7 @@ public class UIManager : MonoBehaviour
     private List<GameObject> _hints = new List<GameObject>();
     [SerializeField]
     private List<TextMeshProUGUI> _hintTexts = new List<TextMeshProUGUI>();
+    private int _hintsToShow;
     
     #endregion
 
@@ -217,6 +218,11 @@ public class UIManager : MonoBehaviour
         {
             hint.SetActive(false);
         }
+
+        for (int i = 0; i < _hintsToShow; i++)
+        {
+            _hints[i].SetActive(true);
+        }
         _clientMainUI.SetActive(true);
         _hostUI.SetActive(false);
         
@@ -256,7 +262,7 @@ public class UIManager : MonoBehaviour
                 i = firstId;
             }
         }
-        _hints[numberOfHints - 1].SetActive(true);
+        _hintsToShow++;
     }
 
     #region MiniGame
