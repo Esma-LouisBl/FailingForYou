@@ -26,7 +26,7 @@ public class UIManager : MonoBehaviour
     #region OtherSerializeFields
 
     
-    [SerializeField]  private GameManagerNetwork _gameManagerNetwork;
+    public GameManagerNetwork gameManagerNetwork;
     
 
 
@@ -55,7 +55,7 @@ public class UIManager : MonoBehaviour
     #region Managers
     
     [SerializeField] private HostConnectionUIManager  _hostConnectionUIManager;
-    [SerializeField] private ClientConnectionUIManager _clientConnectionUIManager;
+    public ClientConnectionUIManager clientConnectionUIManager;
     public MiniGameUIManager miniGameUIManager;
     
     #endregion
@@ -64,6 +64,7 @@ public class UIManager : MonoBehaviour
     private string _selectedCharacterName;
     private bool _canSelectName = true; //false when player selected its name (local)
 
+    private int _sabotageTargetPlayer = 0;
 
 
     #region inputSystem
@@ -141,16 +142,16 @@ public class UIManager : MonoBehaviour
 
     public void SwitchOnCharacterSelectionUI()
     {
-        _clientConnectionUIManager.HideClientConnectionUIQRCode();
-        _clientConnectionUIManager.HideClientConnectionUICode();
-        _clientConnectionUIManager.ShowClientConnectionUICharacterSelection();
+        clientConnectionUIManager.HideClientConnectionUIQRCode();
+        clientConnectionUIManager.HideClientConnectionUICode();
+        clientConnectionUIManager.ShowClientConnectionUICharacterSelection();
     }
     
     public void SwitchOnHostConnectingUI()
     {
-        _gameManagerNetwork.sceneManager.UpdateScene(Enums.MiniGamePlace.tv, Enums.MiniGameGenre.none, Enums.MiniGameType.none);
-        _gameManagerNetwork.sceneManager.ShowConnectingAssets();
-        _gameManagerNetwork.sceneManager.SwitchOnCamera(2);
+        gameManagerNetwork.sceneManager.UpdateScene(Enums.MiniGamePlace.tv, Enums.MiniGameGenre.none, Enums.MiniGameType.none);
+        gameManagerNetwork.sceneManager.ShowConnectingAssets();
+        gameManagerNetwork.sceneManager.SwitchOnCamera(2);
 
         _hostConnectionUIManager.HideHostConnectionUIMenu();
         _hostConnectionUIManager.ShowHostConnectionUIConnecting();
@@ -172,20 +173,20 @@ public class UIManager : MonoBehaviour
 
     private void SwitchOnCodeUI()
     {
-        _clientConnectionUIManager.HideClientConnectionUIWelcome();
-        _clientConnectionUIManager.ShowClientConnectionUICode();
+        clientConnectionUIManager.HideClientConnectionUIWelcome();
+        clientConnectionUIManager.ShowClientConnectionUICode();
     }
     
     public void SwitchOnNameSelectionUI()
     {
-        _clientConnectionUIManager.HideClientConnectionUICharacterSelection();
-        _clientConnectionUIManager.ShowClientConnectionUINameSelection();  
+        clientConnectionUIManager.HideClientConnectionUICharacterSelection();
+        clientConnectionUIManager.ShowClientConnectionUINameSelection();  
     }
 
     public void SwitchOnClientConnectingUI()
     {
-        _clientConnectionUIManager.HideClientConnectionUINameSelection();
-        _clientConnectionUIManager.ShowClientConnectionUIConnecting();
+        clientConnectionUIManager.HideClientConnectionUINameSelection();
+        clientConnectionUIManager.ShowClientConnectionUIConnecting();
     }
     
     public void ShowConnectionUI()
@@ -323,8 +324,8 @@ public class UIManager : MonoBehaviour
 
     public void ShowTieWinner(int winnerNumber)
     {
-        miniGameUIManager.ShowTieWinner(winnerNumber, _gameManagerNetwork.miniGameManager.playersInTie,
-            _gameManagerNetwork.miniGameManager.collectedTieAnswers, _gameManagerNetwork.miniGameManager.currentTieQuestion.answer);
+        miniGameUIManager.ShowTieWinner(winnerNumber, gameManagerNetwork.miniGameManager.playersInTie,
+            gameManagerNetwork.miniGameManager.collectedTieAnswers, gameManagerNetwork.miniGameManager.currentTieQuestion.answer);
     }
     #endregion
     
@@ -349,29 +350,24 @@ public class UIManager : MonoBehaviour
         switch (_selectedCharacterName)
         {
             case "Boubou" :
-                _gameManagerNetwork.myLocalPlayer.TrySelectCharacter(Enums.CharacterName.Boubou, _gameManagerNetwork.myLocalPlayer.playerData.playerNumber);
+                gameManagerNetwork.myLocalPlayer.TrySelectCharacter(Enums.CharacterName.Boubou, gameManagerNetwork.myLocalPlayer.playerData.playerNumber);
                 break;
             case "Bog" :
-                _gameManagerNetwork.myLocalPlayer.TrySelectCharacter(Enums.CharacterName.Bog, _gameManagerNetwork.myLocalPlayer.playerData.playerNumber);
+                gameManagerNetwork.myLocalPlayer.TrySelectCharacter(Enums.CharacterName.Bog, gameManagerNetwork.myLocalPlayer.playerData.playerNumber);
                 break;
             case "Kouc" :
-                _gameManagerNetwork.myLocalPlayer.TrySelectCharacter(Enums.CharacterName.Kouc, _gameManagerNetwork.myLocalPlayer.playerData.playerNumber);
+                gameManagerNetwork.myLocalPlayer.TrySelectCharacter(Enums.CharacterName.Kouc, gameManagerNetwork.myLocalPlayer.playerData.playerNumber);
                 break;
             case "Pacc" :
-                _gameManagerNetwork.myLocalPlayer.TrySelectCharacter(Enums.CharacterName.Pacc, _gameManagerNetwork.myLocalPlayer.playerData.playerNumber);
+                gameManagerNetwork.myLocalPlayer.TrySelectCharacter(Enums.CharacterName.Pacc, gameManagerNetwork.myLocalPlayer.playerData.playerNumber);
                 break;
             case "Pito" :
-                _gameManagerNetwork.myLocalPlayer.TrySelectCharacter(Enums.CharacterName.Pito, _gameManagerNetwork.myLocalPlayer.playerData.playerNumber);
+                gameManagerNetwork.myLocalPlayer.TrySelectCharacter(Enums.CharacterName.Pito, gameManagerNetwork.myLocalPlayer.playerData.playerNumber);
                 break;
             case "Kame" :
-                _gameManagerNetwork.myLocalPlayer.TrySelectCharacter(Enums.CharacterName.Kame, _gameManagerNetwork.myLocalPlayer.playerData.playerNumber);
+                gameManagerNetwork.myLocalPlayer.TrySelectCharacter(Enums.CharacterName.Kame, gameManagerNetwork.myLocalPlayer.playerData.playerNumber);
                 break;
         }
-    }
-
-    public void ResetButtonCharacterSelection() //Deselect every buttons by selecting another
-    {
-        _deselectionButton.Select();
     }
 
     public void SelectName()
@@ -379,37 +375,51 @@ public class UIManager : MonoBehaviour
         if (_nameEntered.text != "" && _canSelectName)
         {
             _canSelectName = false;
-            _gameManagerNetwork.myLocalPlayer.RegisterName(_nameEntered.text, _gameManagerNetwork.myLocalPlayer.playerData.playerNumber);
-            _gameManagerNetwork.myLocalPlayer.playerData.playerName = _nameEntered.text;
+            gameManagerNetwork.myLocalPlayer.RegisterName(_nameEntered.text, gameManagerNetwork.myLocalPlayer.playerData.playerNumber);
+            gameManagerNetwork.myLocalPlayer.playerData.playerName = _nameEntered.text;
         }
     }
     
     #endregion
 
-    public void OnSabotageClicked(int targetPlayer)
+    public void OnSabotageClicked()
     {
-        if (targetPlayer >= _gameManagerNetwork.myLocalPlayer.playerData.playerNumber)
+        if (_sabotageTargetPlayer != 0)
         {
-            _gameManagerNetwork.myLocalPlayer.TryToSendASabotage(targetPlayer+1);
-        }
-        else
-        {
-            _gameManagerNetwork.myLocalPlayer.TryToSendASabotage(targetPlayer);
+            if (_sabotageTargetPlayer >= gameManagerNetwork.myLocalPlayer.playerData.playerNumber)
+            {
+                gameManagerNetwork.myLocalPlayer.TryToSendASabotage(_sabotageTargetPlayer+1);
+            }
+            else
+            {
+                gameManagerNetwork.myLocalPlayer.TryToSendASabotage(_sabotageTargetPlayer);
+            }
+            DeselectOnClient();
         }
     }
 
     //Launched on clients after they earn money (and after they spend it)
     public void UpdateMoney()
     {
-        _moneyTMP.text = _gameManagerNetwork.myLocalPlayer.playerData.playerMoney +" $";
+        _moneyTMP.text = gameManagerNetwork.myLocalPlayer.playerData.playerMoney +" $";
+    }
+    
+    public void OnPlayerToSabotageClicked(int targetPlayer)
+    {
+        _sabotageTargetPlayer = targetPlayer;
     }
     
     #region LaunchGame
 
     public void OnLaunchGame()
     {
-        _gameManagerNetwork.myLocalPlayer.SwitchOnServerRpc();
+        gameManagerNetwork.myLocalPlayer.SwitchOnServerRpc();
     }
     
     #endregion
+
+    public void DeselectOnClient()//Deselect every buttons by selecting another hidden one
+    {
+        _deselectionButton.Select();
+    }
 }

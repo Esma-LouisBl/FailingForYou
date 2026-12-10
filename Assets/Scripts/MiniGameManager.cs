@@ -101,6 +101,8 @@ public class MiniGameManager : NetworkBehaviour
         _uiManager.ShowHostUI();
         _uiManager.HideConnectionUI();
         _uiManager.UpdateMiniGameUIHost(miniGame);
+        
+        SetSabotageUIOnClient(_gameManagerNetwork.players.Count);
 
         time = 60;
         _timerIsOn = true;
@@ -530,5 +532,10 @@ public class MiniGameManager : NetworkBehaviour
     {
         _uiManager.ShowWaitingScreenAndShutDownEverythingElse();
     }
-    
+
+    [ObserversRpc]
+    public void SetSabotageUIOnClient(int playersCount)
+    {
+        _uiManager.miniGameUIManager.SetSabotageUI(playersCount);
+    }
 }
