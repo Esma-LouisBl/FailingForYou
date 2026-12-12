@@ -99,7 +99,7 @@
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "7daec63bc94341439eb44e6201aed530"
+                    "m_Id": "c37fc623acde4f6ba829da160207b783"
                 },
                 "m_SlotId": 1
             }
@@ -128,6 +128,20 @@
             "m_InputSlot": {
                 "m_Node": {
                     "m_Id": "c00edaf69de94dc58c09be16afeae758"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "ab08d8e7952b4cf98012378830bf6d63"
+                },
+                "m_SlotId": 2
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "fcfe5ab1fdd24596b17dfe6be18830b9"
                 },
                 "m_SlotId": 0
             }
@@ -253,7 +267,7 @@
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "c37fc623acde4f6ba829da160207b783"
+                    "m_Id": "7daec63bc94341439eb44e6201aed530"
                 },
                 "m_SlotId": 1
             }
@@ -270,20 +284,6 @@
                     "m_Id": "ab08d8e7952b4cf98012378830bf6d63"
                 },
                 "m_SlotId": 1
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "f12237ff52784b71908b7236ff146ab4"
-                },
-                "m_SlotId": 2
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "fcfe5ab1fdd24596b17dfe6be18830b9"
-                },
-                "m_SlotId": 0
             }
         },
         {
@@ -303,15 +303,15 @@
     ],
     "m_VertexContext": {
         "m_Position": {
-            "x": 1132.9998779296875,
-            "y": 174.0
+            "x": 2075.0,
+            "y": 189.00003051757813
         },
         "m_Blocks": []
     },
     "m_FragmentContext": {
         "m_Position": {
-            "x": 1132.9998779296875,
-            "y": 373.9999694824219
+            "x": 2187.0,
+            "y": 381.9999694824219
         },
         "m_Blocks": [
             {
@@ -653,10 +653,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 262.0,
-            "y": 599.0,
-            "width": 105.0,
-            "height": 33.99993896484375
+            "x": 267.0,
+            "y": 1133.0,
+            "width": 121.0,
+            "height": 34.0
         }
     },
     "m_Slots": [
@@ -802,7 +802,7 @@
     "m_StageCapability": 3,
     "m_BareResource": false,
     "m_Texture": {
-        "m_SerializedTexture": "{\"texture\":{\"fileID\":2800000,\"guid\":\"6b6da7e8364fb234ebfc9c7f32473129\",\"type\":3}}",
+        "m_SerializedTexture": "{\"texture\":{\"fileID\":2800000,\"guid\":\"43df4831220e4ef4aa8294ff46ba93e2\",\"type\":3}}",
         "m_Guid": ""
     },
     "m_DefaultType": 0
@@ -1104,7 +1104,7 @@
     "m_Hidden": false,
     "m_ShaderOutputName": "Alpha",
     "m_StageCapability": 2,
-    "m_Value": 1.0,
+    "m_Value": 0.0,
     "m_DefaultValue": 1.0,
     "m_Labels": [],
     "m_LiteralMode": false
@@ -1404,7 +1404,7 @@
     "m_Precision": 0,
     "m_PreviewExpanded": true,
     "m_DismissedVersion": 0,
-    "m_PreviewMode": 0,
+    "m_PreviewMode": 2,
     "m_CustomColors": {
         "m_SerializableColors": []
     }
@@ -2144,10 +2144,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 209.99998474121095,
-            "y": 1179.9998779296875,
-            "width": 208.00001525878907,
-            "height": 125.0
+            "x": 254.0,
+            "y": 469.0,
+            "width": 120.0,
+            "height": 34.0
         }
     },
     "m_Slots": [
