@@ -50,23 +50,23 @@ MonoBehaviour:
   spotReveal: {fileID: 0}
   spotTV: {fileID: 0}
   directionDirectionalMorning: {x: 150, y: -30, z: 0}
-  atticMorningColorLight: {r: 0.99215686, g: 0.6872154, b: 0.34509802, a: 0}
+  atticMorningColorLight: {r: 0.6226415, g: 0.45464578, b: 0.26726595, a: 0}
   keyMorningColorLight: {r: 1, g: 0.6310398, b: 0.0990566, a: 0}
   atticMorningIntensity: 1
   keyMorningIntensity: 1.1
   spotMorningIntensity: 0.8
   spotColorMorning: {r: 1, g: 0.7479858, b: 0.12941176, a: 0}
   directionDirectionalAfternoon: {x: 150, y: 0, z: 0}
-  atticAfternoonColorLight: {r: 1, g: 0.8040493, b: 0.015686274, a: 0}
-  keyAfternoonColorLight: {r: 1, g: 0.5773492, b: 0, a: 0}
-  atticAfternoonIntensity: 1.5
-  keyAfternoonIntensity: 1.6
+  atticAfternoonColorLight: {r: 1, g: 0.81044585, b: 0.28773582, a: 0}
+  keyAfternoonColorLight: {r: 1, g: 0.6982241, b: 0.2588235, a: 0}
+  atticAfternoonIntensity: 0.35
+  keyAfternoonIntensity: 1.5
   spotAfternoonIntensity: 0.9
   spotColorAfternoon: {r: 1, g: 0.87791693, b: 0.18431371, a: 0}
   directionDirectionalNight: {x: 150, y: 30, z: 0}
   atticNightColorLight: {r: 0.59522957, g: 0.8272116, b: 0.9056604, a: 0}
-  keyNightColorLight: {r: 0.4292453, g: 0.8609701, b: 1, a: 0}
-  atticNightIntensity: 0.3
+  keyNightColorLight: {r: 0.514151, g: 0.8835293, b: 1, a: 0}
+  atticNightIntensity: 0.4
   keyNightIntensity: 0.8
   spotNightIntensity: 0.9
   spotColorNight: {r: 0.9198113, g: 0.97575694, b: 1, a: 0}
@@ -76,8 +76,8 @@ MonoBehaviour:
   keyMorningRomanticIntensity: 0.7
   spotRomMorningIntensity: 0.8
   spotRomMorningColor: {r: 0.9811321, g: 0.7626219, b: 0.16197933, a: 0}
-  atticAfternoonRomantic: {r: 0.5564089, g: 0, b: 1, a: 0}
-  keyAfternoonRomantic: {r: 1, g: 0, b: 0.55344296, a: 0}
+  atticAfternoonRomantic: {r: 0.6634666, g: 0.24056602, b: 1, a: 0}
+  keyAfternoonRomantic: {r: 1, g: 0.3254717, b: 0.6984463, a: 0}
   atticAfternoonRomanticIntensity: 0.25
   keyAfternoonRomanticIntensity: 0.7
   spotRomAfternoonIntensity: 1
@@ -89,18 +89,18 @@ MonoBehaviour:
   spotRomNightIntensity: 0.8
   spotRomNightColor: {r: 0.18396229, g: 0.89119506, b: 1, a: 0}
   atticMorningHorrific: {r: 0.70368546, g: 1, b: 0.514151, a: 0}
-  keyMorningHorrific: {r: 0.1910665, g: 1, b: 0, a: 0}
+  keyMorningHorrific: {r: 0.64451855, g: 1, b: 0.5613208, a: 0}
   atticMorningHorrificIntensity: 0.5
   keyMorningHorrificIntensity: 0.8
   spotHorMorningIntensity: 0.5
   spotHorMorningColor: {r: 1, g: 0.8378445, b: 0, a: 0}
-  atticAfternoonHorrific: {r: 1, g: 0.02821757, b: 0, a: 0}
-  keyAfternoonHorrific: {r: 0.38941318, g: 1, b: 0.042452812, a: 0}
+  atticAfternoonHorrific: {r: 1, g: 0.21553828, b: 0.19339621, a: 0}
+  keyAfternoonHorrific: {r: 0.6528301, g: 1, b: 0.4575472, a: 0}
   atticAfternoonHorrificIntensity: 0.5
   keyAfternoonHorrificIntensity: 1.2
   spotHorAfternoonIntensity: 0.5
-  spotHorAfternoonColor: {r: 0.35061967, g: 1, b: 0.042452812, a: 0}
-  atticNightHorrific: {r: 0, g: 1, b: 0.06871343, a: 0}
+  spotHorAfternoonColor: {r: 0.6181178, g: 1, b: 0.43867922, a: 0}
+  atticNightHorrific: {r: 0.43867922, g: 1, b: 0.4783019, a: 0}
   keyNightHorrific: {r: 0, g: 1, b: 0.6289656, a: 0}
   atticNightHorrificIntensity: 1.2
   keyNightHorrificIntensity: 1
@@ -109,9 +109,9 @@ MonoBehaviour:
   atticMorningDramatic: {r: 0.3018868, g: 0.3018868, b: 0.3018868, a: 0}
   keyMorningDramatic: {r: 1, g: 0.8426182, b: 0.5613208, a: 0}
   atticMorningDramaticIntensity: 0.3
-  keyMorningDramaticIntensity: 0.8
+  keyMorningDramaticIntensity: 1
   spotDraMorningIntensity: 0.8
-  spotDraMorningColor: {r: 1, g: 1, b: 1, a: 0}
+  spotDraMorningColor: {r: 1, g: 0.95735455, b: 0.8820755, a: 0}
   atticAfternoonDramatic: {r: 1, g: 1, b: 1, a: 0}
   keyAfternoonDramatic: {r: 1, g: 1, b: 1, a: 0}
   atticAfternoonDramaticIntensity: 0.5
@@ -127,12 +127,12 @@ MonoBehaviour:
   atticMorningFantastic: {r: 0, g: 0.12074661, b: 1, a: 0}
   keyMorningFantastic: {r: 1, g: 0.40489188, b: 0.1462264, a: 0}
   atticMorningFantasticIntensity: 1.2
-  keyMorningFantasticintensity: 0.4
+  keyMorningFantasticIntensity: 0.2
   spotFanMorningIntensity: 0.5
   spotFanMorningColor: {r: 0.41383624, g: 1, b: 0, a: 0}
   atticAfternoonFantastic: {r: 0, g: 0.13357306, b: 1, a: 0}
   keyAfternoonFantastic: {r: 0.3877433, g: 1, b: 0.23113209, a: 0}
-  atticAfternoonFantasticIntensity: 2.1
+  atticAfternoonFantasticIntensity: 1
   keyAfternoonFantasticIntensity: 0.4
   spotFanAfternoonIntensity: 0.8
   spotFanAfternoonColor: {r: 0.7565203, g: 0, b: 1, a: 0}
@@ -145,17 +145,17 @@ MonoBehaviour:
   atticMorningHistoric: {r: 0.9433962, g: 0.89574444, b: 0.4672481, a: 0}
   keyMorningHistoric: {r: 1, g: 0.64957565, b: 0.3537736, a: 0}
   atticMorningHistoricIntensity: 1
-  keyMorningHistoricIntensity: 1.2
+  keyMorningHistoricIntensity: 1.1
   spotHisMorningIntensity: 0.8
   spotHisMorningColor: {r: 1, g: 0.5989302, b: 0, a: 0}
   atticAfternoonHistoric: {r: 1, g: 0.8719132, b: 0.0990566, a: 0}
   keyAfternoonHistoric: {r: 1, g: 0.66542125, b: 0, a: 0}
   atticAfternoonHistoricIntensity: 1
-  keyAfternoonHistoricIntensity: 2
+  keyAfternoonHistoricIntensity: 1.3
   spotHisAfternoonIntensity: 1
   spotHisAfternoonColor: {r: 1, g: 0.76266235, b: 0.21226418, a: 0}
   atticNightHistoric: {r: 0, g: 1, b: 0.93424654, a: 0}
-  keyNightHistoric: {r: 0.07066631, g: 0, b: 1, a: 0}
+  keyNightHistoric: {r: 0.2591009, g: 0.2028302, b: 1, a: 0}
   atticNightHistoricIntensity: 0.5
   keyNightHistoricIntensity: 1
   spotHisNightIntensity: 0.8
