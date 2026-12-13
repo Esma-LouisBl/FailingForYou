@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: abf2eec31c5433d46824dc2120751848
+guid: 2ff1cbf6865fe5d4688b9f4b9f8943b2
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -37,8 +37,8 @@ TextureImporter:
     filterMode: 0
     aniso: 1
     mipBias: 0
-    wrapU: 1
-    wrapV: 1
+    wrapU: 0
+    wrapV: 0
     wrapW: 0
   nPOTScale: 0
   lightmap: 0
@@ -93,11 +93,24 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: SPR_Flame_005_0
+      name: SPR_Flame_002_0
       rect:
         serializedVersion: 2
         x: 0
@@ -112,14 +125,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3623db4306723004587f3d4daa1d7c3c
-      internalID: -384434676
+      spriteID: 7cc01f539260e26419a72c015d0b79ac
+      internalID: 2123655306
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPR_Flame_005_1
+      name: SPR_Flame_002_1
       rect:
         serializedVersion: 2
         x: 1024
@@ -134,14 +147,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 539e3f0f9ae498a4c853d716978f0df7
-      internalID: 1333737949
+      spriteID: fd64789c1eca78546af4c88106c6e48f
+      internalID: 491263836
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPR_Flame_005_2
+      name: SPR_Flame_002_2
       rect:
         serializedVersion: 2
         x: 2048
@@ -156,14 +169,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c87683f0d954d204f9fe0f1b3332f9f5
-      internalID: 246302553
+      spriteID: 33adcb41ad9c09e409b217cd0871d547
+      internalID: -500251099
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPR_Flame_005_3
+      name: SPR_Flame_002_3
       rect:
         serializedVersion: 2
         x: 3072
@@ -178,14 +191,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 449291bdb5289c4468d062b49f2a3a3e
-      internalID: 907232088
+      spriteID: a6f34987e58c4704e9091a76b050fa9b
+      internalID: 860735329
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPR_Flame_005_4
+      name: SPR_Flame_002_4
       rect:
         serializedVersion: 2
         x: 0
@@ -200,14 +213,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d37e75292d5d6d549a965ff2e98380f0
-      internalID: -1071255248
+      spriteID: 7e592f8e9e81ece489daab9bc49b378a
+      internalID: 1273722822
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPR_Flame_005_5
+      name: SPR_Flame_002_5
       rect:
         serializedVersion: 2
         x: 1024
@@ -222,14 +235,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6c5b7f3a878316a459e16665b16a04b3
-      internalID: -1984440332
+      spriteID: 5ac46905fa2f94448a52cd12de99a584
+      internalID: -1606090709
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPR_Flame_005_6
+      name: SPR_Flame_002_6
       rect:
         serializedVersion: 2
         x: 2048
@@ -244,14 +257,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 60f4cbd36080c4245a4369ac7c4fc097
-      internalID: 467946478
+      spriteID: d685d63962242314da7791a5c0b945e8
+      internalID: -1570157574
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPR_Flame_005_7
+      name: SPR_Flame_002_7
       rect:
         serializedVersion: 2
         x: 3072
@@ -266,14 +279,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 730450e549d7cb04298b69fe59f796aa
-      internalID: -758000040
+      spriteID: e957f4c2e2922004a9fadec19918f9d5
+      internalID: 204536307
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPR_Flame_005_8
+      name: SPR_Flame_002_8
       rect:
         serializedVersion: 2
         x: 0
@@ -288,14 +301,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2c98fdaa674fe5242861ba7cbea672f5
-      internalID: 1366565837
+      spriteID: 49f0db0b1251b614786685d4dcce1c74
+      internalID: -430020381
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPR_Flame_005_9
+      name: SPR_Flame_002_9
       rect:
         serializedVersion: 2
         x: 1024
@@ -310,14 +323,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b14d93126a9d31e4599248d9a87e5c47
-      internalID: -1630818310
+      spriteID: 5b84433fcd8a2294ea7300b031e26f11
+      internalID: -948879640
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPR_Flame_005_10
+      name: SPR_Flame_002_10
       rect:
         serializedVersion: 2
         x: 2048
@@ -332,14 +345,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3ba50b2277be6364e9924b87b4adbea6
-      internalID: -2077043283
+      spriteID: 7b9dea952ed1e7b4983f7a7bba415476
+      internalID: -671658297
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPR_Flame_005_11
+      name: SPR_Flame_002_11
       rect:
         serializedVersion: 2
         x: 3072
@@ -354,14 +367,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4d2fc5d53be15524c80abd7513833b63
-      internalID: -1339042070
+      spriteID: 94c9171ff833f1b40802891b068fb7ea
+      internalID: 443215146
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPR_Flame_005_12
+      name: SPR_Flame_002_12
       rect:
         serializedVersion: 2
         x: 0
@@ -376,14 +389,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: aa050cce4eb3cc6468fcbd41b1ca68b1
-      internalID: -1221104781
+      spriteID: 089995e660f1358488b7d66f81fcc92b
+      internalID: 213007254
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPR_Flame_005_13
+      name: SPR_Flame_002_13
       rect:
         serializedVersion: 2
         x: 1024
@@ -398,14 +411,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: fcda2a82961613449960e882f55876c3
-      internalID: -819686560
+      spriteID: fb564c3a73c124244824accdc3be6b49
+      internalID: 1103514316
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPR_Flame_005_14
+      name: SPR_Flame_002_14
       rect:
         serializedVersion: 2
         x: 2048
@@ -420,14 +433,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e8329982ea8aea64aadb4e6a690e7b3a
-      internalID: -36350340
+      spriteID: 985a6bab0b24dbb4394b33300424b1af
+      internalID: -1857273430
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPR_Flame_005_15
+      name: SPR_Flame_002_15
       rect:
         serializedVersion: 2
         x: 3072
@@ -442,14 +455,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 426d53ab27a21644fa447b74e9a41a25
-      internalID: -491056685
+      spriteID: b1570e1b7a58bf24d8f2f4a064d704b2
+      internalID: 169090135
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPR_Flame_005_16
+      name: SPR_Flame_002_16
       rect:
         serializedVersion: 2
         x: 0
@@ -464,8 +477,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5b8d2fd61f5b9494ea786c886c819490
-      internalID: 128303312
+      spriteID: d329e793fb0a4c74eace1402e7edfb9d
+      internalID: -741791938
       vertices: []
       indices: 
       edges: []
@@ -474,7 +487,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 729c8b672f294a840b626cd6e84f6199
+    spriteID: 947646ec341641e48bef98d8557aa97a
     internalID: 0
     vertices: []
     indices: 
@@ -486,23 +499,23 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":5.0},"gridSpriteSize":{"x":1024.0,"y":1024.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      SPR_Flame_005_0: -384434676
-      SPR_Flame_005_1: 1333737949
-      SPR_Flame_005_10: -2077043283
-      SPR_Flame_005_11: -1339042070
-      SPR_Flame_005_12: -1221104781
-      SPR_Flame_005_13: -819686560
-      SPR_Flame_005_14: -36350340
-      SPR_Flame_005_15: -491056685
-      SPR_Flame_005_16: 128303312
-      SPR_Flame_005_2: 246302553
-      SPR_Flame_005_3: 907232088
-      SPR_Flame_005_4: -1071255248
-      SPR_Flame_005_5: -1984440332
-      SPR_Flame_005_6: 467946478
-      SPR_Flame_005_7: -758000040
-      SPR_Flame_005_8: 1366565837
-      SPR_Flame_005_9: -1630818310
+      SPR_Flame_002_0: 2123655306
+      SPR_Flame_002_1: 491263836
+      SPR_Flame_002_10: -671658297
+      SPR_Flame_002_11: 443215146
+      SPR_Flame_002_12: 213007254
+      SPR_Flame_002_13: 1103514316
+      SPR_Flame_002_14: -1857273430
+      SPR_Flame_002_15: 169090135
+      SPR_Flame_002_16: -741791938
+      SPR_Flame_002_2: -500251099
+      SPR_Flame_002_3: 860735329
+      SPR_Flame_002_4: 1273722822
+      SPR_Flame_002_5: -1606090709
+      SPR_Flame_002_6: -1570157574
+      SPR_Flame_002_7: 204536307
+      SPR_Flame_002_8: -430020381
+      SPR_Flame_002_9: -948879640
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
