@@ -69,6 +69,16 @@ public class Enums : MonoBehaviour
         photographic
     }
 
+    public enum ItemCategory
+    {
+        sweet,
+        salted,
+        fat,
+        healthy,
+        hot,
+        cold
+    }
+
     public enum Sound
     {
         bip

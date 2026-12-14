@@ -11,7 +11,7 @@ public class AmbianceManager : MonoBehaviour
 
     void Start()
     {
-        StartCoroutine(Changeambiance());
+        // StartCoroutine(Changeambiance());
     }
 
     IEnumerator Changeambiance()

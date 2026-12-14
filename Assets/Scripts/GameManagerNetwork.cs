@@ -62,8 +62,10 @@ public class GameManagerNetwork : NetworkBehaviour
     
     public void PlayGame()
     {
+        SetPlayerNamesOnClient(_playerNames);
         miniGameManager.ChooseMiniGames(3);
         miniGameManager.StartMiniGame();
+        miniGameManager.SetCrushTastes();
     }
     
     public void AddPlayer(PlayerNetwork playerToAdd, int instanceIdReceived)
@@ -79,11 +81,33 @@ public class GameManagerNetwork : NetworkBehaviour
         // }
         
         playerToAdd.AssignMyPlayerNumber(_incrementalValue);//_instanceIdRepertory[instanceIdReceived]
+        
+        if (_selectedCharacters.Count > 0)
+        {
+            for (int i = 0; i < _selectedCharacters.Count; i++)
+            {
+                UpdateCharacterChosenOnClient(_selectedCharacters[i]);
+            }
+        }
+        UpdateConnectingUIOnClient(players.Count);
     }
-
+    
     public string GetPlayerName(int playerNumberToGet)
     {
         return _playerNames[playerNumberToGet];
+    }
+    
+    /*
+    public void SetPlayerNames()
+    {
+        SetPlayerNamesOnClient(_playerNames);
+    }
+    */
+
+    [ObserversRpc]
+    public void SetPlayerNamesOnClient(Dictionary<int, string> playerNames)
+    {
+        _playerNames = playerNames;
     }
     
     public void UpdateGamePhaseOnServer(Enums.GamePhase phase)
@@ -244,7 +268,7 @@ public class GameManagerNetwork : NetworkBehaviour
         {
             if (selectedCharacter == Enums.CharacterName.None)
             {
-                uiManager.ResetButtonCharacterSelection();
+                uiManager.DeselectOnClient();
             }
             else
             {
@@ -252,6 +276,10 @@ public class GameManagerNetwork : NetworkBehaviour
                 myLocalPlayer.playerData.character = selectedCharacter;
                 uiManager.SwitchOnNameSelectionUI();
             }
+        }
+        else
+        {
+            uiManager.clientConnectionUIManager.UpdateCharacterChosen(selectedCharacter);
         }
     }
 
@@ -315,4 +343,16 @@ public class GameManagerNetwork : NetworkBehaviour
     }
 
     #endregion
+
+    [ObserversRpc]
+    public void UpdateConnectingUIOnClient(int playersConnected)
+    {
+        uiManager.clientConnectionUIManager.UpdateClientConnectingUI(playersConnected);
+    }
+
+    [ObserversRpc]
+    public void UpdateCharacterChosenOnClient(Enums.CharacterName characterName)
+    {
+        uiManager.clientConnectionUIManager.UpdateCharacterChosen(characterName);
+    }
 }
