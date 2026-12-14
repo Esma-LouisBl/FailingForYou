@@ -5,6 +5,7 @@ using FishNet.Managing;
 using FishNet.Object;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UIElements;
 
 public class PlayerNetwork : NetworkBehaviour
 {
@@ -16,7 +17,6 @@ public class PlayerNetwork : NetworkBehaviour
     #endregion
 
     private int _instanceId;
-
     #region Initilization
     
     private void Awake()

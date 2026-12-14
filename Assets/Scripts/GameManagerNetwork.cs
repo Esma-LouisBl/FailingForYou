@@ -4,6 +4,7 @@ using System.Text.RegularExpressions;
 using FishNet.Object;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class GameManagerNetwork : NetworkBehaviour
 {
@@ -57,7 +58,7 @@ public class GameManagerNetwork : NetworkBehaviour
     
     #endregion
 
-    
+    [SerializeField] private GameObject _sendButton; //Ref to unactive it
     private int _incrementalValue = 0;
     
     public void PlayGame()
@@ -135,6 +136,7 @@ public class GameManagerNetwork : NetworkBehaviour
         _voteAnswerNumber = 1;
 
         playerIsWaiting = false;
+        _sendButton.GetComponent<Button>().enabled = true;
     }
     
     // Used by a LOCAL GameManagerNetwork
@@ -156,6 +158,7 @@ public class GameManagerNetwork : NetworkBehaviour
         }
         miniGameManager.WaitingScreenOnClient();
         playerIsWaiting = true;
+        _sendButton.GetComponent<Button>().enabled = false;
     }
     
     public void ConfirmTextAnswer()

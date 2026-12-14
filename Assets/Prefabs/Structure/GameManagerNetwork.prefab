@@ -51,10 +51,36 @@ MonoBehaviour:
   _networkObjectCache: {fileID: 0}
   miniGameManager: {fileID: 0}
   characterManager: {fileID: 0}
+  uiManager: {fileID: 0}
+  sceneManager: {fileID: 0}
+  sabotageManager: {fileID: 0}
+  soundManager: {fileID: 0}
   players: []
   myLocalPlayer: {fileID: 0}
   gamePhase: 0
   _playerTextAnswer: {fileID: 0}
+  _playerTieAnswer: {fileID: 0}
+  _answer1: {fileID: 0}
+  _answer2: {fileID: 0}
+  _answer3: {fileID: 0}
+  playerIsWaiting: 0
+  sabotagedPlayers: 
+  _player1NameText: {fileID: 0}
+  _player2NameText: {fileID: 0}
+  _player3NameText: {fileID: 0}
+  _player4NameText: {fileID: 0}
+  _playerTransforms:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  _batPrefab: {fileID: 2573394142344180623, guid: b0e1654bec3eac344b09cea44a347496, type: 3}
+  _bunnyPrefab: {fileID: 0}
+  _chickenPrefab: {fileID: 0}
+  _catPrefab: {fileID: 0}
+  _chameleonPrefab: {fileID: 0}
+  _axolotlPrefab: {fileID: 0}
+  _sendButton: {fileID: 0}
 --- !u!114 &1453182838068905430
 MonoBehaviour:
   m_ObjectHideFlags: 0
