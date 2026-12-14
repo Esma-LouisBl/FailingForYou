@@ -339,6 +339,7 @@ public class CrushCreationManager : NetworkBehaviour
         _gameManagerNetwork.uiManager.CloseCrushCreationPC();
         CloseCrushCreation();
         _gameManagerNetwork.miniGameManager.ChooseMiniGames(3);
+        
         _gameManagerNetwork.miniGameManager.StartMiniGame();
         
     }

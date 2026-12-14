@@ -155,7 +155,7 @@ public class MiniGameManager : NetworkBehaviour
 
                 if (time < 11)
                 {
-                    _gameManagerNetwork.soundManager.PlaySound(Enums.Sound.bip);
+                    //_gameManagerNetwork.soundManager.PlaySound(Enums.Sound.bip);
                 }
             }
         }

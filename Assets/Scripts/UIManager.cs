@@ -21,7 +21,7 @@ public class UIManager : MonoBehaviour
 
     [Space(20)]
 
-    [SerializeField] private GameObject _clothImage, _hairImage, _accessoriesImage, _faceImage, _crushImage;
+    //[SerializeField] private GameObject _clothImage, _hairImage, _accessoriesImage, _faceImage, _crushImage;
     [SerializeField] private List<Sprite> _crushSprites = new List<Sprite>();
     [SerializeField] public Image _frontHairDestockImage, _backHairDestockImage, _faceDestockImage, _accessoriesDestockImage, _frontClothesDestockImage, _backClothesDestockImage;
     [SerializeField] private GameObject _partHair, _partFace, _partAccessorie, _partClothe;
@@ -427,7 +427,7 @@ public class UIManager : MonoBehaviour
     {
         gameManagerNetwork.myLocalPlayer.SwitchOnServerRpc();
     }
-    
+    /*
     #endregion
     public void Hair(string part, int Numplayer, int indexCrushPart)
     {
@@ -478,6 +478,7 @@ public class UIManager : MonoBehaviour
         }
 
     }
+    */
     public void SpriteCrush(Sprite crush, string part)
     {
         
@@ -602,8 +603,13 @@ public class UIManager : MonoBehaviour
     {
         throw new System.NotImplementedException();
     }
+    public void DeselectOnClient()//Deselect every buttons by selecting another hidden one
+    {
+        _deselectionButton.Select();
+    }
 }
 
-    
 
 
+
+    #endregion

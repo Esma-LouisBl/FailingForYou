@@ -71,6 +71,7 @@ public class GameManagerNetwork : NetworkBehaviour
         uiManager.HideConnectionUI();
         HideClientConnection();
         crushCreationManager.StartCrush();
+        
 
     }
     [ObserversRpc]
