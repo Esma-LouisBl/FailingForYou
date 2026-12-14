@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 444299250873907434}
   - component: {fileID: 3672900819732700711}
   - component: {fileID: 5289752217114546941}
+  - component: {fileID: 957228357489677027}
   m_Layer: 0
   m_Name: SabotageManager
   m_TagString: Untagged
@@ -52,6 +53,7 @@ MonoBehaviour:
   - {fileID: 444299250873907434}
   - {fileID: 3672900819732700711}
   - {fileID: 5289752217114546941}
+  - {fileID: 957228357489677027}
 --- !u!114 &444299250873907434
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -126,6 +128,49 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+--- !u!114 &957228357489677027
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4808691904847530717}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9350a85555947b049bcb7b73a542016a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PhysicUI
+  sabotageType: 0
+  _rigidbodies:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  _colliders:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  _rectTransforms:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}

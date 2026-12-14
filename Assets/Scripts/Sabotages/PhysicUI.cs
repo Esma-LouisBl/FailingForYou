@@ -39,11 +39,13 @@ public class PhysicUI : Sabotage
 
     public override void ApplySabotage()
     {
+        Debug.Log("bah frr");
         Initialize();
     }
 
     private void Initialize()
     {
+        Debug.Log("ouais");
         _sabotageActive = true;
         foreach (var trfrm in _rectTransforms)
         {
