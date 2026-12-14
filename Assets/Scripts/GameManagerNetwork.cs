@@ -232,13 +232,15 @@ public class GameManagerNetwork : NetworkBehaviour
         }
     }
 
-    public void RandomPartSelection(string part, List<Sprite> sprites)
+    public void RandomPartSelection(string part, List<Sprite> sprites, List<Sprite> backSprites)
     {
         int randomIndex = UnityEngine.Random.Range(0, 2);
         if (players.Count == 3)
         {
             uiManager.SpriteCrush(sprites[randomIndex], part);
-            
+
+            uiManager.SpriteCrush(backSprites[randomIndex], part + "Back");
+
         }
     }
 

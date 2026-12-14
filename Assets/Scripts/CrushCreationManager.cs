@@ -21,18 +21,25 @@ public class CrushCreationManager : NetworkBehaviour
 	public List<GameObject> BullePlayers = new List<GameObject>();
 	public List<Image> indexCrushCreation = new List<Image>();
 	public TextMeshProUGUI partText;
-	public Image hairImage;
-	public Image accessoriesImage;
+	public Image FrontHairImage;
+    public Image BackHairImage;
+    public Image accessoriesImage;
 	public Image faceImage;
-	public Image clothesImage;
-	public Image crushImage;
-	public List<Sprite> crushSprites = new List<Sprite>();
-	public List<Sprite> hairSprites = new List<Sprite>();
-	public List<Sprite> accessoriesSprites = new List<Sprite>();
+	public Image FrontClothesImage;
+    public Image BackClothesImage;
+    public Image crushImage;
+    public Image CrushImageBack;
+    public List<Sprite> crushSprites = new List<Sprite>();
+    public List<Sprite> CrushSpritesBack = new List<Sprite>();
+    public List<Sprite> FrontHairSprites = new List<Sprite>();
+    public List<Sprite> BackHairSprites = new List<Sprite>();
+    public List<Sprite> accessoriesSprites = new List<Sprite>();
 	public List<Sprite> facesSprites = new List<Sprite>();
-	public List<Sprite> clothesSprites = new List<Sprite>();
+	public List<Sprite> FrontClothesSprites = new List<Sprite>();
+	public List<Sprite> BackClothesSprites = new List<Sprite>();
 	public List<List<Sprite>> CrushImages = new List<List<Sprite>>();
-	[SerializeField] private List<string> _crushParts = new List<string>();
+    
+    [SerializeField] private List<string> _crushParts = new List<string>();
 	public List<string> indexParts = new List<string>();
 	private string partEnvoie;
     public int index = 0;
@@ -92,16 +99,16 @@ public class CrushCreationManager : NetworkBehaviour
         switch (_crushParts[3])
         {
             case "Faces":
-                _gameManagerNetwork.RandomPartSelection(_crushParts[3], facesSprites);
+                _gameManagerNetwork.RandomPartSelection(_crushParts[3], facesSprites, BackHairSprites);
                 break;
             case "Hair":
-                _gameManagerNetwork.RandomPartSelection(_crushParts[3], hairSprites);
+                _gameManagerNetwork.RandomPartSelection(_crushParts[3], FrontHairSprites, BackHairSprites);
                 break;
             case "Accessories":
-                _gameManagerNetwork.RandomPartSelection(_crushParts[3], accessoriesSprites);
+                _gameManagerNetwork.RandomPartSelection(_crushParts[3], accessoriesSprites, BackHairSprites);
                 break;
             case "Clothes":
-                _gameManagerNetwork.RandomPartSelection(_crushParts[3], clothesSprites);
+                _gameManagerNetwork.RandomPartSelection(_crushParts[3], FrontClothesSprites, BackClothesSprites);
                 break;
         }
     }
@@ -129,10 +136,15 @@ public class CrushCreationManager : NetworkBehaviour
                 break;
 			case "Hair":
                 //afficher tout ce qui est relatif à Hair
-                hairImage.enabled = true;
-				IndicationDressCrush(partEnvoie);
-                crushImage = hairImage;
-                crushSprites = hairSprites;
+                FrontHairImage.enabled = true;
+                BackHairImage.enabled = true;
+                IndicationDressCrush(partEnvoie);
+                crushImage = FrontHairImage;
+                crushSprites = FrontHairSprites;
+
+                CrushImageBack = BackHairImage;
+                CrushSpritesBack = BackHairSprites;
+
                 Debug.Log("Part: " + partEnvoie);
                 break;
 			case "Accessories":
@@ -145,10 +157,15 @@ public class CrushCreationManager : NetworkBehaviour
                 break;
 			case "Clothes":
                 //afficher tout ce qui est relatif à Clothes
-                clothesImage.enabled = true;
+                FrontClothesImage.enabled = true;
+                BackClothesImage.enabled = true;
+
                 IndicationDressCrush(partEnvoie);
-                crushImage = clothesImage;
-                crushSprites = clothesSprites;
+                crushImage = FrontClothesImage;
+                crushSprites = FrontClothesSprites;
+
+                CrushImageBack = BackClothesImage;
+                CrushSpritesBack = BackClothesSprites;
                 Debug.Log("Part: " + partEnvoie);
                 break;
         }
@@ -178,7 +195,7 @@ public class CrushCreationManager : NetworkBehaviour
 	public void RightListSprite()
 	{
 		indexCrushCreation[index].color = Color.white;
-		if (index >= 2)
+		if (index >= 5)
 		{
 			index = 0;
 		}
@@ -189,13 +206,15 @@ public class CrushCreationManager : NetworkBehaviour
 		Debug.Log("Index: " + index);
 		indexCrushCreation[index].color = new Color32(91, 85, 175, 255);
 		crushImage.sprite = crushSprites[index];
-	}
+
+        CrushImageBack.sprite = CrushSpritesBack[index];
+    }
 	public void LeftListSprite()
 	{
 		indexCrushCreation[index].color = Color.white;
 		if (index <= 0)
 		{
-			index = 2;
+			index = 5;
 		}
 		else
 		{
@@ -204,7 +223,9 @@ public class CrushCreationManager : NetworkBehaviour
 		Debug.Log("Index: " + index);
 		indexCrushCreation[index].color = new Color32(91, 85, 175, 255);
 		crushImage.sprite = crushSprites[index];
-	}
+
+        CrushImageBack.sprite = CrushSpritesBack[index];
+    }
 
 	public void Confirm()
 	{
@@ -267,7 +288,8 @@ public class CrushCreationManager : NetworkBehaviour
                 Debug.Log("Switch :" + partPlayer);
 				Debug.Log("Index : " + index);
 
-                _gameManagerNetwork.uiManager.SpriteCrush(hairSprites[index], partPlayer);
+                _gameManagerNetwork.uiManager.SpriteCrush(FrontHairSprites[index], partPlayer);
+                _gameManagerNetwork.uiManager.SpriteCrush(BackHairSprites[index], "HairBack");
                 break;
             case "Accessories":
                 Debug.Log("Switch :" + partPlayer);
@@ -282,7 +304,8 @@ public class CrushCreationManager : NetworkBehaviour
             case "Clothes":
                 Debug.Log("Switch :" + partPlayer);
                 Debug.Log("Index : " + index);
-                _gameManagerNetwork.uiManager.SpriteCrush(clothesSprites[index], partPlayer);
+                _gameManagerNetwork.uiManager.SpriteCrush(FrontClothesSprites[index], partPlayer);
+                _gameManagerNetwork.uiManager.SpriteCrush(BackClothesSprites[index], "ClothesBack");
                 break;
         }
 

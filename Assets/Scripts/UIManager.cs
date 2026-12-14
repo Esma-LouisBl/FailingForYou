@@ -23,7 +23,7 @@ public class UIManager : MonoBehaviour
 
     [SerializeField] private GameObject _clothImage, _hairImage, _accessoriesImage, _faceImage, _crushImage;
     [SerializeField] private List<Sprite> _crushSprites = new List<Sprite>();
-    [SerializeField] public Image _hairDestockImage, _faceDestockImage, _accessoriesDestockImage, _clothesDestockImage;
+    [SerializeField] public Image _frontHairDestockImage, _backHairDestockImage, _faceDestockImage, _accessoriesDestockImage, _frontClothesDestockImage, _backClothesDestockImage;
     [SerializeField] private GameObject _partHair, _partFace, _partAccessorie, _partClothe;
     [SerializeField] private GameObject _cabinePoupee;
     public GameObject crushCreationUI, crushCreationPC, intropresenter, codeBackgroundImage;
@@ -359,7 +359,7 @@ public class UIManager : MonoBehaviour
         {
             _hairImage.SetActive(true);
             _crushImage = _hairImage;
-            _crushSprites = _gameManagerNetwork.crushCreationManager.hairSprites;
+            _crushSprites = _gameManagerNetwork.crushCreationManager.FrontHairSprites;
         }
     }
 
@@ -397,7 +397,7 @@ public class UIManager : MonoBehaviour
             //IndicationDressCrush(part);
             
             _crushImage = _clothImage;
-            _crushSprites = _gameManagerNetwork.crushCreationManager.clothesSprites;
+            _crushSprites = _gameManagerNetwork.crushCreationManager.FrontClothesSprites;
             
         }
 
@@ -410,7 +410,7 @@ public class UIManager : MonoBehaviour
         {
             case "Hair":
                 
-                _hairDestockImage.sprite = crush;
+                _frontHairDestockImage.sprite = crush;
                 
 
                 break;
@@ -426,10 +426,17 @@ public class UIManager : MonoBehaviour
                 break;
             case "Clothes":
                 
-                _clothesDestockImage.sprite = crush;
+                _frontClothesDestockImage.sprite = crush;
                 
                 break;
+            case "HairBack":
 
+                _backHairDestockImage.sprite = crush;
+
+                break;
+            case "ClothesBack":
+                _backClothesDestockImage.sprite = crush;
+                break;
         }
         
     }
@@ -439,7 +446,8 @@ public class UIManager : MonoBehaviour
         switch (part)
         {
             case "Hair":
-                _hairDestockImage.enabled = true;
+                _frontHairDestockImage.enabled = true;
+                _backHairDestockImage.enabled = true;
                 _partHair.SetActive(true);
                 
                 break;
@@ -454,7 +462,8 @@ public class UIManager : MonoBehaviour
                 
                 break;
             case "Clothes":
-                _clothesDestockImage.enabled = true;
+                _frontClothesDestockImage.enabled = true;
+                _backClothesDestockImage.enabled = true;
                 _partClothe.SetActive(true);
                 
                 break;
