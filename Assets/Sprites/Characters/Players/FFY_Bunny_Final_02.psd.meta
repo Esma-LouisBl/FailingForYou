@@ -1,0 +1,3425 @@
+fileFormatVersion: 2
+guid: 4c1d611d6aeecfb42810cb7acf4fc8a1
+importerOverride:
+  nativeImporterType: 2089858483
+  scriptedImporterType:
+    serializedVersion: 2
+    Hash: b10b55a1aa6a1aa32521bc0cab59632e
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: b2a9591990af98743ba3ff7cf1000886, type: 3}
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 1
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 0
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 1000
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationDetail: -1
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: ff0ace4634827e24192d1aa668e6127f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+    spritePosition: {x: 0, y: 0}
+  multiSpriteImportData: []
+  layeredSpriteImportData:
+  - name: R_Eyebrow
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 465
+      y: 342
+      width: 20
+      height: 13
+    spriteID: d10ebc9793b7593449397ee47749bacb
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 465, y: 342}
+    spritePosition: {x: 261, y: 399}
+  - name: L_Eyebrow
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 465
+      y: 363
+      width: 20
+      height: 13
+    spriteID: a428a0954d3ad1d43969260c53d9d46d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 465, y: 363}
+    spritePosition: {x: 226, y: 399}
+  - name: R_Eyelid
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 411
+      y: 204
+      width: 54
+      height: 21
+    spriteID: 0ff3048c6a349864cbfabef6a3906b70
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 411, y: 204}
+    spritePosition: {x: 262, y: 376}
+  - name: R_Eye_02
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 473
+      y: 204
+      width: 31
+      height: 30
+    spriteID: 533614e7c50a20042bfead158de613f8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 473, y: 204}
+    spritePosition: {x: 270, y: 360}
+  - name: R_Eye_01
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 234
+      y: 204
+      width: 53
+      height: 44
+    spriteID: e5cd6e699ca3725449cd07bbbe8a7e0f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 234, y: 204}
+    spritePosition: {x: 262, y: 353}
+  - name: L_Eyelid
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 284
+      y: 369
+      width: 56
+      height: 21
+    spriteID: aabad20313c852b48b821ffe92a54a59
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 284, y: 369}
+    spritePosition: {x: 190, y: 376}
+  - name: L_Eye_02
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 358
+      y: 204
+      width: 31
+      height: 30
+    spriteID: fa63a9335015eb246bdb93d334ba319f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 358, y: 204}
+    spritePosition: {x: 206, y: 360}
+  - name: L_Eye_01
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 170
+      y: 203
+      width: 53
+      height: 44
+    spriteID: b2a3c862752e4d94a890fcdd813d51e3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 170, y: 203}
+    spritePosition: {x: 192, y: 353}
+  - name: Alt_L_Eye
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 411
+      y: 233
+      width: 44
+      height: 18
+    spriteID: 01b60698cb3461d4599fec02905ead08
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 411, y: 233}
+    spritePosition: {x: 197, y: 354}
+  - name: Alt_R_Eye
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 464
+      y: 132
+      width: 44
+      height: 18
+    spriteID: b233657d71682f941bfc7048d776adf9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 464, y: 132}
+    spritePosition: {x: 266, y: 354}
+  - name: Nose
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 464
+      y: 158
+      width: 29
+      height: 24
+    spriteID: 3fa96e7c56947924b858200946c4b517
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 464, y: 158}
+    spritePosition: {x: 239, y: 347}
+  - name: Alt_Mouth
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 481
+      y: 89
+      width: 25
+      height: 18
+    spriteID: 8df7813dcb10fdc428d73c6cf88c083c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 481, y: 89}
+    spritePosition: {x: 240, y: 326}
+  - name: Mouth
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 407
+      y: 89
+      width: 66
+      height: 20
+    spriteID: 57a47591090749b4dbf46a3c05b9c338
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 407, y: 89}
+    spritePosition: {x: 221, y: 327}
+  - name: Head
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 155
+      height: 120
+    spriteID: 380e86bc034b2fb44a97d2b078792a31
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 4}
+    spritePosition: {x: 174, y: 314}
+  - name: R_Ear
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 167
+      y: 4
+      width: 112
+      height: 118
+    spriteID: 4774a5250de385b4988df9573d59de4a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 167, y: 4}
+    spritePosition: {x: 261, y: 387}
+  - name: L_Ear
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 287
+      y: 4
+      width: 112
+      height: 118
+    spriteID: 07b96bd53cb3a4b4bad6de02fc246ff9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 287, y: 4}
+    spritePosition: {x: 130, y: 387}
+  - name: Bust
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 132
+      width: 94
+      height: 121
+    spriteID: f52b087eaaafc4e4fbb5604e626c549d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 132}
+    spritePosition: {x: 200, y: 225}
+  - name: L_Arm
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 358
+      y: 132
+      width: 45
+      height: 64
+    spriteID: 8ade183238b8f164c9e2faa6d211c60c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 358, y: 132}
+    spritePosition: {x: 191, y: 262}
+  - name: L_Forearm
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 350
+      y: 261
+      width: 55
+      height: 73
+    spriteID: b3d6296703ffc434fababd71b553dfd9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 350, y: 261}
+    spritePosition: {x: 168, y: 213}
+  - name: Alt_L_Hand_3
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 297
+      y: 203
+      width: 50
+      height: 50
+    spriteID: 0d3485d5b5ae0dc47ae3d454c5736df5
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 297, y: 203}
+    spritePosition: {x: 181, y: 220}
+  - name: Alt_L_Hand_2
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 350
+      y: 342
+      width: 44
+      height: 58
+    spriteID: ce17ed6f7c5dca14087be3890f47f98b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 350, y: 342}
+    spritePosition: {x: 162, y: 176}
+  - name: Alt_L_Hand_1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 297
+      y: 132
+      width: 53
+      height: 63
+    spriteID: c23d0882485907a4590b1d5459254133
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 297, y: 132}
+    spritePosition: {x: 150, y: 170}
+  - name: L_Hand
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 106
+      y: 132
+      width: 56
+      height: 63
+    spriteID: adda312e63551534789a3f43c38a9c7f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 106, y: 132}
+    spritePosition: {x: 148, y: 172}
+  - name: R_Arm
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 411
+      y: 132
+      width: 45
+      height: 64
+    spriteID: 4b85914ce3aaa1d4cbd69d8b28dd3d88
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 411, y: 132}
+    spritePosition: {x: 271, y: 262}
+  - name: R_Forearm
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 413
+      y: 261
+      width: 55
+      height: 73
+    spriteID: c29879259e7ac4f40bd046fd341d1dda
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 413, y: 261}
+    spritePosition: {x: 286, y: 213}
+  - name: Alt_L_Hand_3
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 106
+      y: 203
+      width: 48
+      height: 50
+    spriteID: 8d2b7db068feec140a5d7b3c65222748
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 106, y: 203}
+    spritePosition: {x: 281, y: 220}
+  - name: Alt_L_Hand_2
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 413
+      y: 342
+      width: 44
+      height: 58
+    spriteID: 58dd6f2e69efc744282bc7969606c714
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 413, y: 342}
+    spritePosition: {x: 305, y: 177}
+  - name: Alt_L_Hand_1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 234
+      y: 132
+      width: 55
+      height: 64
+    spriteID: 23f7610f5ef44fa4d8b8993f121e225f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 234, y: 132}
+    spritePosition: {x: 307, y: 169}
+  - name: R_Hand
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 170
+      y: 132
+      width: 56
+      height: 63
+    spriteID: 461c2d72a41219740af0595aeee3becd
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 170, y: 132}
+    spritePosition: {x: 305, y: 172}
+  - name: R_Thigh
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 409
+      width: 62
+      height: 96
+    spriteID: 34afc590e4bf0d4499f2f233796a033c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 409}
+    spritePosition: {x: 251, y: 158}
+  - name: R_Leg
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 261
+      width: 81
+      height: 140
+    spriteID: 0d304afc3782107498fbab0766cd943d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 261}
+    spritePosition: {x: 255, y: 57}
+  - name: R_Foot
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 407
+      y: 4
+      width: 99
+      height: 77
+    spriteID: f563eb3d98a522f47b4fa0956af3c7d4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 407, y: 4}
+    spritePosition: {x: 266, y: 10}
+  - name: L_Thigh
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 284
+      y: 261
+      width: 58
+      height: 100
+    spriteID: fcc9048e6c259734582ad73f1f3cfb5e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 284, y: 261}
+    spritePosition: {x: 201, y: 153}
+  - name: L_Leg
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 93
+      y: 261
+      width: 76
+      height: 140
+    spriteID: 7e3ba1b3f58f3e34da161421a4b65aa7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 93, y: 261}
+    spritePosition: {x: 186, y: 57}
+  - name: L_Foot
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 177
+      y: 261
+      width: 99
+      height: 77
+    spriteID: 497ad8f162883a241b65bf29a29e66b7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 177, y: 261}
+    spritePosition: {x: 152, y: 10}
+  spriteImportData: []
+  rigSpriteImportData: []
+  sharedRigSpriteImportData: []
+  mosaicSpriteImportData: []
+  sharedRigCharacterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  characterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  platformSettings:
+  - name: DefaultTexturePlatform
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  - name: Standalone
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  mosaicLayers: 1
+  characterMode: 1
+  documentPivot: {x: 0, y: 0}
+  documentAlignment: 7
+  importHiddenLayers: 0
+  layerMappingOption: 2
+  generatePhysicsShape: 0
+  paperDollMode: 0
+  keepDupilcateSpriteName: 1
+  generateTileAssets: 0
+  tilePaletteCellLayout: 0
+  tilePaletteHexagonLayout: 0
+  tilePaletteCellSize: {x: 1, y: 1, z: 0}
+  tilePaletteCellSizing: 0
+  transparencySortMode: 0
+  transparencySortAxis: {x: 0, y: 0, z: 1}
+  tileTemplate: {instanceID: 0}
+  padding: 4
+  spriteSizeExpand: 0
+  skeletonAssetReferenceID: 
+  pipeline: {instanceID: 0}
+  pipelineVersion: 
+  spriteCategoryList:
+    categories: []
+  spritePackingTag: 
+  resliceFromLayer: 0
+  pSDLayerImportSetting: []
+  psdLayers:
+  - name: Calque 108
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 78025200cb22ce144aa6144b7f9710c6
+    layerID: 377
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 326
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 5eb03fbb5ca637e4ba5e786b83af1927
+    layerID: 2202
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: _Bunny
+    spriteName: 
+    isGroup: 1
+    parentIndex: -1
+    spriteID: 912d22215ff2de14b9edac8c481f7356
+    layerID: 3223
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: _Final
+    spriteName: 
+    isGroup: 1
+    parentIndex: 2
+    spriteID: 621fbe1dda5f08240926ab0421df1269
+    layerID: 3219
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Eyebrow
+    spriteName: R_Eyebrow
+    isGroup: 0
+    parentIndex: 3
+    spriteID: d10ebc9793b7593449397ee47749bacb
+    layerID: 3216
+    mosaicPosition: {x: 465, y: 342}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: L_Eyebrow
+    spriteName: L_Eyebrow
+    isGroup: 0
+    parentIndex: 3
+    spriteID: a428a0954d3ad1d43969260c53d9d46d
+    layerID: 3214
+    mosaicPosition: {x: 465, y: 363}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R_Eyelid
+    spriteName: R_Eyelid
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 0ff3048c6a349864cbfabef6a3906b70
+    layerID: 3211
+    mosaicPosition: {x: 411, y: 204}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R_Eye_02
+    spriteName: R_Eye_02
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 533614e7c50a20042bfead158de613f8
+    layerID: 3208
+    mosaicPosition: {x: 473, y: 204}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R_Eye_01
+    spriteName: R_Eye_01
+    isGroup: 0
+    parentIndex: 3
+    spriteID: e5cd6e699ca3725449cd07bbbe8a7e0f
+    layerID: 3206
+    mosaicPosition: {x: 234, y: 204}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: L_Eyelid
+    spriteName: L_Eyelid
+    isGroup: 0
+    parentIndex: 3
+    spriteID: aabad20313c852b48b821ffe92a54a59
+    layerID: 3204
+    mosaicPosition: {x: 284, y: 369}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: L_Eye_02
+    spriteName: L_Eye_02
+    isGroup: 0
+    parentIndex: 3
+    spriteID: fa63a9335015eb246bdb93d334ba319f
+    layerID: 3201
+    mosaicPosition: {x: 358, y: 204}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: L_Eye_01
+    spriteName: L_Eye_01
+    isGroup: 0
+    parentIndex: 3
+    spriteID: b2a3c862752e4d94a890fcdd813d51e3
+    layerID: 3198
+    mosaicPosition: {x: 170, y: 203}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Alt_L_Eye
+    spriteName: Alt_L_Eye
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 01b60698cb3461d4599fec02905ead08
+    layerID: 3194
+    mosaicPosition: {x: 411, y: 233}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Alt_R_Eye
+    spriteName: Alt_R_Eye
+    isGroup: 0
+    parentIndex: 3
+    spriteID: b233657d71682f941bfc7048d776adf9
+    layerID: 3192
+    mosaicPosition: {x: 464, y: 132}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Nose
+    spriteName: Nose
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 3fa96e7c56947924b858200946c4b517
+    layerID: 3189
+    mosaicPosition: {x: 464, y: 158}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Alt_Mouth
+    spriteName: Alt_Mouth
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 8df7813dcb10fdc428d73c6cf88c083c
+    layerID: 3187
+    mosaicPosition: {x: 481, y: 89}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Mouth
+    spriteName: Mouth
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 57a47591090749b4dbf46a3c05b9c338
+    layerID: 3184
+    mosaicPosition: {x: 407, y: 89}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Head
+    spriteName: Head
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 380e86bc034b2fb44a97d2b078792a31
+    layerID: 3182
+    mosaicPosition: {x: 4, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R_Ear
+    spriteName: R_Ear
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 4774a5250de385b4988df9573d59de4a
+    layerID: 3176
+    mosaicPosition: {x: 167, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: L_Ear
+    spriteName: L_Ear
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 07b96bd53cb3a4b4bad6de02fc246ff9
+    layerID: 3173
+    mosaicPosition: {x: 287, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Bust
+    spriteName: Bust
+    isGroup: 0
+    parentIndex: 3
+    spriteID: f52b087eaaafc4e4fbb5604e626c549d
+    layerID: 3168
+    mosaicPosition: {x: 4, y: 132}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: L_Arm
+    spriteName: L_Arm
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 8ade183238b8f164c9e2faa6d211c60c
+    layerID: 3164
+    mosaicPosition: {x: 358, y: 132}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: L_Forearm
+    spriteName: L_Forearm
+    isGroup: 0
+    parentIndex: 3
+    spriteID: b3d6296703ffc434fababd71b553dfd9
+    layerID: 3162
+    mosaicPosition: {x: 350, y: 261}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Alt_L_Hand_3
+    spriteName: Alt_L_Hand_3
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 0d3485d5b5ae0dc47ae3d454c5736df5
+    layerID: 3160
+    mosaicPosition: {x: 297, y: 203}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Alt_L_Hand_2
+    spriteName: Alt_L_Hand_2
+    isGroup: 0
+    parentIndex: 3
+    spriteID: ce17ed6f7c5dca14087be3890f47f98b
+    layerID: 3158
+    mosaicPosition: {x: 350, y: 342}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Alt_L_Hand_1
+    spriteName: Alt_L_Hand_1
+    isGroup: 0
+    parentIndex: 3
+    spriteID: c23d0882485907a4590b1d5459254133
+    layerID: 3156
+    mosaicPosition: {x: 297, y: 132}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: L_Hand
+    spriteName: L_Hand
+    isGroup: 0
+    parentIndex: 3
+    spriteID: adda312e63551534789a3f43c38a9c7f
+    layerID: 3154
+    mosaicPosition: {x: 106, y: 132}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R_Arm
+    spriteName: R_Arm
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 4b85914ce3aaa1d4cbd69d8b28dd3d88
+    layerID: 3150
+    mosaicPosition: {x: 411, y: 132}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R_Forearm
+    spriteName: R_Forearm
+    isGroup: 0
+    parentIndex: 3
+    spriteID: c29879259e7ac4f40bd046fd341d1dda
+    layerID: 3148
+    mosaicPosition: {x: 413, y: 261}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Alt_L_Hand_3
+    spriteName: Alt_L_Hand_3
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 8d2b7db068feec140a5d7b3c65222748
+    layerID: 3146
+    mosaicPosition: {x: 106, y: 203}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Alt_L_Hand_2
+    spriteName: Alt_L_Hand_2
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 58dd6f2e69efc744282bc7969606c714
+    layerID: 3144
+    mosaicPosition: {x: 413, y: 342}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Alt_L_Hand_1
+    spriteName: Alt_L_Hand_1
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 23f7610f5ef44fa4d8b8993f121e225f
+    layerID: 3142
+    mosaicPosition: {x: 234, y: 132}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R_Hand
+    spriteName: R_Hand
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 461c2d72a41219740af0595aeee3becd
+    layerID: 3140
+    mosaicPosition: {x: 170, y: 132}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R_Thigh
+    spriteName: R_Thigh
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 34afc590e4bf0d4499f2f233796a033c
+    layerID: 3135
+    mosaicPosition: {x: 4, y: 409}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R_Leg
+    spriteName: R_Leg
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 0d304afc3782107498fbab0766cd943d
+    layerID: 3133
+    mosaicPosition: {x: 4, y: 261}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R_Foot
+    spriteName: R_Foot
+    isGroup: 0
+    parentIndex: 3
+    spriteID: f563eb3d98a522f47b4fa0956af3c7d4
+    layerID: 3131
+    mosaicPosition: {x: 407, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: L_Thigh
+    spriteName: L_Thigh
+    isGroup: 0
+    parentIndex: 3
+    spriteID: fcc9048e6c259734582ad73f1f3cfb5e
+    layerID: 3126
+    mosaicPosition: {x: 284, y: 261}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: L_Leg
+    spriteName: L_Leg
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 7e3ba1b3f58f3e34da161421a4b65aa7
+    layerID: 3123
+    mosaicPosition: {x: 93, y: 261}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: L_Foot
+    spriteName: L_Foot
+    isGroup: 0
+    parentIndex: 3
+    spriteID: 497ad8f162883a241b65bf29a29e66b7
+    layerID: 3120
+    mosaicPosition: {x: 177, y: 261}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: _Sketches
+    spriteName: 
+    isGroup: 1
+    parentIndex: 2
+    spriteID: bf44a7a59e07a174bb01033fe196183c
+    layerID: 3117
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: _Head
+    spriteName: 
+    isGroup: 1
+    parentIndex: 39
+    spriteID: 88ace43ee2fced243ab410944d28771b
+    layerID: 3116
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: R_Eyebrow
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: 85cd1f49f9c5fe34f9d726e5f185aad0
+    layerID: 3115
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Eyebrow
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: ce9aa84e24bbd264cb87f6554c56b6d9
+    layerID: 3114
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Eye_1
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: 641b15bee1359c847be446bb024c8715
+    layerID: 3113
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: R_Eye_2
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: 647c1399bbf52c54486da25c2d43d446
+    layerID: 3112
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: R_Eye_3
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: f4ed12b4a8e297a4b8202a10db32b020
+    layerID: 3111
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 367
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: 5c0867f97a175a94faa35faf0c98c626
+    layerID: 3110
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: L_Eye_1
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: 3e9d056b8f261364c96d0a92b3de3392
+    layerID: 3109
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 366
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: ec3f5435daaffd64ca4f0525681d6440
+    layerID: 3108
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Eye_2
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: 693c5803e83ee214d9e2bf91e9d343da
+    layerID: 3107
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: L_Eye_3
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: 080fb959d43dc8b43a68fc399b7f1f98
+    layerID: 3106
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 365
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: 2179cdb636e43c94a8b5043070c27ab3
+    layerID: 3105
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Nose
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: f214bf3fa96677b41a501d89c5368b7f
+    layerID: 3104
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 364
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: c91c01f1f88730747b33196100b3e5b2
+    layerID: 3103
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Mouth
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: 8dc61b7f0f2108a4b99e52219b7d3cc5
+    layerID: 3102
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Head
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: 735a9761eb9a64940b1d7a41f0710dce
+    layerID: 3101
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 363
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: d4e755667be361b45b4579e32c56371c
+    layerID: 3100
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: R_Ear
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: 834d59a8d0b20f34a8216c95e2b18e18
+    layerID: 3099
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: L_Ear
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: 35b3db271782d9244b584caeb846e67e
+    layerID: 3098
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 362
+    spriteName: 
+    isGroup: 0
+    parentIndex: 40
+    spriteID: 62fe7ae5d1064d342b7ed6f15a8ee954
+    layerID: 3097
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: _Bust
+    spriteName: 
+    isGroup: 1
+    parentIndex: 39
+    spriteID: 52947db1cd47e1b478e82fc32859b4bf
+    layerID: 3095
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Bust
+    spriteName: 
+    isGroup: 0
+    parentIndex: 60
+    spriteID: ed318ca7d2d7136429a83ce596965c64
+    layerID: 3094
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 361
+    spriteName: 
+    isGroup: 0
+    parentIndex: 60
+    spriteID: fe722e9f143348a4ba95cafba57073b2
+    layerID: 3093
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Arm
+    spriteName: 
+    isGroup: 1
+    parentIndex: 39
+    spriteID: f9a07a2685636c84aa95867073fa23ea
+    layerID: 3091
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: L_Arm
+    spriteName: 
+    isGroup: 0
+    parentIndex: 63
+    spriteID: e9a6ea13ee1bb124e8c91d6b4b7f7f24
+    layerID: 3090
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 360
+    spriteName: 
+    isGroup: 0
+    parentIndex: 63
+    spriteID: 4a9092f594ebbce419ebf7d31b74c792
+    layerID: 3089
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Forearm
+    spriteName: 
+    isGroup: 0
+    parentIndex: 63
+    spriteID: 659746cefe25961448325bb4b3bcb753
+    layerID: 3088
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 359
+    spriteName: 
+    isGroup: 0
+    parentIndex: 63
+    spriteID: 974a42db9612c9c45a10c10d6801008e
+    layerID: 3087
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Hand
+    spriteName: 
+    isGroup: 0
+    parentIndex: 63
+    spriteID: a67d050e8a44a134ab766682bf5c7992
+    layerID: 3086
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 358
+    spriteName: 
+    isGroup: 0
+    parentIndex: 63
+    spriteID: ca0863312bf4823418f67db9860cd2da
+    layerID: 3085
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 357
+    spriteName: 
+    isGroup: 0
+    parentIndex: 63
+    spriteID: acc471e3372c7ef44a534eef3a4789ed
+    layerID: 3084
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Arm
+    spriteName: 
+    isGroup: 1
+    parentIndex: 39
+    spriteID: 9a8fdd4ff33f72c4bbf154e8c16c5cf5
+    layerID: 3082
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: R_Arm
+    spriteName: 
+    isGroup: 0
+    parentIndex: 71
+    spriteID: 7442acbdfd13009449f4d1cf50adccaa
+    layerID: 3081
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 356
+    spriteName: 
+    isGroup: 0
+    parentIndex: 71
+    spriteID: d334b51706a8c994883374da6fa31281
+    layerID: 3080
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Forearm
+    spriteName: 
+    isGroup: 0
+    parentIndex: 71
+    spriteID: 1731cc74d6258084293952fa7240da59
+    layerID: 3079
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 355
+    spriteName: 
+    isGroup: 0
+    parentIndex: 71
+    spriteID: 2b1d97d5d140c784b8e99ab413bf5cf9
+    layerID: 3078
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Hand
+    spriteName: 
+    isGroup: 0
+    parentIndex: 71
+    spriteID: 025f8815016f3e446addd9f37df081c7
+    layerID: 3077
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 354
+    spriteName: 
+    isGroup: 0
+    parentIndex: 71
+    spriteID: 02ca3d61621bf904fa4f23179c605a1a
+    layerID: 3076
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Leg
+    spriteName: 
+    isGroup: 1
+    parentIndex: 39
+    spriteID: 4dd25f393001cbb4587d774f9d999dd8
+    layerID: 3074
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Thigh
+    spriteName: 
+    isGroup: 0
+    parentIndex: 78
+    spriteID: 8a585adba82940045ab54655213b4bcc
+    layerID: 3073
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 353
+    spriteName: 
+    isGroup: 0
+    parentIndex: 78
+    spriteID: 95b999c6280eadf40999deebb08479b8
+    layerID: 3072
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: R_Leg
+    spriteName: 
+    isGroup: 0
+    parentIndex: 78
+    spriteID: b83a4133010cd294390198d04421d449
+    layerID: 3071
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 352
+    spriteName: 
+    isGroup: 0
+    parentIndex: 78
+    spriteID: da2b39ef9b668784e9839d5f87f6d6a4
+    layerID: 3070
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: R_Foot
+    spriteName: 
+    isGroup: 0
+    parentIndex: 78
+    spriteID: c532b42f2bbb71d469106954c9cbddfa
+    layerID: 3069
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 351
+    spriteName: 
+    isGroup: 0
+    parentIndex: 78
+    spriteID: 1d6135c102eae184bad578af4ab961ec
+    layerID: 3068
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Leg
+    spriteName: 
+    isGroup: 1
+    parentIndex: 39
+    spriteID: f834d0f960bc923428c64fd7283b8371
+    layerID: 3066
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Thigh
+    spriteName: 
+    isGroup: 0
+    parentIndex: 85
+    spriteID: 0ba586bedbf08d24590d295ca24386b5
+    layerID: 3065
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 350
+    spriteName: 
+    isGroup: 0
+    parentIndex: 85
+    spriteID: 8b6503eb1e3dfa144830d87d2196ddd7
+    layerID: 3064
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Leg
+    spriteName: 
+    isGroup: 0
+    parentIndex: 85
+    spriteID: 68f004ac0bd0d3142aed9e68cdd1b6d2
+    layerID: 3063
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 349
+    spriteName: 
+    isGroup: 0
+    parentIndex: 85
+    spriteID: 3e64ec9e28c9f8446b9d585823eb8ec3
+    layerID: 3062
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Foot
+    spriteName: 
+    isGroup: 0
+    parentIndex: 85
+    spriteID: 0e3f8a740eba49d45929e8477756e809
+    layerID: 3061
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 348
+    spriteName: 
+    isGroup: 0
+    parentIndex: 85
+    spriteID: c405002f5cee7b646bc56353857aed62
+    layerID: 3060
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: _Bunny
+    spriteName: 
+    isGroup: 1
+    parentIndex: -1
+    spriteID: 4e411f539d4c1bc45aab5f1ff8ea337d
+    layerID: 2879
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Tests Rendering
+    spriteName: 
+    isGroup: 0
+    parentIndex: 92
+    spriteID: 741eddc577ffd41448dcb5a07a53f80d
+    layerID: 2437
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Tests color
+    spriteName: 
+    isGroup: 0
+    parentIndex: 92
+    spriteID: 3185c7b19a1fe4149a4c427bd1ded148
+    layerID: 2877
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Drawing paper
+    spriteName: 
+    isGroup: 0
+    parentIndex: 92
+    spriteID: 400c3d7c536779b43b069618389892cd
+    layerID: 2890
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: _Final
+    spriteName: 
+    isGroup: 1
+    parentIndex: 92
+    spriteID: 87e0251489bed3e48ab6c5dd4fba29f6
+    layerID: 1782
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: _Head
+    spriteName: 
+    isGroup: 1
+    parentIndex: 96
+    spriteID: 65bee515d5b23d94c90da0916632f865
+    layerID: 1792
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Eyebrow
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 92403e52572b6ad4882073149ad40a61
+    layerID: 1835
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 293
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 7a27c5353fd15274080cf4627a1d2492
+    layerID: 2143
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Eyebrow
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 1ab8b3186a2da7543b02a70998a26e98
+    layerID: 1834
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 294
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 2773b66c88b0a604ea4c83bd88faf066
+    layerID: 2144
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: _Eyes
+    spriteName: 
+    isGroup: 1
+    parentIndex: 97
+    spriteID: ed912311f3ff45441a5f0c5e6a61bd42
+    layerID: 2214
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Eyelid
+    spriteName: 
+    isGroup: 0
+    parentIndex: 102
+    spriteID: 0bfbfcfd92522974aaf0d52ccfec9c27
+    layerID: 1830
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 295
+    spriteName: 
+    isGroup: 0
+    parentIndex: 102
+    spriteID: 75164c3b8c33c3244a2763e65c8aafd3
+    layerID: 2145
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Eye_02
+    spriteName: 
+    isGroup: 0
+    parentIndex: 102
+    spriteID: 1b95f60bfd51f9d42abf0015eecb4de4
+    layerID: 1829
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 333
+    spriteName: 
+    isGroup: 0
+    parentIndex: 102
+    spriteID: 05b5aa7f420e3304192401f7dc1b7813
+    layerID: 2230
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 296
+    spriteName: 
+    isGroup: 0
+    parentIndex: 102
+    spriteID: 83ba02a225d8ded4db574484f15b39bc
+    layerID: 2146
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Eye_01
+    spriteName: 
+    isGroup: 0
+    parentIndex: 102
+    spriteID: 589f28a5fd89d6f499cf5e8d486f593e
+    layerID: 1828
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 297
+    spriteName: 
+    isGroup: 0
+    parentIndex: 102
+    spriteID: 1ed9ff9084848864ab2c35a00b4553e5
+    layerID: 2147
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Eyelid
+    spriteName: 
+    isGroup: 0
+    parentIndex: 102
+    spriteID: 49aadf9654bbca545b839ef3537bed9b
+    layerID: 2228
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 298
+    spriteName: 
+    isGroup: 0
+    parentIndex: 102
+    spriteID: 210feeeee5d567c41ba9396286d4c708
+    layerID: 2148
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Eye_02
+    spriteName: 
+    isGroup: 0
+    parentIndex: 102
+    spriteID: 5c6350d5cc2e5cd47956c22a09ae7eb1
+    layerID: 2227
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 332
+    spriteName: 
+    isGroup: 0
+    parentIndex: 102
+    spriteID: c35d43d20faaf654abe17567e26c136d
+    layerID: 2229
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 299
+    spriteName: 
+    isGroup: 0
+    parentIndex: 102
+    spriteID: 012bc58d072926b409acb93399d22dd3
+    layerID: 2149
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Eye_01
+    spriteName: 
+    isGroup: 0
+    parentIndex: 102
+    spriteID: a9200b83c417d9045bf979b3cd59f51e
+    layerID: 1819
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 328
+    spriteName: 
+    isGroup: 0
+    parentIndex: 102
+    spriteID: 0fd601a6147771d4bb5e84dd1722e5b3
+    layerID: 2212
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 300
+    spriteName: 
+    isGroup: 0
+    parentIndex: 102
+    spriteID: af2143e0c8684c44eae230a91cd93573
+    layerID: 2150
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: _Alt_Eyes
+    spriteName: 
+    isGroup: 1
+    parentIndex: 97
+    spriteID: 35aea9ebb27aef74ea4db5185706ebf8
+    layerID: 2218
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Alt_L_Eye
+    spriteName: 
+    isGroup: 0
+    parentIndex: 118
+    spriteID: 4afb870cac2553e48ad565d366211d54
+    layerID: 1833
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 301
+    spriteName: 
+    isGroup: 0
+    parentIndex: 118
+    spriteID: 690c48d266ab759489e840c7329e9362
+    layerID: 2151
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Alt_R_Eye
+    spriteName: 
+    isGroup: 0
+    parentIndex: 118
+    spriteID: 86b8f6b5600e6df46a9d29a635e3779e
+    layerID: 1832
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 302
+    spriteName: 
+    isGroup: 0
+    parentIndex: 118
+    spriteID: a378fc41a3da0604f8e48b0611f9de4b
+    layerID: 2152
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Nose
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 104d79d1cac70724989a2736ef0c5412
+    layerID: 1815
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 303
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 0dae7dc12ded02244a6236eb64f2eaa4
+    layerID: 2153
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Alt_Mouth
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 49d3ea20d681d7d42bd9116d076a6383
+    layerID: 1831
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 305
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: ec2e2c424d13b2546899c31e2248e353
+    layerID: 2155
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Mouth
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 9481d20160847694789f18c744705fb2
+    layerID: 1811
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 334
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 63226e4542e241a419a93945302e28db
+    layerID: 2231
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 304
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 82b4979e06df8b34e8d2fe36ce7b8d15
+    layerID: 2154
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Head_2
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: d9a2b922ad4b8af42a6f41f2e7d60bf6
+    layerID: 1799
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 306
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: f1e00d3eab690be42a1dd9299d13945e
+    layerID: 2156
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Head_1
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 04f6a4a33cb075d4e9ac3172428a86e4
+    layerID: 1796
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 329
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 11d33c1795b97c14d81a60c9c17a4683
+    layerID: 2224
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 307
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 5863995767482f744b8f6e8d30e9d49e
+    layerID: 2157
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Ear
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 9e21a1dfcdf38a140aa99adb7a704c7d
+    layerID: 1795
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 330
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 71a69ecafd883dd49bd6700ac3d24960
+    layerID: 2225
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 308
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 7149efa6f57756241ae0f02124fcffb5
+    layerID: 2159
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Ear
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 31b3214b80e0b03448dde818202090f2
+    layerID: 1784
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 331
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: ae1c28e5e66f6004789f085d3c6afb00
+    layerID: 2226
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 309
+    spriteName: 
+    isGroup: 0
+    parentIndex: 97
+    spriteID: 8971d0c31cb10a245a0eb47555a7f62e
+    layerID: 2160
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: _Bust
+    spriteName: 
+    isGroup: 1
+    parentIndex: 96
+    spriteID: e7d711dbc99e3ea4a84682fd6d821018
+    layerID: 2119
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Bust
+    spriteName: 
+    isGroup: 0
+    parentIndex: 141
+    spriteID: 2f57492bd6ecc4248888eab78aab09b6
+    layerID: 1836
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 335
+    spriteName: 
+    isGroup: 0
+    parentIndex: 141
+    spriteID: 7b5cc16d5b0788c419da32a2298a498c
+    layerID: 2232
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 310
+    spriteName: 
+    isGroup: 0
+    parentIndex: 141
+    spriteID: 539c93a3bbc803d45bcbcac827719651
+    layerID: 2161
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: _L_Arm
+    spriteName: 
+    isGroup: 1
+    parentIndex: 96
+    spriteID: 608d76c0a915dc64f83645315852f6f6
+    layerID: 2115
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Arm
+    spriteName: 
+    isGroup: 0
+    parentIndex: 145
+    spriteID: af27c0c8e82ecc545ac6986f2a305a11
+    layerID: 1837
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 311
+    spriteName: 
+    isGroup: 0
+    parentIndex: 145
+    spriteID: 51ff8128186a9f44d991dc671d2b71b1
+    layerID: 2162
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Forearm
+    spriteName: 
+    isGroup: 0
+    parentIndex: 145
+    spriteID: f3ca8e3a56efbaf449f58f7561be53f9
+    layerID: 2110
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 312
+    spriteName: 
+    isGroup: 0
+    parentIndex: 145
+    spriteID: 57ed4848b5db94c498e9b4f6ad21c3ed
+    layerID: 2163
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Alt_L_Hand_3
+    spriteName: 
+    isGroup: 0
+    parentIndex: 145
+    spriteID: 7808ce90ac7657e4f8499a14b03d1952
+    layerID: 2244
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 338
+    spriteName: 
+    isGroup: 0
+    parentIndex: 145
+    spriteID: 73d48e9bd110b4144974c5ac582f74d3
+    layerID: 2247
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Alt_L_Hand_2
+    spriteName: 
+    isGroup: 0
+    parentIndex: 145
+    spriteID: 1203141234e3edc47bf88380f2bcc5fc
+    layerID: 2243
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 337
+    spriteName: 
+    isGroup: 0
+    parentIndex: 145
+    spriteID: b568b9b67fceade4e91a709d2db1cf95
+    layerID: 2246
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Alt_L_Hand_1
+    spriteName: 
+    isGroup: 0
+    parentIndex: 145
+    spriteID: 0ca680257a0e4b244aef7a7ed44e1157
+    layerID: 2242
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 336
+    spriteName: 
+    isGroup: 0
+    parentIndex: 145
+    spriteID: 9de2dba8ee9d0fc418ad82c98de30385
+    layerID: 2245
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: L_Hand
+    spriteName: 
+    isGroup: 0
+    parentIndex: 145
+    spriteID: cdac28b675459594dbc6101eb5650243
+    layerID: 2114
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 313
+    spriteName: 
+    isGroup: 0
+    parentIndex: 145
+    spriteID: b8ff4e3aa42efd54c87b6cc64347ba28
+    layerID: 2164
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: _R_Arm
+    spriteName: 
+    isGroup: 1
+    parentIndex: 96
+    spriteID: e384a752abba738449208254c4777feb
+    layerID: 2126
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Arm
+    spriteName: 
+    isGroup: 0
+    parentIndex: 158
+    spriteID: 5680c0287e4e2fd40b21c2115a86ce2b
+    layerID: 2123
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 314
+    spriteName: 
+    isGroup: 0
+    parentIndex: 158
+    spriteID: 1da31c254379d4c448daef20a02b377a
+    layerID: 2165
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Forearm
+    spriteName: 
+    isGroup: 0
+    parentIndex: 158
+    spriteID: cfbf815f712567e4ba928bee25d12a92
+    layerID: 2124
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 315
+    spriteName: 
+    isGroup: 0
+    parentIndex: 158
+    spriteID: 46ba4637ef632f74b90b873b8102b070
+    layerID: 2166
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Alt_L_Hand_3
+    spriteName: 
+    isGroup: 0
+    parentIndex: 158
+    spriteID: b865d0641330252409cb36a6c7b1e383
+    layerID: 2260
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 341
+    spriteName: 
+    isGroup: 0
+    parentIndex: 158
+    spriteID: 362e5ed1bde441a4b9938d79ac1269e4
+    layerID: 2263
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Alt_L_Hand_2
+    spriteName: 
+    isGroup: 0
+    parentIndex: 158
+    spriteID: f53928eafcac0374ba3cef22042d47d8
+    layerID: 2259
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 340
+    spriteName: 
+    isGroup: 0
+    parentIndex: 158
+    spriteID: 2ff554e5056b7384eacfc6a86f5be435
+    layerID: 2262
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Alt_L_Hand_1
+    spriteName: 
+    isGroup: 0
+    parentIndex: 158
+    spriteID: bf5434b1a752c8341808f01ddd4e3d21
+    layerID: 2258
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 339
+    spriteName: 
+    isGroup: 0
+    parentIndex: 158
+    spriteID: 4f50846c1ffb7fc4aaf434155515934f
+    layerID: 2261
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: R_Hand
+    spriteName: 
+    isGroup: 0
+    parentIndex: 158
+    spriteID: e374c584eb4b54c4893412381efd2ab7
+    layerID: 2125
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 316
+    spriteName: 
+    isGroup: 0
+    parentIndex: 158
+    spriteID: ed594b01ae2c78346ba57c75a4bbd073
+    layerID: 2167
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: _R_Leg
+    spriteName: 
+    isGroup: 1
+    parentIndex: 96
+    spriteID: fc9cad8d2f75686488277c1629bb07c5
+    layerID: 2168
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Thigh
+    spriteName: 
+    isGroup: 0
+    parentIndex: 171
+    spriteID: 685020c0eb6d844419a3a3bd16c16e3d
+    layerID: 2121
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 342
+    spriteName: 
+    isGroup: 0
+    parentIndex: 171
+    spriteID: ac99f4f599241cc479e6b291791d0586
+    layerID: 2267
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 317
+    spriteName: 
+    isGroup: 0
+    parentIndex: 171
+    spriteID: 032713cb584bbf2459d35a0338399eb0
+    layerID: 2172
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Leg
+    spriteName: 
+    isGroup: 0
+    parentIndex: 171
+    spriteID: 492dc143791806d4cbd97b98c43e1deb
+    layerID: 2128
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 318
+    spriteName: 
+    isGroup: 0
+    parentIndex: 171
+    spriteID: 100c76af9559d6e4f81bf690ddad7a8c
+    layerID: 2173
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Foot
+    spriteName: 
+    isGroup: 0
+    parentIndex: 171
+    spriteID: 20b204976ff1cc34290a032a368b1c01
+    layerID: 2136
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 344
+    spriteName: 
+    isGroup: 0
+    parentIndex: 171
+    spriteID: 6677bdfe0e5658f4ca63640cae3f71bf
+    layerID: 2271
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: _L_Leg
+    spriteName: 
+    isGroup: 1
+    parentIndex: 96
+    spriteID: 11b81c72ce57aec4583750bbe4341704
+    layerID: 2170
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Thigh
+    spriteName: 
+    isGroup: 0
+    parentIndex: 179
+    spriteID: 3f00bb8581aa2244ab41beab89801773
+    layerID: 2141
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 345
+    spriteName: 
+    isGroup: 0
+    parentIndex: 179
+    spriteID: 5fb4c8f66e6ffcc40994ef19ecab4609
+    layerID: 2272
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 320
+    spriteName: 
+    isGroup: 0
+    parentIndex: 179
+    spriteID: 0721028b7f47a0444bf0ca208e350dda
+    layerID: 2176
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Leg
+    spriteName: 
+    isGroup: 0
+    parentIndex: 179
+    spriteID: faf65fc949730c64db38511ace4b0cca
+    layerID: 2139
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 346
+    spriteName: 
+    isGroup: 0
+    parentIndex: 179
+    spriteID: bef3d1bdf0b97654c99f44bf2a831d17
+    layerID: 2273
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 321
+    spriteName: 
+    isGroup: 0
+    parentIndex: 179
+    spriteID: e0adfa8eaed7e9f41bf2e0b2a035cef4
+    layerID: 2177
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Foot
+    spriteName: 
+    isGroup: 0
+    parentIndex: 179
+    spriteID: 5633e01ae2ef0334294589b0e9d4617e
+    layerID: 2138
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 347
+    spriteName: 
+    isGroup: 0
+    parentIndex: 179
+    spriteID: d4ea4a0ad170af34da7301f918274b54
+    layerID: 2274
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 322
+    spriteName: 
+    isGroup: 0
+    parentIndex: 179
+    spriteID: 8f947994a7ca4614294d70c439ee7b1c
+    layerID: 2178
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: _Sketches
+    spriteName: 
+    isGroup: 1
+    parentIndex: 92
+    spriteID: eae0e72e580d3f94a9a8f6ad16c80433
+    layerID: 287
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: _Head
+    spriteName: 
+    isGroup: 1
+    parentIndex: 189
+    spriteID: f4f32a6aeb5df0c448b74d12b0e05523
+    layerID: 313
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: R_Eyebrow
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: b10826ca3289eb84681579a07c8daf31
+    layerID: 293
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Eyebrow
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: 3921877ada91fe74eb7f6e9c5c1ee5c4
+    layerID: 294
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Eye_1
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: b6e476c9f83fdec478ec5873ae40a9be
+    layerID: 300
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: R_Eye_2
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: 48bd7f4072d3866468ff322b64e579ee
+    layerID: 299
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: R_Eye_3
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: d6da5cfedff16fa43a09e267f5f540a5
+    layerID: 298
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 112
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: bdb504ba3412a29499fc14276a0ae635
+    layerID: 402
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: L_Eye_1
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: 7275f800813982142a1df13fe9045ad4
+    layerID: 296
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 291
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: 112e92c8dcf82324b910f4cf64f30159
+    layerID: 1809
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Eye_2
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: fd20871df11f6604589468bef4c5b349
+    layerID: 297
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: L_Eye_3
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: e84e767f947f33a4a97d48607fd2c86e
+    layerID: 295
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 111
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: b1a658df040c9134fadb7335b38a24c1
+    layerID: 400
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Nose
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: 3faa1ecb535d7fa4eb036b445f37aea7
+    layerID: 302
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 290
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: f1efad262451bd14a987293800147b18
+    layerID: 1808
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Mouth
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: 4f7c0c88d829fbd40baad67c6ba1eeec
+    layerID: 303
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Head
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: 69fba1320c3670c45bac1eed3e79d51a
+    layerID: 290
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 110
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: 70998ed03119b28438f3e9a3031fc76d
+    layerID: 399
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: R_Ear
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: 3c9eb7990da029e4c9c864478ce62eb5
+    layerID: 286
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: L_Ear
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: 9a269436622ed2048b762de063137275
+    layerID: 289
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 109
+    spriteName: 
+    isGroup: 0
+    parentIndex: 190
+    spriteID: 4b6909e49b3a06340917a603ab36b077
+    layerID: 398
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: _Bust
+    spriteName: 
+    isGroup: 1
+    parentIndex: 189
+    spriteID: df3dde21e50e5884ca9d026ae747d4e6
+    layerID: 383
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Bust
+    spriteName: 
+    isGroup: 0
+    parentIndex: 210
+    spriteID: 3ec68e7a4b8100a4fafbabbbecb63bf8
+    layerID: 315
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 113
+    spriteName: 
+    isGroup: 0
+    parentIndex: 210
+    spriteID: f49d0f0402644d843bdddd1f6445657e
+    layerID: 405
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Arm
+    spriteName: 
+    isGroup: 1
+    parentIndex: 189
+    spriteID: 4576d8ac271c3274cb1abe6ba6c8f0ec
+    layerID: 385
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: L_Arm
+    spriteName: 
+    isGroup: 0
+    parentIndex: 213
+    spriteID: 9f757b00823b6c94da9d6d2759a95afa
+    layerID: 380
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 114
+    spriteName: 
+    isGroup: 0
+    parentIndex: 213
+    spriteID: a2eceb70616b7404f8ebb358334181ee
+    layerID: 406
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Forearm
+    spriteName: 
+    isGroup: 0
+    parentIndex: 213
+    spriteID: 10d3484a31fb17142a8141c18c071eac
+    layerID: 381
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 115
+    spriteName: 
+    isGroup: 0
+    parentIndex: 213
+    spriteID: 7d7d98cf746587b46a8430313aebdcb6
+    layerID: 407
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Hand
+    spriteName: 
+    isGroup: 0
+    parentIndex: 213
+    spriteID: cdd698e760c162d468ba096b8de38629
+    layerID: 284
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 116
+    spriteName: 
+    isGroup: 0
+    parentIndex: 213
+    spriteID: 7286b6385fee09c4486a42c9fda03f90
+    layerID: 408
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 117
+    spriteName: 
+    isGroup: 0
+    parentIndex: 213
+    spriteID: dde91c191dfecb44596dd9761bfd8b58
+    layerID: 409
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Arm
+    spriteName: 
+    isGroup: 1
+    parentIndex: 189
+    spriteID: c65cfe28a8245344392f327313e9501e
+    layerID: 387
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: R_Arm
+    spriteName: 
+    isGroup: 0
+    parentIndex: 221
+    spriteID: e9416c9c5e38e5c48be70afc8921b52f
+    layerID: 378
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 118
+    spriteName: 
+    isGroup: 0
+    parentIndex: 221
+    spriteID: 70b29c48abbc2744f99c7248c8751669
+    layerID: 410
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Forearm
+    spriteName: 
+    isGroup: 0
+    parentIndex: 221
+    spriteID: c3891564e77e5fe41b333cf6d0301e53
+    layerID: 379
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 119
+    spriteName: 
+    isGroup: 0
+    parentIndex: 221
+    spriteID: b1fad404b01dced4ebc8cbdb35b25bd2
+    layerID: 411
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Hand
+    spriteName: 
+    isGroup: 0
+    parentIndex: 221
+    spriteID: ec270891002f0834a868a6854cb41247
+    layerID: 375
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 120
+    spriteName: 
+    isGroup: 0
+    parentIndex: 221
+    spriteID: e04cdc3c812c35d43851a0c26c3fa63c
+    layerID: 412
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Leg
+    spriteName: 
+    isGroup: 1
+    parentIndex: 189
+    spriteID: 496eae84c5d4ac24dacb8961c1b81215
+    layerID: 389
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R_Thigh
+    spriteName: 
+    isGroup: 0
+    parentIndex: 228
+    spriteID: 4380869aa1a31b343be5a6d0b439eb87
+    layerID: 319
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 121
+    spriteName: 
+    isGroup: 0
+    parentIndex: 228
+    spriteID: 0fd3ebda97980bf4b8e1ece8c8607219
+    layerID: 413
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: R_Leg
+    spriteName: 
+    isGroup: 0
+    parentIndex: 228
+    spriteID: f8fd30dc5a1a3f94397a4576fc65f868
+    layerID: 320
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 122
+    spriteName: 
+    isGroup: 0
+    parentIndex: 228
+    spriteID: 54f0a8f8e8d02f146ba4de1abf210de9
+    layerID: 414
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: R_Foot
+    spriteName: 
+    isGroup: 0
+    parentIndex: 228
+    spriteID: a2ad69face190564db6c54d81f3fee48
+    layerID: 382
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 123
+    spriteName: 
+    isGroup: 0
+    parentIndex: 228
+    spriteID: 48fd4f08423111c4183f04e3845952e4
+    layerID: 415
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Leg
+    spriteName: 
+    isGroup: 1
+    parentIndex: 189
+    spriteID: dc326aeda54708148b99b6cc86be51b5
+    layerID: 391
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Thigh
+    spriteName: 
+    isGroup: 0
+    parentIndex: 235
+    spriteID: bcb8ae94d5b3c00459ebfb9a3750a3ae
+    layerID: 316
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 124
+    spriteName: 
+    isGroup: 0
+    parentIndex: 235
+    spriteID: e4306f95b99eed94682804fe73358b65
+    layerID: 416
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Leg
+    spriteName: 
+    isGroup: 0
+    parentIndex: 235
+    spriteID: 10668f77c410c39408b30a31dbdd4349
+    layerID: 317
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 125
+    spriteName: 
+    isGroup: 0
+    parentIndex: 235
+    spriteID: 8453848e7493a1c42b517c9f5c002430
+    layerID: 417
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: L_Foot
+    spriteName: 
+    isGroup: 0
+    parentIndex: 235
+    spriteID: 87e601fcb5d20914c96f3354aafd492c
+    layerID: 376
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Calque 126
+    spriteName: 
+    isGroup: 0
+    parentIndex: 235
+    spriteID: 57fea90d0c3d03c428daa49707da381a
+    layerID: 418
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: _Ref
+    spriteName: 
+    isGroup: 1
+    parentIndex: -1
+    spriteID: ea54d3599f82121419883fa60d19878c
+    layerID: 7
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Ref_Tall
+    spriteName: 
+    isGroup: 0
+    parentIndex: 242
+    spriteID: 4b957552a1dcaf04aa85c21d02f2a3de
+    layerID: 6
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Ref_Mid
+    spriteName: 
+    isGroup: 0
+    parentIndex: 242
+    spriteID: c72446f53f101d149a3b69fa3c17b538
+    layerID: 5
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Ref_Small
+    spriteName: 
+    isGroup: 0
+    parentIndex: 242
+    spriteID: dffd0f00e1f968943ae82864b28d1cc8
+    layerID: 4
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Calque 16
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: d3dd07b7258a2d44584343c072efb75e
+    layerID: 2
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  mosaicPSDLayers: []
+  rigPSDLayers: []
+  sharedRigPSDLayers: []
+  importFileNodeState: 1
+  platformSettingsDirtyTick: 639328650480849408
+  spriteSizeExpandChanged: 0
+  generateGOHierarchy: 0
+  textureAssetName: 
+  prefabAssetName: 
+  spriteLibAssetName: 
+  skeletonAssetName: 
+  secondarySpriteTextures: []
