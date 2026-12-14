@@ -69,7 +69,6 @@ public class ServerManager : MonoBehaviour
             
             _uiManager.GetComponent<PlayerInput>().defaultControlScheme = "Mobile";
             SetUpCamera();
-            CreateClient();
         }
         else if (SystemInfo.deviceType == DeviceType.Desktop)
         {
@@ -86,7 +85,7 @@ public class ServerManager : MonoBehaviour
     
     void Update()
     {
-        if (SystemInfo.deviceType == DeviceType.Handheld) //Handheld or Desktop in our case
+        if (SystemInfo.deviceType == DeviceType.Handheld && _isCamAvailable) //Handheld or Desktop in our case
         {
             UpdateCameraRender();
             Scan();
@@ -130,6 +129,12 @@ public class ServerManager : MonoBehaviour
     //Try to connect as a client
     public void CreateClient()
     {
+        if (SystemInfo.deviceType == DeviceType.Handheld) //Stop the camera
+        {
+            _isCamAvailable = false; //to ensure qr code doesnt scan
+            _cameraTexture.Stop();
+        }
+        
         // Put the line below not in comment if you want to test in SIMULATOR
         // _uiManager.GetComponent<PlayerInput>().defaultControlScheme = "Mobile";
         
@@ -251,7 +256,12 @@ public class ServerManager : MonoBehaviour
         yield return new WaitForSeconds(0.5f);
         SetUpCamera();
     }
-    
+
+    private void OnApplicationQuit()
+    {
+        _isCamAvailable = true;
+        _cameraTexture.Play();
+    }
 }
 
 // Transport Path : Assets/Plugins/FishNet/Runtime/Transporting/Transports/Tugboat/MyTransport.cs

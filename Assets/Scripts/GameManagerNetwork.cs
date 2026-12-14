@@ -6,6 +6,7 @@ using System.Collections;
 using JetBrains.Annotations;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class GameManagerNetwork : NetworkBehaviour
 {
@@ -61,7 +62,7 @@ public class GameManagerNetwork : NetworkBehaviour
     
     #endregion
 
-    
+    [SerializeField] private GameObject _sendButton; //Ref to unactive it
     private int _incrementalValue = 0;
     
     public void PlayGame()
@@ -92,11 +93,33 @@ public class GameManagerNetwork : NetworkBehaviour
         // }
         
         playerToAdd.AssignMyPlayerNumber(_incrementalValue);//_instanceIdRepertory[instanceIdReceived]
+        
+        if (_selectedCharacters.Count > 0)
+        {
+            for (int i = 0; i < _selectedCharacters.Count; i++)
+            {
+                UpdateCharacterChosenOnClient(_selectedCharacters[i]);
+            }
+        }
+        UpdateConnectingUIOnClient(players.Count);
     }
-
+    
     public string GetPlayerName(int playerNumberToGet)
     {
         return _playerNames[playerNumberToGet];
+    }
+    
+    /*
+    public void SetPlayerNames()
+    {
+        SetPlayerNamesOnClient(_playerNames);
+    }
+    */
+
+    [ObserversRpc]
+    public void SetPlayerNamesOnClient(Dictionary<int, string> playerNames)
+    {
+        _playerNames = playerNames;
     }
     
     public void UpdateGamePhaseOnServer(Enums.GamePhase phase)
@@ -124,6 +147,7 @@ public class GameManagerNetwork : NetworkBehaviour
         _voteAnswerNumber = 1;
 
         playerIsWaiting = false;
+        _sendButton.GetComponent<Button>().enabled = true;
     }
     
     // Used by a LOCAL GameManagerNetwork
@@ -145,6 +169,7 @@ public class GameManagerNetwork : NetworkBehaviour
         }
         miniGameManager.WaitingScreenOnClient();
         playerIsWaiting = true;
+        _sendButton.GetComponent<Button>().enabled = false;
     }
     
     public void ConfirmTextAnswer()
@@ -269,7 +294,7 @@ public class GameManagerNetwork : NetworkBehaviour
         {
             if (selectedCharacter == Enums.CharacterName.None)
             {
-                uiManager.ResetButtonCharacterSelection();
+                uiManager.DeselectOnClient();
             }
             else
             {
@@ -277,6 +302,10 @@ public class GameManagerNetwork : NetworkBehaviour
                 myLocalPlayer.playerData.character = selectedCharacter;
                 uiManager.SwitchOnNameSelectionUI();
             }
+        }
+        else
+        {
+            uiManager.clientConnectionUIManager.UpdateCharacterChosen(selectedCharacter);
         }
     }
 
@@ -339,8 +368,17 @@ public class GameManagerNetwork : NetworkBehaviour
         }
     }
 
-    
-    
+    #endregion
 
-	#endregion
-	}
+    [ObserversRpc]
+    public void UpdateConnectingUIOnClient(int playersConnected)
+    {
+        uiManager.clientConnectionUIManager.UpdateClientConnectingUI(playersConnected);
+    }
+
+    [ObserversRpc]
+    public void UpdateCharacterChosenOnClient(Enums.CharacterName characterName)
+    {
+        uiManager.clientConnectionUIManager.UpdateCharacterChosen(characterName);
+    }
+}

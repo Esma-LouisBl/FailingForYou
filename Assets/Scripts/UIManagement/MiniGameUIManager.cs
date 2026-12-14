@@ -6,6 +6,8 @@ using UnityEngine.UI;
 
 public class MiniGameUIManager : MonoBehaviour
 {
+    [SerializeField] private UIManager _uiManager;
+    
     [SerializeField] private TextMeshProUGUI _timerText;
     [SerializeField] private TextMeshProUGUI _hostQuestionTMP, _hostQuestionTypeTMP, _hostQuestionGenreTMP;
     [SerializeField] private GameObject _hostQuestionUI;
@@ -45,6 +47,10 @@ public class MiniGameUIManager : MonoBehaviour
     [Header("Tie (client)")]
     [SerializeField] private GameObject _tieClientUI;
     [SerializeField] private TextMeshProUGUI _tieQuestionClient;
+    
+    [Header("Sabotage")]
+    [SerializeField] private TextMeshProUGUI _sabotagePlayer1Name, _sabotagePlayer2Name, _sabotagePlayer3Name;
+    
     private void Start()
     {
         // Hide some UI we don't want to see
@@ -63,6 +69,23 @@ public class MiniGameUIManager : MonoBehaviour
         _hostQuestionUI.SetActive(true);
         _hostTextAnswersRevelationUI.SetActive(false);
         _tieHostUI.SetActive(false);
+
+        foreach (var token in _answer1VoteTokens)
+        {
+            token.gameObject.SetActive(false);
+        }
+        foreach (var token in _answer2VoteTokens)
+        {
+            token.gameObject.SetActive(false);
+        }
+        foreach (var token in _answer3VoteTokens)
+        {
+            token.gameObject.SetActive(false);
+        }
+        foreach (var token in _answer4VoteTokens)
+        {
+            token.gameObject.SetActive(false);
+        }
     }
     
     public void UpdateMiniGameUIClient(MiniGameData miniGame)
@@ -150,12 +173,12 @@ public class MiniGameUIManager : MonoBehaviour
     {
         yield return new WaitForSeconds(1f);
         _answerOnHost1.SetActive(true);
-        yield return new WaitForSeconds(2f);
+        yield return new WaitForSeconds(_answer1Host.text.Length / 20f + 1f); //I try this because we can read approximately 25 chr/sec
         _answerOnHost2.SetActive(true);
-        yield return new WaitForSeconds(2f);
+        yield return new WaitForSeconds(_answer2Host.text.Length / 20f + 1f);
         _answerOnHost3.SetActive(true);
         if (!fourPlayers) yield break;
-        yield return new WaitForSeconds(2f);
+        yield return new WaitForSeconds(_answer3Host.text.Length / 20f + 1f);
         _answerOnHost4.SetActive(true);
     }
     
@@ -183,7 +206,7 @@ public class MiniGameUIManager : MonoBehaviour
         
         //What to show on screen
         _clientVotingArea.SetActive(true);
-        // _clientQuestionTextualUI.SetActive(false);
+        _clientQuestionTextualUI.SetActive(false);
         _clientQuestionUI.SetActive(true);
     }
     
@@ -313,5 +336,29 @@ public class MiniGameUIManager : MonoBehaviour
         _clientQuestionUI.SetActive(false);
         _clientVotingArea.SetActive(false);
         _tieClientUI.SetActive(false);
+    }
+
+    public void SetSabotageUI(int playersCount)
+    {
+        int j = 0;
+        for (int i = 0; i < playersCount; i++)
+        {
+            if (i+1 != _uiManager.gameManagerNetwork.myLocalPlayer.playerData.playerNumber)
+            {
+                j++;
+                switch (j)
+                {
+                    case 1:
+                        _sabotagePlayer1Name.text = _uiManager.gameManagerNetwork.GetPlayerName(i+1);
+                        break;
+                    case 2:
+                        _sabotagePlayer2Name.text = _uiManager.gameManagerNetwork.GetPlayerName(i+1);
+                        break;
+                    case 3:
+                        _sabotagePlayer3Name.text = _uiManager.gameManagerNetwork.GetPlayerName(i+1);
+                        break;
+                }
+            }
+        }
     }
 }

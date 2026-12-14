@@ -21,19 +21,22 @@ public class MiniGameManager : NetworkBehaviour
     
     public int amountOfMiniGames = 3;
 
-    public int time = 40;
+    public int time = 60;
     private bool _timerIsOn;
     
     // This list stocks text answers ordered like the players (textAnswers[2] -> player2's answer)
     [AllowMutableSyncType]
     public SyncList<string> textAnswers = new();
-    // private List<int> _votes = new List<int>(); 
     public Dictionary<string, int> votes = new Dictionary<string, int>();
 
     public int collectedAnswers, collectedVotes;
     
     public List<int> playersInTie = new List<int>();
     public List<float> collectedTieAnswers = new List<float>(); //list of answers ordered like players
+    
+    //ABOUT HINTS
+    [SerializeField] private List<Hints> _allHints;
+    private List<Enums.ItemCategory> _crushTastes = new List<Enums.ItemCategory>();
 
     #endregion
     
@@ -98,8 +101,10 @@ public class MiniGameManager : NetworkBehaviour
         _uiManager.ShowHostUI();
         _uiManager.HideConnectionUI();
         _uiManager.UpdateMiniGameUIHost(miniGame);
+        
+        SetSabotageUIOnClient(_gameManagerNetwork.players.Count);
 
-        time = 40;
+        time = 60;
         _timerIsOn = true;
         StartCoroutine(Timer());
 
@@ -108,9 +113,22 @@ public class MiniGameManager : NetworkBehaviour
         LaunchMiniGameToClient(miniGame);
     }
 
+    public void SetCrushTastes()
+    {
+        int r = Random.Range(0, 2);
+        if (r == 0) {_crushTastes.Add(Enums.ItemCategory.sweet);}
+        else {_crushTastes.Add(Enums.ItemCategory.salted);}
+        r = Random.Range(0, 2);
+        if (r == 0) {_crushTastes.Add(Enums.ItemCategory.hot);}
+        else {_crushTastes.Add(Enums.ItemCategory.cold);}
+        r = Random.Range(0, 2);
+        if (r == 0) {_crushTastes.Add(Enums.ItemCategory.fat);}
+        else {_crushTastes.Add(Enums.ItemCategory.healthy);}
+    }
+
     private IEnumerator Timer()
     {
-        time = 40;
+        time = 60;
         for (int i = 0; i < 41; i++)
         {
             if (time == 0)
@@ -134,6 +152,11 @@ public class MiniGameManager : NetworkBehaviour
             {
                 time--;
                 _uiManager.UpdateTimer(time);
+
+                if (time < 11)
+                {
+                    _gameManagerNetwork.soundManager.PlaySound(Enums.Sound.bip);
+                }
             }
         }
 
@@ -168,7 +191,7 @@ public class MiniGameManager : NetworkBehaviour
     public void StartVotePhase()
     {
         _timerIsOn = false;
-        time = 40;
+        time = 60;
         _uiManager.UpdateTimer(time);
         collectedVotes = 0; //variable reset
         votes.Clear();
@@ -186,12 +209,12 @@ public class MiniGameManager : NetworkBehaviour
     {
         if (_gameManagerNetwork.players.Count < 4)
         {
-            yield return new WaitForSeconds(8f);
+            yield return new WaitForSeconds(textAnswers[1].Length/20f + textAnswers[2].Length/20f + textAnswers[3].Length/20f +3f);
             StartVotePhaseToClient(textAnswers[1], textAnswers[2], textAnswers[3], textAnswers[4]);
         }
         else
         {
-            yield return new WaitForSeconds(10f);
+            yield return new WaitForSeconds(textAnswers[1].Length/20f + textAnswers[2].Length/20f + textAnswers[3].Length/20f + textAnswers[4].Length/20f +4f);
             StartVotePhaseToClient(textAnswers[1], textAnswers[2], textAnswers[3], textAnswers[4]);
         }
 
@@ -246,7 +269,7 @@ public class MiniGameManager : NetworkBehaviour
     public void MiniGameWinnerElection()
     {
         _timerIsOn = false;
-        time = 40;
+        time = 60;
         _uiManager.UpdateTimer(time);
         
         Dictionary<int, int> ranking = new Dictionary<int, int>();  //acts like a podium : the first int is the PLAYER, the second int is the RANK associated
@@ -290,7 +313,7 @@ public class MiniGameManager : NetworkBehaviour
         }
 
         //check if there are ties
-        for (int i = 1; i < 4; i++)     //we check for all the 4 possible ranks
+        for (int i = 1; i <= 4; i++)     //we check for all the 4 possible ranks
         {
             playersInTie.Clear();
             foreach (var values in ranking)
@@ -314,13 +337,15 @@ public class MiniGameManager : NetworkBehaviour
         {
             if (playersInTie.Count < 2)
             {
-                SendPlayerReward(player.Key, player.Value);
+                if (_gameManagerNetwork.players.Count == 4){SendPlayerReward(true, player.Key, player.Value);}
+                else{SendPlayerReward(false, player.Key, player.Value);}
             }
             else
             {
                 if (!playersInTie.Contains(player.Key))
                 {
-                    SendPlayerReward(player.Key, player.Value);
+                    if (_gameManagerNetwork.players.Count == 4){SendPlayerReward(true, player.Key, player.Value);}
+                    else{SendPlayerReward(false, player.Key, player.Value);}
                 }
             }
         }
@@ -335,7 +360,7 @@ public class MiniGameManager : NetworkBehaviour
     }
 
     [ObserversRpc]
-    private void SendPlayerReward(int playerNumber, int reward)
+    private void SendPlayerReward(bool fourPlayers, int playerNumber, int reward)
     {
         if (_gameManagerNetwork.myLocalPlayer.playerData.playerNumber == playerNumber)
         {
@@ -343,20 +368,47 @@ public class MiniGameManager : NetworkBehaviour
             {
                 case 1:
                     _gameManagerNetwork.myLocalPlayer.playerData.playerMoney += 3;
-                    //Add also a hint when they will be implemented--------------------------------
+                    AskForHint(playerNumber);
                     break;
                 case 2:
                     _gameManagerNetwork.myLocalPlayer.playerData.playerMoney += 3;
                     break;
                 case 3:
                     _gameManagerNetwork.myLocalPlayer.playerData.playerMoney += 2;
-                    //ADD HERE A SABOTAGE WHEN THREE PLAYERS IN GAME
+                    if (!fourPlayers){_gameManagerNetwork.myLocalPlayer.playerData.playerSabotages++;} //earn a sabotage
                     break;
                 case 4:
                     _gameManagerNetwork.myLocalPlayer.playerData.playerMoney += 1;
                     _gameManagerNetwork.myLocalPlayer.playerData.playerSabotages++;
                     break;
             }
+            
+            _uiManager.UpdateMoney();
+        }
+    }
+    [ServerRpc(RequireOwnership = false)]
+    public void AskForHint(int playerNumber)
+    {
+        Hints hintToSend = ScriptableObject.CreateInstance<Hints>();
+        foreach (var hint in _allHints)
+        {
+            if (_crushTastes.Contains(hint.category))
+            {
+                hintToSend = hint;
+                _allHints.Remove(hint);
+                break;
+            }
+        }
+        EarnHint(playerNumber, hintToSend);
+    }
+
+    [ObserversRpc]
+    public void EarnHint(int playerNumber, Hints hint)
+    {
+        if (_gameManagerNetwork.myLocalPlayer.playerData.playerNumber == playerNumber)
+        {
+            _gameManagerNetwork.myLocalPlayer.playerData.hints.Add(hint);
+            _uiManager.AddHint(hint, _gameManagerNetwork.myLocalPlayer.playerData.hints.Count); //to update it on UI
         }
     }
 
@@ -382,11 +434,6 @@ public class MiniGameManager : NetworkBehaviour
         for (int i = 0; i < playersInTie.Count; i++)
         {
             playersNames.Add(_gameManagerNetwork.GetPlayerName(i+1));
-        }
-
-        foreach (var player in playersNames)
-        {
-            Debug.Log(player);
         }
         _uiManager.ShowTieOnHost(playersInTie, playersNames, currentTieQuestion.question);
     }
@@ -423,7 +470,7 @@ public class MiniGameManager : NetworkBehaviour
         {
             TieWinnerElection();
             _timerIsOn = false;
-            time = 40;
+            time = 60;
             _uiManager.UpdateTimer(time);
         }
     }
@@ -446,11 +493,23 @@ public class MiniGameManager : NetworkBehaviour
         
         _uiManager.ShowTieWinner(winner);
         
-        SendPlayerReward(winner, 1);    //send rewards to those who cannot receive it yet
+        //send rewards to those who cannot receive it yet
+        if (_gameManagerNetwork.players.Count == 4) { SendPlayerReward(true, winner, 1);}
+        else {SendPlayerReward(false, winner, 1);}
         playersInTie.Remove(winner);
-        foreach (var player in playersInTie)
+        if (_gameManagerNetwork.players.Count == 4)
         {
-            SendPlayerReward(player, 2);
+            foreach (var player in playersInTie)
+            {
+                SendPlayerReward(true, player, 2);
+            }
+        }
+        else
+        {
+            foreach (var player in playersInTie)
+            {
+                SendPlayerReward(false, player, 2);
+            }
         }
         Invoke(nameof(FinishMiniGame), 4f);
     }
@@ -473,5 +532,10 @@ public class MiniGameManager : NetworkBehaviour
     {
         _uiManager.ShowWaitingScreenAndShutDownEverythingElse();
     }
-    
+
+    [ObserversRpc]
+    public void SetSabotageUIOnClient(int playersCount)
+    {
+        _uiManager.miniGameUIManager.SetSabotageUI(playersCount);
+    }
 }
