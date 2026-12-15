@@ -433,6 +433,7 @@ public class MiniGameManager : NetworkBehaviour
         playersNames.Clear();
         for (int i = 0; i < playersInTie.Count; i++)
         {
+            Debug.Log("num de joueur en tie : " + playersInTie[i]);
             playersNames.Add(_gameManagerNetwork.GetPlayerName(i+1));
         }
         _uiManager.ShowTieOnHost(playersInTie, playersNames, currentTieQuestion.question);

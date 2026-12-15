@@ -39,13 +39,11 @@ public class PhysicUI : Sabotage
 
     public override void ApplySabotage()
     {
-        Debug.Log("bah frr");
         Initialize();
     }
 
     private void Initialize()
     {
-        Debug.Log("ouais");
         _sabotageActive = true;
         foreach (var trfrm in _rectTransforms)
         {
@@ -63,21 +61,24 @@ public class PhysicUI : Sabotage
         }
     }
 
-    private void EndSabotage()
+    public void EndSabotage()
     {
-        _sabotageActive = false;
-        foreach (var rb in _rigidbodies)
+        if (_sabotageActive)
         {
-            rb.simulated = false;
-        }
-        foreach (var col in _colliders)
-        {
-            col.enabled = false;
-        }
+            _sabotageActive = false;
+            foreach (var rb in _rigidbodies)
+            {
+                rb.simulated = false;
+            }
+            foreach (var col in _colliders)
+            {
+                col.enabled = false;
+            }
 
-        for (int i = 0; i < _rectTransforms.Count; i++)
-        {
-            _rectTransforms[i].SetLocalPositionAndRotation(_originalPositions[i], _originalRotations[i]);
+            for (int i = 0; i < _rectTransforms.Count; i++)
+            {
+                _rectTransforms[i].SetLocalPositionAndRotation(_originalPositions[i], _originalRotations[i]);
+            }
         }
     }
 }

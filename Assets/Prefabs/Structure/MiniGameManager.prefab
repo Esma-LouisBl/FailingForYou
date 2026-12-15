@@ -63,13 +63,11 @@ MonoBehaviour:
   - {fileID: 11400000, guid: cb6a1ea309e32f9428ffe8fd7ef46ceb, type: 2}
   - {fileID: 11400000, guid: 224e3d1d4bb66ea4989ff04377976b1b, type: 2}
   - {fileID: 11400000, guid: 314901964e3393e49abcbec34d880142, type: 2}
-  - {fileID: 11400000, guid: 0e83d96f0c7370e4cb5d82f2cffbdf85, type: 2}
   tieQuestions:
   - {fileID: 11400000, guid: 4deb0a12e8af9e548a1b4513cc670057, type: 2}
   - {fileID: 11400000, guid: 24293c520dcc10a418d32bf26e146d17, type: 2}
   - {fileID: 11400000, guid: 8171364ea49131c4d94de1e660ac7a0c, type: 2}
   - {fileID: 11400000, guid: 9a2c526e5657fb54883cb1c04c591319, type: 2}
-  - {fileID: 11400000, guid: 223890c487dd04843ae5022a66d99208, type: 2}
   currentTieQuestion: {fileID: 0}
   amountOfMiniGames: 3
   time: 60
@@ -147,7 +145,7 @@ MonoBehaviour:
   _initializeOrder: 0
   _preventDespawnOnDisconnect: 0
   _defaultDespawnType: 0
-  _initializedTimestamp: -8584047186945432886
+  _initializedTimestamp: -8584042802535392616
 --- !u!114 &1690207244831805854
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -175,6 +173,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cda1ec1170f3ff84e9f82a9763e34473, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MiniGameUIManager
+  _uiManager: {fileID: 0}
   _timerText: {fileID: 0}
   _hostQuestionTMP: {fileID: 0}
   _hostQuestionTypeTMP: {fileID: 0}
@@ -253,3 +252,6 @@ MonoBehaviour:
   - {fileID: 0}
   _tieClientUI: {fileID: 0}
   _tieQuestionClient: {fileID: 0}
+  _sabotagePlayer1Name: {fileID: 0}
+  _sabotagePlayer2Name: {fileID: 0}
+  _sabotagePlayer3Name: {fileID: 0}

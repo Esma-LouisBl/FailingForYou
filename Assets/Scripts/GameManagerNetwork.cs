@@ -121,6 +121,12 @@ public class GameManagerNetwork : NetworkBehaviour
     public void UpdateGamePhaseLocally(Enums.GamePhase phase)
     {
         gamePhase = phase;
+        switch (gamePhase)
+        {
+            case Enums.GamePhase.tie:
+                _sendButton.GetComponent<Button>().enabled = true;
+                break;
+        }
     }
     
 
@@ -158,6 +164,8 @@ public class GameManagerNetwork : NetworkBehaviour
         }
         miniGameManager.WaitingScreenOnClient();
         playerIsWaiting = true;
+        
+        sabotageManager.GetComponent<PhysicUI>().EndSabotage();
         _sendButton.GetComponent<Button>().enabled = false;
     }
     
